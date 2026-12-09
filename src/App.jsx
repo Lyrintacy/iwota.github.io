@@ -534,10 +534,20 @@ export default function App() {
   });
   const [loadDone, setLoadDone] = useState(false);
   const [loadPct, setLoadPct] = useState(0);
-  const showLoad = !!LOADING.on && !loadSeen && !editing;
+  const [loadRun, setLoadRun] = useState(0); // counts each test run, so the pictures are checked again
+  const [preview, setPreview] = useState(false); // shown by the test button: not marked as seen
+  const previewRef = useRef(false);
+  const showLoad = (!!LOADING.on && !loadSeen && !editing) || preview;
   const overlaysReady = !LOADING.on || loadDone;
+  const previewLoading = () => {
+    previewRef.current = true;
+    setPreview(true);
+    setLoadDone(false);
+    setLoadPct(0);
+    setLoadRun((n) => n + 1);
+  };
   useEffect(() => {
-    if (!LOADING.on) return;
+    if (!LOADING.on && loadRun === 0) return;
     const urls = new Set();
     const add = (type, file) => {
       const u = file ? mediaUrl({ type, file }) : "";
@@ -579,8 +589,13 @@ export default function App() {
       cancelled = true;
       imgs.forEach((im) => (im.onload = im.onerror = null));
     };
-  }, [LOADING.on]);
+  }, [LOADING.on, loadRun]);
   const dismissLoad = () => {
+    setPreview(false);
+    if (previewRef.current) {
+      previewRef.current = false;
+      return;
+    }
     setLoadSeen(true);
     try {
       localStorage.setItem("loading-seen", "1");
@@ -588,6 +603,12 @@ export default function App() {
       // Storage can be blocked: the screen then shows on every visit.
     }
   };
+  // Loaded: the screen hides itself at once (a short moment at 100%).
+  useEffect(() => {
+    if (!showLoad || !loadDone) return;
+    const t = setTimeout(dismissLoad, 400);
+    return () => clearTimeout(t);
+  }, [showLoad, loadDone]);
   const loadColours = {
     background: rootHex(LOADING.background) || "#000",
     text: rootHex(LOADING.textColour) || "#fff",
@@ -675,7 +696,6 @@ export default function App() {
             cfg={LOADING}
             colours={loadColours}
             font={LOADING.font ? rootFont(LOADING.font) : undefined}
-            ready={loadDone}
             progress={loadPct}
             onDismiss={dismissLoad}
           />
@@ -688,6 +708,7 @@ export default function App() {
           <Editor
             site={general}
             rootSite={site}
+            onPreviewLoading={previewLoading}
             setRootSite={setRootSite}
             edited={editedFiles(data)}
             page={page}

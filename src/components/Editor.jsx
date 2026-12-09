@@ -1234,6 +1234,7 @@ function NewTab({ onAdd }) {
 export function Editor({
   site,
   rootSite,
+  onPreviewLoading,
   edited = { changed: {}, removed: [] },
   setRootSite,
   ownSettings,
@@ -2644,12 +2645,11 @@ export function Editor({
               onChange={(e) => setUi("loading", { text: e.target.value })}
             />
           </Field>
-          <Field label="Text when loaded (press to show)">
-            <input
-              value={ui.loading.readyText || ""}
-              onChange={(e) => setUi("loading", { readyText: e.target.value })}
-            />
-          </Field>
+          <div className="check">
+            <button type="button" onClick={() => onPreviewLoading && onPreviewLoading()}>
+              Show the loading screen now (test)
+            </button>
+          </div>
           <Select
             label="Font"
             value={ui.loading.font || ""}
