@@ -2706,6 +2706,12 @@ export function Editor({
             checked={!!ui.loading.skip?.on}
             onChange={(on) => setUi("loading", { skip: { ...ui.loading.skip, on } })}
           />
+          <Select
+            label="Skip button font"
+            value={ui.loading.skip?.font || ""}
+            options={rootFontOptions}
+            onChange={(font) => setUi("loading", { skip: { ...ui.loading.skip, font } })}
+          />
           <Field label="Skip button text">
             <input
               value={ui.loading.skip?.text || ""}

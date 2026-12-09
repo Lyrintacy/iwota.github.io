@@ -696,6 +696,7 @@ export default function App() {
             cfg={LOADING}
             colours={loadColours}
             font={LOADING.font ? rootFont(LOADING.font) : undefined}
+            skipFont={LOADING.skip.font ? rootFont(LOADING.skip.font) : undefined}
             progress={loadPct}
             onDismiss={dismissLoad}
           />

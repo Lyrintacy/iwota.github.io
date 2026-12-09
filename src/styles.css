@@ -1254,13 +1254,36 @@ details.group > .group-body {
 .loading-bar {
   position: relative;
   width: min(60vw, 360px);
-  height: 8px;
+  height: 10px;
+  border-radius: 999px;
   background: rgba(127, 127, 127, 0.35);
   overflow: hidden;
 }
+/* The fill: rounded ends, with diagonal stripes that slide along (like a loading marquee). */
 .loading-fill {
   height: 100%;
+  border-radius: 999px;
   transition: width 0.2s linear;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(255, 255, 255, 0.28) 0 6px,
+    transparent 6px 12px
+  );
+  background-size: 17px 17px;
+  animation: loading-stripes 0.7s linear infinite;
+}
+@keyframes loading-stripes {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 17px 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .loading-fill {
+    animation: none;
+  }
 }
 .loading-skip {
   position: relative;

@@ -11,7 +11,7 @@ const SKIP_CSS = boxCss(SKIP_BOX, hashString(SKIP_BOX));
  * while the pictures load. It hides itself at 100% (the app decides). The skip button
  * (optional) hides it at once, even before everything has loaded.
  */
-export function LoadingScreen({ cfg, colours, font, progress, onDismiss }) {
+export function LoadingScreen({ cfg, colours, font, skipFont, progress, onDismiss }) {
   const gif = useMedia("gif", cfg.gif || "");
   const skip = cfg.skip || {};
 
@@ -40,7 +40,7 @@ export function LoadingScreen({ cfg, colours, font, progress, onDismiss }) {
         {`${cfg.text || "Loading"} ${Math.round(progress)}%`}
       </p>
       <div className="loading-bar" aria-hidden="true">
-        <div className="loading-fill" style={{ width: `${progress}%`, background: colours.bar }} />
+        <div className="loading-fill" style={{ width: `${progress}%`, backgroundColor: colours.bar }} />
       </div>
       {skip.on && (
         <>
@@ -50,6 +50,7 @@ export function LoadingScreen({ cfg, colours, font, progress, onDismiss }) {
             className={`loading-skip ${SKIP_BOX}`}
             style={{
               color: colours.skipText,
+              fontFamily: skipFont,
               "--box-bg": colours.skipBorder,
               "--box-inner-bg": colours.background,
               "--box-inset": "3px",
