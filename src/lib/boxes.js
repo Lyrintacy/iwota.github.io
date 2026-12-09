@@ -65,5 +65,7 @@ export function boxCss(name, seed) {
     `@keyframes ${name}-shape { ${shapes.join(" ")} }`,
     `.${name} { animation: ${name}-move ${period}ms ease-in-out infinite alternate; }`,
     `.${name}::before { animation: ${name}-shape ${period}ms ease-in-out infinite alternate; }`,
+    // An inner fill with the same moving outline: a box with a border looks like a wobbly edge.
+    `.${name} > .box-inner { position: absolute; inset: var(--box-inset, 0px); z-index: -1; background: var(--box-inner-bg, transparent); animation: ${name}-shape ${period}ms ease-in-out infinite alternate; }`,
   ].join("\n");
 }

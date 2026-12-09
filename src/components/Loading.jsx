@@ -1,5 +1,10 @@
 import React from "react";
 import { useMedia } from "../lib/media.js";
+import { boxCss, hashString } from "../lib/boxes.js";
+
+// The skip button is drawn like a text box: its edge is the box's wobbly, moving outline.
+const SKIP_BOX = "loading-skip-box";
+const SKIP_CSS = boxCss(SKIP_BOX, hashString(SKIP_BOX));
 
 /**
  * The loading screen: the chosen colour, a looping GIF, a line of text and a progress bar
@@ -38,17 +43,26 @@ export function LoadingScreen({ cfg, colours, font, progress, onDismiss }) {
         <div className="loading-fill" style={{ width: `${progress}%`, background: colours.bar }} />
       </div>
       {skip.on && (
-        <button
-          type="button"
-          className="loading-skip"
-          style={{ color: colours.skipText, borderColor: colours.skipBorder }}
-          onClick={(e) => {
-            e.stopPropagation();
-            onDismiss();
-          }}
-        >
-          {skip.text || "Skip"}
-        </button>
+        <>
+          <style>{SKIP_CSS}</style>
+          <button
+            type="button"
+            className={`loading-skip ${SKIP_BOX}`}
+            style={{
+              color: colours.skipText,
+              "--box-bg": colours.skipBorder,
+              "--box-inner-bg": colours.background,
+              "--box-inset": "3px",
+            }}
+            onClick={(e) => {
+              e.stopPropagation();
+              onDismiss();
+            }}
+          >
+            <span className="box-inner" aria-hidden="true" />
+            <span className="loading-skip-text">{skip.text || "Skip"}</span>
+          </button>
+        </>
       )}
     </div>
   );
