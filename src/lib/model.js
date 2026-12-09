@@ -156,7 +156,7 @@ export const DEFAULT_UI = {
     gifSize: 240,
     gifX: 50,
     gifY: 45,
-    skip: { on: false, text: "Skip", font: "", textColour: 0, borderColour: 0 },
+    skip: { on: false, text: "Skip", font: "", textSize: 18, textColour: 0, boxColour: 0 },
   },
   tabs: { font: "", text: 0, background: 0, active: 0, maxTemporary: 1, slide: true },
   workshop: { font: "", text: 0, background: 0 },

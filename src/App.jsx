@@ -614,7 +614,7 @@ export default function App() {
     text: rootHex(LOADING.textColour) || "#fff",
     bar: rootHex(LOADING.barColour) || "#fff",
     skipText: rootHex(LOADING.skip.textColour) || "#fff",
-    skipBorder: rootHex(LOADING.skip.borderColour) || "#fff",
+    skipBox: rootHex(LOADING.skip.boxColour) || rootHex(LOADING.barColour) || "#fff",
   };
   const rootFont = (id) => {
     const f = (site.fonts || []).find((x) => x.id === id);

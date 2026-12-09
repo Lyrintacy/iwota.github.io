@@ -2724,11 +2724,16 @@ export function Editor({
             options={rootColourOptions}
             onChange={(n) => setUi("loading", { skip: { ...ui.loading.skip, textColour: Number(n) } })}
           />
+          <NumberField
+            label="Skip button text size (px)"
+            value={ui.loading.skip?.textSize ?? 18}
+            onChange={(textSize) => setUi("loading", { skip: { ...ui.loading.skip, textSize } })}
+          />
           <Select
-            label="Skip button square border colour"
-            value={String(ui.loading.skip?.borderColour ?? 0)}
+            label="Skip button box highlight colour"
+            value={String(ui.loading.skip?.boxColour ?? 0)}
             options={rootColourOptions}
-            onChange={(n) => setUi("loading", { skip: { ...ui.loading.skip, borderColour: Number(n) } })}
+            onChange={(n) => setUi("loading", { skip: { ...ui.loading.skip, boxColour: Number(n) } })}
           />
           </Group>
           <Group title="Tab bar (site-wide)">
