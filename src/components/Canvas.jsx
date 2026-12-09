@@ -1,6 +1,7 @@
 import React, { createContext, useContext, useEffect, useLayoutEffect, useRef, useState } from "react";
-import { BUILTIN_TEXT_STYLES, bandTop, contentLayout, cornerRadius, sectionTop, inlineTokens, isBand, itemStyle, pageHeight, panPos, panShift, styleOf, unitFor } from "../lib/model.js";
+import { BUILTIN_TEXT_STYLES, bandTop, contentLayout, cornerRadius, sectionTop, inlineTokens, isBand, itemStyle, mediaUrl, pageHeight, panPos, panShift, styleOf, unitFor } from "../lib/model.js";
 import { useMedia } from "../lib/media.js";
+import { createPortal } from "react-dom";
 import { NavContext, pageHref } from "../lib/nav.js";
 import { boxCss, hashString } from "../lib/boxes.js";
 
@@ -299,14 +300,52 @@ function BandBackground({ section, top, selected }) {
 }
 
 // The picture, video or GIF of an item (hover-only and button GIFs are handled apart).
-function MediaBody({ item }) {
-  return (
+function MediaBody({ item, editing }) {
+  const body = (
     <>
       {item.type === "gif" && item.hoverOnly && !item.button && <HoverGif item={item} />}
       {item.type === "video" && item.hoverOnly && <HoverVideo item={item} />}
       {(item.type === "image" || item.type === "gif" || item.type === "video") &&
         !(item.hoverOnly || item.button) && <Media item={item} />}
       {item.type === "video" && hasVideoLink(item) && <VideoLink link={item.link} />}
+    </>
+  );
+  // Full screen: a click on the picture opens it large (not while editing, and not for links).
+  const zoomable =
+    !editing &&
+    item.fullscreen &&
+    !item.button &&
+    !hasVideoLink(item) &&
+    (item.type === "image" || item.type === "gif" || item.type === "video");
+  return zoomable ? <ZoomOnClick item={item}>{body}</ZoomOnClick> : body;
+}
+
+// Wraps a picture: a click opens it full screen over the page. Escape or a click closes it.
+function ZoomOnClick({ item, children }) {
+  const [open, setOpen] = useState(false);
+  useEffect(() => {
+    if (!open) return;
+    const key = (e) => e.key === "Escape" && setOpen(false);
+    window.addEventListener("keydown", key);
+    return () => window.removeEventListener("keydown", key);
+  }, [open]);
+  const url = mediaUrl(item);
+  return (
+    <>
+      <div className="zoomable" onClick={() => setOpen(true)}>
+        {children}
+      </div>
+      {open &&
+        createPortal(
+          <div className="fullscreen-view" onClick={() => setOpen(false)} role="dialog" aria-modal="true">
+            {item.type === "video" ? (
+              <video src={url} controls autoPlay loop playsInline onClick={(e) => e.stopPropagation()} />
+            ) : (
+              <img src={url} alt={item.alt || ""} />
+            )}
+          </div>,
+          document.body,
+        )}
     </>
   );
 }
@@ -441,7 +480,7 @@ export function Canvas({ page, editing, selectedId, onSelect, selectedSectionId 
         <ButtonItem item={item} editing={editing} />
       )}
       <Captioned item={item}>
-        <MediaBody item={item} />
+        <MediaBody item={item} editing={editing} />
       </Captioned>
     </div>
   );

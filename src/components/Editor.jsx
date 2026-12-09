@@ -2307,6 +2307,13 @@ export function Editor({
                 </>
               )}
 
+              {(item.type === "image" || item.type === "gif" || item.type === "video") && (
+                <Check
+                  label="Click to show full screen"
+                  checked={!!itemView.fullscreen}
+                  onChange={(fullscreen) => patch({ fullscreen })}
+                />
+              )}
               {item.type === "video" && (
                 <>
                   <Check
