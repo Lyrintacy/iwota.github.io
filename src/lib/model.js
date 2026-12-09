@@ -418,6 +418,15 @@ export function itemStyle(item) {
  * "0/profile" -> "images/0/profile.png". The extension is optional; the default
  * depends on the item type. Full http(s) URLs are used as they are.
  */
+/**
+ * Whether a picture opens full screen on click. Set per item; by default plain GIFs
+ * do (not buttons and not hover-only, which already have their own click or hover).
+ */
+export function opensFullScreen(item) {
+  if (typeof item?.fullscreen === "boolean") return item.fullscreen;
+  return item?.type === "gif" && !item.button && !item.hoverOnly;
+}
+
 export function mediaUrl(item) {
   let file = String(item?.file || "")
     .trim()

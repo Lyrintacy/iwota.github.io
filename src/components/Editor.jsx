@@ -1,6 +1,6 @@
 import React, { useEffect, useLayoutEffect, useRef, useState } from "react";
 import images from "virtual:images";
-import { ANCHORS, COLORS, DEFAULT_DESIGN, DEFAULT_UI, DEFAULT_LINK, DEFAULT_MOBILE, DEFAULT_SPEED, DEFAULT_TEXT, ROLES, SIZE_UNITS, TYPES, UNITS, formatAt, isBand, isContent, newItem, newSection, pageSlug, removeColour, toggleFormat, wrapBox, unwrapBox, parseAspect, uid, DEFAULT_CARD, cardsOf, textStyles, TEXT_TAGS, styleOf, BUILTIN_TEXT_STYLES } from "../lib/model.js";
+import { ANCHORS, COLORS, DEFAULT_DESIGN, DEFAULT_UI, DEFAULT_LINK, DEFAULT_MOBILE, DEFAULT_SPEED, DEFAULT_TEXT, ROLES, SIZE_UNITS, TYPES, UNITS, formatAt, isBand, isContent, newItem, newSection, opensFullScreen, pageSlug, removeColour, toggleFormat, wrapBox, unwrapBox, parseAspect, uid, DEFAULT_CARD, cardsOf, textStyles, TEXT_TAGS, styleOf, BUILTIN_TEXT_STYLES } from "../lib/model.js";
 import { hasExt, useMedia } from "../lib/media.js";
 import { fontFamily, orderedItems } from "../lib/model.js";
 
@@ -2310,7 +2310,7 @@ export function Editor({
               {(item.type === "image" || item.type === "gif" || item.type === "video") && (
                 <Check
                   label="Click to show full screen"
-                  checked={!!itemView.fullscreen}
+                  checked={opensFullScreen(itemView)}
                   onChange={(fullscreen) => patch({ fullscreen })}
                 />
               )}

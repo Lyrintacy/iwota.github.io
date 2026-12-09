@@ -1,5 +1,5 @@
 import React, { createContext, useContext, useEffect, useLayoutEffect, useRef, useState } from "react";
-import { BUILTIN_TEXT_STYLES, bandTop, contentLayout, cornerRadius, sectionTop, inlineTokens, isBand, itemStyle, mediaUrl, pageHeight, panPos, panShift, styleOf, unitFor } from "../lib/model.js";
+import { BUILTIN_TEXT_STYLES, bandTop, contentLayout, cornerRadius, sectionTop, inlineTokens, isBand, itemStyle, mediaUrl, opensFullScreen, pageHeight, panPos, panShift, styleOf, unitFor } from "../lib/model.js";
 import { useMedia } from "../lib/media.js";
 import { createPortal } from "react-dom";
 import { NavContext, pageHref } from "../lib/nav.js";
@@ -313,23 +313,51 @@ function MediaBody({ item, editing }) {
   // Full screen: a click on the picture opens it large (not while editing, and not for links).
   const zoomable =
     !editing &&
-    item.fullscreen &&
+    opensFullScreen(item) &&
     !item.button &&
     !hasVideoLink(item) &&
     (item.type === "image" || item.type === "gif" || item.type === "video");
   return zoomable ? <ZoomOnClick item={item}>{body}</ZoomOnClick> : body;
 }
 
-// Wraps a picture: a click opens it full screen over the page. Escape or a click closes it.
+// Wraps a picture. A click opens it over a darker page, with its caption under it.
+// Clicking the picture zooms in, then dragging moves it, and another click zooms out.
+// Clicking the dark background or pressing Escape closes it. Videos play with controls.
 function ZoomOnClick({ item, children }) {
   const [open, setOpen] = useState(false);
+  const [zoomed, setZoomed] = useState(false);
+  const [pan, setPan] = useState({ x: 0, y: 0 });
+  const drag = useRef(null);
+  const moved = useRef(false);
+  const close = () => {
+    setOpen(false);
+    setZoomed(false);
+    setPan({ x: 0, y: 0 });
+  };
   useEffect(() => {
     if (!open) return;
-    const key = (e) => e.key === "Escape" && setOpen(false);
+    const key = (e) => e.key === "Escape" && close();
     window.addEventListener("keydown", key);
     return () => window.removeEventListener("keydown", key);
   }, [open]);
   const url = mediaUrl(item);
+  const caption = String(item.caption || "").trim();
+  const onDown = (e) => {
+    if (!zoomed) return;
+    drag.current = { x: e.clientX, y: e.clientY, px: pan.x, py: pan.y };
+    moved.current = false;
+    e.currentTarget.setPointerCapture?.(e.pointerId);
+  };
+  const onMove = (e) => {
+    if (!drag.current) return;
+    const dx = e.clientX - drag.current.x;
+    const dy = e.clientY - drag.current.y;
+    if (Math.abs(dx) + Math.abs(dy) > 4) moved.current = true;
+    setPan({ x: drag.current.px + dx, y: drag.current.py + dy });
+  };
+  const onUp = () => {
+    drag.current = null;
+  };
   return (
     <>
       <div className="zoomable" onClick={() => setOpen(true)}>
@@ -337,11 +365,32 @@ function ZoomOnClick({ item, children }) {
       </div>
       {open &&
         createPortal(
-          <div className="fullscreen-view" onClick={() => setOpen(false)} role="dialog" aria-modal="true">
+          <div className="fullscreen-view" onClick={close} role="dialog" aria-modal="true">
             {item.type === "video" ? (
               <video src={url} controls autoPlay loop playsInline onClick={(e) => e.stopPropagation()} />
             ) : (
-              <img src={url} alt={item.alt || ""} />
+              <img
+                src={url}
+                alt={item.alt || ""}
+                className={zoomed ? "zoomed" : ""}
+                style={zoomed ? { transform: `translate(${pan.x}px, ${pan.y}px) scale(2.5)` } : undefined}
+                onClick={(e) => {
+                  e.stopPropagation();
+                  if (moved.current) return;
+                  setZoomed((z) => !z);
+                  setPan({ x: 0, y: 0 });
+                }}
+                onPointerDown={onDown}
+                onPointerMove={onMove}
+                onPointerUp={onUp}
+                onPointerCancel={onUp}
+                draggable={false}
+              />
+            )}
+            {caption && (
+              <p className="fullscreen-caption" onClick={(e) => e.stopPropagation()}>
+                {caption}
+              </p>
             )}
           </div>,
           document.body,
