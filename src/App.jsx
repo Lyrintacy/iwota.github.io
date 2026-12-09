@@ -14,6 +14,7 @@ import {
   pageSlug,
   validatePage,
   validateSite,
+  mediaUrl,
 } from "./lib/model.js";
 import { NavContext, pageHref } from "./lib/nav.js";
 import { Canvas, TextStylesContext } from "./components/Canvas.jsx";
@@ -23,6 +24,7 @@ import { ErrorBoundary } from "./components/ErrorBoundary.jsx";
 import { Editor } from "./components/Editor.jsx";
 import { setPanSmoothing, startScrollEffects } from "./lib/scroll.js";
 import { preloadShared } from "./lib/assets.js";
+import { LoadingScreen } from "./components/Loading.jsx";
 
 // Every tab is a JSON file in src/config/pages (named after its id). The main
 // tab is main.json. site.json holds the defaults, the tab order and the fonts.
@@ -291,6 +293,7 @@ export default function App() {
     toggle: { ...DEFAULT_UI.toggle, ...(site.ui?.toggle || {}) },
     buttons: { ...DEFAULT_UI.buttons, ...(site.ui?.buttons || {}) },
     hint: { ...DEFAULT_UI.hint, ...(site.ui?.hint || {}) },
+    loading: { ...DEFAULT_UI.loading, ...(site.ui?.loading || {}), skip: { ...DEFAULT_UI.loading.skip, ...(site.ui?.loading?.skip || {}) } },
   };
   const cap = Math.max(0, Math.floor(Number(ui.tabs.maxTemporary) || 0));
   const fixedIds = tabs.filter((id) => pages[id].showInBar !== false || kept.includes(id));
@@ -518,6 +521,80 @@ export default function App() {
   for (const f of general.fonts || []) vars[`--font-${f.id}`] = fontFamily(f);
   // The tab bar's look: palette colours and a font from the site settings.
   const rootHex = (n) => (n ? site.palette[n - 1] : undefined);
+
+  // Loading screen: shown once per browser (unless turned off), while the pictures load.
+  // The page's fixed overlays are not rendered until everything has loaded.
+  const LOADING = ui.loading;
+  const [loadSeen, setLoadSeen] = useState(() => {
+    try {
+      return localStorage.getItem("loading-seen") === "1";
+    } catch {
+      return false;
+    }
+  });
+  const [loadDone, setLoadDone] = useState(false);
+  const [loadPct, setLoadPct] = useState(0);
+  const showLoad = !!LOADING.on && !loadSeen && !editing;
+  const overlaysReady = !LOADING.on || loadDone;
+  useEffect(() => {
+    if (!LOADING.on) return;
+    const urls = new Set();
+    const add = (type, file) => {
+      const u = file ? mediaUrl({ type, file }) : "";
+      if (u) urls.add(u);
+    };
+    for (const page of Object.values(pages))
+      for (const it of page.items || []) {
+        if (it.type === "image" || it.type === "button") add("image", it.file);
+        if (it.type === "gif") add("gif", it.file);
+        if (it.thumbnail) add("image", it.thumbnail);
+        if (it.yHover?.on) {
+          add("gif", it.yHover.open);
+          add("gif", it.yHover.close);
+        }
+      }
+    add("gif", LOADING.gif);
+    const list = [...urls];
+    if (list.length === 0) {
+      setLoadPct(100);
+      setLoadDone(true);
+      return;
+    }
+    let done = 0;
+    let cancelled = false;
+    const finish = () => {
+      if (cancelled) return;
+      done++;
+      setLoadPct((done / list.length) * 100);
+      if (done === list.length) setLoadDone(true);
+    };
+    const imgs = list.map((u) => {
+      const im = new Image();
+      im.onload = finish;
+      im.onerror = finish;
+      im.src = u;
+      return im;
+    });
+    return () => {
+      cancelled = true;
+      imgs.forEach((im) => (im.onload = im.onerror = null));
+    };
+  }, [LOADING.on]);
+  const dismissLoad = () => {
+    setLoadSeen(true);
+    try {
+      localStorage.setItem("loading-seen", "1");
+    } catch {
+      // Storage can be blocked: the screen then shows on every visit.
+    }
+  };
+  const loadColours = {
+    background: rootHex(LOADING.background) || "#000",
+    text: rootHex(LOADING.textColour) || "#fff",
+    bar: rootHex(LOADING.barColour) || "#fff",
+    skipText: rootHex(LOADING.skip.textColour) || "#fff",
+    skipBorder: rootHex(LOADING.skip.borderColour) || "#fff",
+  };
   const rootFont = (id) => {
     const f = (site.fonts || []).find((x) => x.id === id);
     return f ? fontFamily(f) : undefined;
@@ -589,9 +666,20 @@ export default function App() {
               selectedId={selectedId}
               onSelect={setSelectedId}
               selectedSectionId={selectedSectionId}
+              overlaysReady={overlaysReady}
             />
           </div>
         </div>
+        {showLoad && (
+          <LoadingScreen
+            cfg={LOADING}
+            colours={loadColours}
+            font={LOADING.font ? rootFont(LOADING.font) : undefined}
+            ready={loadDone}
+            progress={loadPct}
+            onDismiss={dismissLoad}
+          />
+        )}
         <button className="edit-toggle" onClick={() => setEditing((v) => !v)}>
           {editing ? "Close workshop" : "Workshop"} <kbd>F2</kbd>
         </button>

@@ -142,6 +142,22 @@ export const DEFAULT_SCROLL = { panSmoothMs: 240 };
 // fonts: "" = the site font, otherwise a font id from site.fonts.
 // maxTemporary: how many hidden tabs opened by a link can hold a slot in the bar.
 export const DEFAULT_UI = {
+  // The loading screen (shown once per browser, while the pictures load). Colours are palette numbers.
+  loading: {
+    on: false,
+    background: 1,
+    text: "Loading",
+    readyText: "Press to show",
+    font: "",
+    textSize: 24,
+    textColour: 0,
+    barColour: 3,
+    gif: "",
+    gifSize: 240,
+    gifX: 50,
+    gifY: 45,
+    skip: { on: false, text: "Skip", textColour: 0, borderColour: 0 },
+  },
   tabs: { font: "", text: 0, background: 0, active: 0, maxTemporary: 1, slide: true },
   workshop: { font: "", text: 0, background: 0 },
   // The Workshop button in the corner: colours (palette numbers, 0 = default) and hidden on phones.

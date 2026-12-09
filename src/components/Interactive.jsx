@@ -191,6 +191,59 @@ export function ButtonItem({ item, editing }) {
   const touch = useRef(false); // the last pointer was a finger or pen
   const rules = useContext(ButtonRulesContext);
   const active = hovered || pinned || autoHover;
+
+  // Y hover GIF (PC): while the mouse's height is inside the button's band, the open GIF
+  // plays over it (stretched to fit, or masked/cropped to it). When the mouse leaves that
+  // band, the closing GIF plays once, then the button is back to normal.
+  const yh = item.yHover || {};
+  const yhOn = !!yh.on && !editing && !(yh.noPhones && phoneNow);
+  const yhOpen = useMedia("gif", yh.open || "");
+  const yhClose = useMedia("gif", yh.close || "");
+  const [yhOver, setYhOver] = useState(false);
+  const [yhPhase, setYhPhase] = useState("idle"); // idle | open | closing
+  useEffect(() => {
+    if (!yhOn) {
+      setYhOver(false);
+      setYhPhase("idle");
+      return;
+    }
+    const inside = (y) => {
+      const r = ref.current?.getBoundingClientRect();
+      return !!r && y >= r.top && y <= r.bottom;
+    };
+    let lastY = null;
+    const move = (e) => {
+      if (e.pointerType && e.pointerType !== "mouse") return; // touch has no height hover
+      lastY = e.clientY;
+      setYhOver(inside(e.clientY));
+    };
+    const leave = () => {
+      lastY = null;
+      setYhOver(false);
+    };
+    const scroll = () => {
+      if (lastY != null) setYhOver(inside(lastY));
+    };
+    window.addEventListener("pointermove", move, { passive: true });
+    window.addEventListener("scroll", scroll, { passive: true });
+    document.documentElement.addEventListener("mouseleave", leave);
+    return () => {
+      window.removeEventListener("pointermove", move);
+      window.removeEventListener("scroll", scroll);
+      document.documentElement.removeEventListener("mouseleave", leave);
+    };
+  }, [yhOn]);
+  useEffect(() => {
+    if (!yhOn) return;
+    if (yhOver) setYhPhase("open");
+    else setYhPhase((p) => (p === "open" ? (yh.close ? "closing" : "idle") : p));
+  }, [yhOver, yhOn]);
+  useEffect(() => {
+    if (yhPhase !== "closing") return;
+    const t = setTimeout(() => setYhPhase("idle"), Math.max(0, Number(yh.closeMs) || 600));
+    return () => clearTimeout(t);
+  }, [yhPhase]);
+  const yhUrl = yhPhase === "open" ? yhOpen.url : yhPhase === "closing" ? yhClose.url : "";
   const waiting = useContext(WaitContext);
   const waitKey = useRef({}).current; // this button's entry in the waiting list
   const opening = useRef(false); // this press opened the card: its link must not follow
@@ -335,6 +388,15 @@ export function ButtonItem({ item, editing }) {
       style={{ "--shake-ms": `${fx.shakeMs}ms`, "--shake-k": String(fx.shakeAmount / 100) }}
     >
       {base && <img className="media" src={base} alt={item.alt || ""} style={{ objectFit: fit }} />}
+      {yhUrl && (
+        <img
+          key={yhPhase}
+          className="media yh-layer"
+          src={yhUrl}
+          alt=""
+          style={{ objectFit: yh.mode === "mask" ? "cover" : "fill" }}
+        />
+      )}
       {isGif && playGif && img.url && (
         <img className="media fade-in" src={img.url} alt={item.alt || ""} style={{ objectFit: fit }} />
       )}

@@ -2371,6 +2371,50 @@ export function Editor({
                     onChange={(fx) => patch({ fx: { ...itemView.fx, ...fx } })}
                   />
                   </Group>
+                  <Group title="Y hover GIF (PC)">
+                    <Check
+                      label="Play a GIF while the mouse is at this button's height"
+                      checked={!!itemView.yHover?.on}
+                      onChange={(on) => patch({ yHover: { ...(itemView.yHover || {}), on } })}
+                    />
+                    {itemView.yHover?.on && (
+                      <>
+                        <FilePath
+                          label="GIF while the mouse is in the button's height"
+                          value={itemView.yHover.open}
+                          type="gif"
+                          placeholder="0/hover"
+                          onChange={(open) => patch({ yHover: { ...itemView.yHover, open } })}
+                        />
+                        <FilePath
+                          label="Closing GIF, played once when the mouse leaves (optional)"
+                          value={itemView.yHover.close}
+                          type="gif"
+                          placeholder="0/close"
+                          onChange={(close) => patch({ yHover: { ...itemView.yHover, close } })}
+                        />
+                        <Select
+                          label="Fit"
+                          value={itemView.yHover.mode || "stretch"}
+                          options={[
+                            ["stretch", "Stretch to the button"],
+                            ["mask", "Mask to the button (crop to fill)"],
+                          ]}
+                          onChange={(mode) => patch({ yHover: { ...itemView.yHover, mode } })}
+                        />
+                        <NumberField
+                          label="Closing GIF length (ms)"
+                          value={itemView.yHover.closeMs ?? 600}
+                          onChange={(closeMs) => patch({ yHover: { ...itemView.yHover, closeMs } })}
+                        />
+                        <Check
+                          label="Turn off on phones"
+                          checked={!!itemView.yHover.noPhones}
+                          onChange={(noPhones) => patch({ yHover: { ...itemView.yHover, noPhones } })}
+                        />
+                      </>
+                    )}
+                  </Group>
                   <Group title="Cards over the button">
                     <CardsFields
                       fx={itemView.fx}
@@ -2588,6 +2632,99 @@ export function Editor({
               : "These are the main tab's settings. Tabs that use the defaults follow them."}{" "}
             Change a tab's settings on the Tabs tab.
           </p>
+          <Group title="Loading screen (site-wide, shown once per browser)">
+          <Check
+            label="Show a loading screen on the first visit"
+            checked={!!ui.loading.on}
+            onChange={(on) => setUi("loading", { on })}
+          />
+          <Field label="Loading text">
+            <input
+              value={ui.loading.text || ""}
+              onChange={(e) => setUi("loading", { text: e.target.value })}
+            />
+          </Field>
+          <Field label="Text when loaded (press to show)">
+            <input
+              value={ui.loading.readyText || ""}
+              onChange={(e) => setUi("loading", { readyText: e.target.value })}
+            />
+          </Field>
+          <Select
+            label="Font"
+            value={ui.loading.font || ""}
+            options={rootFontOptions}
+            onChange={(font) => setUi("loading", { font })}
+          />
+          <NumberField
+            label="Text size (px)"
+            value={ui.loading.textSize}
+            onChange={(textSize) => setUi("loading", { textSize })}
+          />
+          <Select
+            label="Text colour"
+            value={String(ui.loading.textColour)}
+            options={rootColourOptions}
+            onChange={(n) => setUi("loading", { textColour: Number(n) })}
+          />
+          <Select
+            label="Background colour"
+            value={String(ui.loading.background)}
+            options={rootColourOptions}
+            onChange={(n) => setUi("loading", { background: Number(n) })}
+          />
+          <Select
+            label="Progress bar fill colour"
+            value={String(ui.loading.barColour)}
+            options={rootColourOptions}
+            onChange={(n) => setUi("loading", { barColour: Number(n) })}
+          />
+          <FilePath
+            label="Looping GIF"
+            value={ui.loading.gif}
+            type="gif"
+            placeholder="0/loading"
+            onChange={(gif) => setUi("loading", { gif })}
+          />
+          <NumberField
+            label="GIF size (px)"
+            value={ui.loading.gifSize}
+            onChange={(gifSize) => setUi("loading", { gifSize })}
+          />
+          <NumberField
+            label="GIF position: left (% of the screen)"
+            value={ui.loading.gifX}
+            onChange={(gifX) => setUi("loading", { gifX })}
+          />
+          <NumberField
+            label="GIF position: top (% of the screen)"
+            value={ui.loading.gifY}
+            onChange={(gifY) => setUi("loading", { gifY })}
+          />
+          <Check
+            label="Show a skip button (opens the site at once)"
+            checked={!!ui.loading.skip?.on}
+            onChange={(on) => setUi("loading", { skip: { ...ui.loading.skip, on } })}
+          />
+          <Field label="Skip button text">
+            <input
+              value={ui.loading.skip?.text || ""}
+              onChange={(e) => setUi("loading", { skip: { ...ui.loading.skip, text: e.target.value } })}
+            />
+          </Field>
+          <Select
+            label="Skip button text colour"
+            value={String(ui.loading.skip?.textColour ?? 0)}
+            options={rootColourOptions}
+            onChange={(n) => setUi("loading", { skip: { ...ui.loading.skip, textColour: Number(n) } })}
+          />
+          <Select
+            label="Skip button square border colour"
+            value={String(ui.loading.skip?.borderColour ?? 0)}
+            options={rootColourOptions}
+            onChange={(n) => setUi("loading", { skip: { ...ui.loading.skip, borderColour: Number(n) } })}
+          />
+          </Group>
           <Group title="Tab bar (site-wide)">
           <NumberField
             label="Temporary slots for hidden tabs opened by a link"

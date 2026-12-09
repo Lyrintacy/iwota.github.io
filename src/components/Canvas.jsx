@@ -501,7 +501,7 @@ function Captioned({ item, children }) {
  * band, clipped to it), the page items, then screen overlays fixed to the
  * viewport. A frame's percentages refer to that frame.
  */
-export function Canvas({ page, editing, selectedId, onSelect, selectedSectionId }) {
+export function Canvas({ page, editing, selectedId, onSelect, selectedSectionId, overlaysReady = true }) {
   const P = pageHeight(page);
   const layout = contentLayout(page.sections || []);
   const sections = page.sections || [];
@@ -557,7 +557,7 @@ export function Canvas({ page, editing, selectedId, onSelect, selectedSectionId 
           {itemsIn("").map(renderItem)}
         </div>
       </main>
-      {fixed.map((s) => (
+      {overlaysReady && fixed.map((s) => (
         <div
           key={`${s.id}-frame`}
           className={`frame fixed-frame ${editing && selectedSectionId === s.id ? "selected" : ""}`}

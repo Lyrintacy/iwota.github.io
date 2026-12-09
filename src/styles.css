@@ -1218,3 +1218,58 @@ details.group > .group-body {
   overflow-wrap: anywhere;
   cursor: default;
 }
+
+/* Y hover GIF: a layer over the button, stretched or masked (cropped) to it. */
+.fx-body > .yh-layer {
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Loading screen: the chosen colour, a looping GIF, text, a progress bar and an optional skip. */
+.loading-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 20000;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  cursor: default;
+}
+.loading-gif {
+  position: absolute;
+  height: auto;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+.loading-text {
+  margin: 0;
+  position: relative;
+  text-align: center;
+  line-height: 1.3;
+  white-space: pre-line;
+}
+.loading-bar {
+  position: relative;
+  width: min(60vw, 360px);
+  height: 8px;
+  background: rgba(127, 127, 127, 0.35);
+  overflow: hidden;
+}
+.loading-fill {
+  height: 100%;
+  transition: width 0.2s linear;
+}
+.loading-skip {
+  position: relative;
+  margin-top: 8px;
+  padding: 8px 18px;
+  background: transparent;
+  border-width: 2px;
+  border-style: solid;
+  border-radius: 0;
+  font: inherit;
+  cursor: pointer;
+}
