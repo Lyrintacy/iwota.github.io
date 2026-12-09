@@ -81,6 +81,28 @@
     "panSmoothMs": 10
   },
   "ui": {
+    "loading": {
+      "on": true,
+      "background": 4,
+      "text": "Loading",
+      "readyText": "Press to show",
+      "font": "font-5",
+      "textSize": 24,
+      "textColour": 1,
+      "barColour": 3,
+      "gif": "",
+      "gifSize": 240,
+      "gifX": 50,
+      "gifY": 45,
+      "skip": {
+        "on": true,
+        "text": "Skip",
+        "textColour": 4,
+        "borderColour": 2,
+        "font": "font",
+        "textSize": 22
+      }
+    },
     "tabs": {
       "font": "font-5",
       "text": 1,

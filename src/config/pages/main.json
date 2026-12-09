@@ -1129,7 +1129,12 @@
           }
         ]
       },
-      "radius": 3
+      "radius": 3,
+      "yHover": {
+        "on": true,
+        "mode": "mask",
+        "noPhones": true
+      }
     },
     {
       "id": "gif-yr861",
