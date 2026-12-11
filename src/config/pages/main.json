@@ -1132,8 +1132,10 @@
       "radius": 3,
       "yHover": {
         "on": true,
-        "mode": "mask",
-        "noPhones": true
+        "mode": "stretch",
+        "noPhones": true,
+        "open": "ui/Button/ReadmoreOpenPurple.gif",
+        "close": "ui/Button/ReadmoreClosePurple.gif"
       }
     },
     {
@@ -1835,4 +1837,3 @@
     }
   ]
 }
-
