@@ -2389,11 +2389,25 @@ export function Editor({
                           onChange={(open) => patch({ yHover: { ...itemView.yHover, open } })}
                         />
                         <FilePath
+                          label="Last frame (PNG) shown when the opening animation ends (optional; needed in Firefox and Safari)"
+                          value={itemView.yHover.openStill}
+                          type="image"
+                          placeholder="0/hover-end"
+                          onChange={(openStill) => patch({ yHover: { ...itemView.yHover, openStill } })}
+                        />
+                        <FilePath
                           label="Closing animation, played once when the mouse leaves (optional; same formats)"
                           value={itemView.yHover.close}
                           type="anim"
                           placeholder="0/close"
                           onChange={(close) => patch({ yHover: { ...itemView.yHover, close } })}
+                        />
+                        <FilePath
+                          label="Last frame (PNG) shown when the closing animation ends (optional; needed in Firefox and Safari)"
+                          value={itemView.yHover.closeStill}
+                          type="image"
+                          placeholder="0/close-end"
+                          onChange={(closeStill) => patch({ yHover: { ...itemView.yHover, closeStill } })}
                         />
                         <Select
                           label="Fit"

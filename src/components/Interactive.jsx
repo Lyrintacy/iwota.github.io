@@ -200,6 +200,8 @@ export function ButtonItem({ item, editing }) {
   const yhOn = !!yh.on && !editing && !(yh.noPhones && phoneNow);
   const yhOpen = useMedia("anim", yh.open || "");
   const yhClose = useMedia("anim", yh.close || "");
+  const yhOpenStill = useMedia("image", yh.openStill || "");
+  const yhCloseStill = useMedia("image", yh.closeStill || "");
   const [yhOver, setYhOver] = useState(false);
   const [yhPhase, setYhPhase] = useState("idle"); // idle | open | closing
   useEffect(() => {
@@ -240,6 +242,7 @@ export function ButtonItem({ item, editing }) {
     else setYhPhase((p) => (p === "open" ? (yh.close ? "closing" : "idle") : p));
   }, [yhOver, yhOn]);
   const yhUrl = yhPhase === "open" ? yhOpen.url : yhPhase === "closing" ? yhClose.url : "";
+  const yhStill = yhPhase === "open" ? yhOpenStill.url : yhPhase === "closing" ? yhCloseStill.url : "";
   const waiting = useContext(WaitContext);
   const waitKey = useRef({}).current; // this button's entry in the waiting list
   const opening = useRef(false); // this press opened the card: its link must not follow
@@ -388,6 +391,7 @@ export function ButtonItem({ item, editing }) {
         <Motion
           key={yhPhase}
           url={yhUrl}
+          still={yhStill}
           loop={false}
           className="media yh-layer"
           style={{ objectFit: yh.mode === "mask" ? "cover" : "fill" }}

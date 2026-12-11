@@ -562,6 +562,8 @@ export default function App() {
         if (it.yHover?.on) {
           add("anim", it.yHover.open);
           add("anim", it.yHover.close);
+          add("image", it.yHover.openStill);
+          add("image", it.yHover.closeStill);
         }
       }
     add("anim", LOADING.gif);

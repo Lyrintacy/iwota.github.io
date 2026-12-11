@@ -6,9 +6,10 @@ export const VIDEO_RE = /\.(mp4|webm)(\?|#|$)/i;
 
 /**
  * An animation: a muted video when the file is MP4/WebM, else an image (GIF, WebP or PNG).
- * `loop` false plays once and holds the last frame. A video does this natively.
+ * `loop` false plays once and then holds the last frame: a video does this natively; an
+ * image shows `still` (a PNG of its last frame) if given.
  */
-export function Motion({ url, className, style, loop = true, onEnded }) {
+export function Motion({ url, still, className, style, loop = true, onEnded }) {
   if (!url) return null;
   if (VIDEO_RE.test(url))
     return (
@@ -24,6 +25,6 @@ export function Motion({ url, className, style, loop = true, onEnded }) {
         onEnded={onEnded}
       />
     );
-  if (!loop) return <PlayOnce url={url} className={className} style={style} />;
+  if (!loop) return <PlayOnce url={url} still={still} className={className} style={style} />;
   return <img className={className} style={style} src={url} alt="" />;
 }
