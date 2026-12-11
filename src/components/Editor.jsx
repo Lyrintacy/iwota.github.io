@@ -2381,16 +2381,16 @@ export function Editor({
                     {itemView.yHover?.on && (
                       <>
                         <FilePath
-                          label="GIF while the mouse is in the button's height"
+                          label="Video (MP4, fastest) or GIF while the mouse is in the button's height"
                           value={itemView.yHover.open}
-                          type="gif"
+                          type="video"
                           placeholder="0/hover"
                           onChange={(open) => patch({ yHover: { ...itemView.yHover, open } })}
                         />
                         <FilePath
-                          label="Closing GIF, played once when the mouse leaves (optional)"
+                          label="Closing video or GIF, played once when the mouse leaves (optional)"
                           value={itemView.yHover.close}
-                          type="gif"
+                          type="video"
                           placeholder="0/close"
                           onChange={(close) => patch({ yHover: { ...itemView.yHover, close } })}
                         />
@@ -2680,9 +2680,9 @@ export function Editor({
             onChange={(n) => setUi("loading", { barColour: Number(n) })}
           />
           <FilePath
-            label="Looping GIF"
+            label="Looping video (MP4, fastest) or GIF"
             value={ui.loading.gif}
-            type="gif"
+            type="video"
             placeholder="0/loading"
             onChange={(gif) => setUi("loading", { gif })}
           />

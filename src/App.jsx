@@ -25,6 +25,7 @@ import { Editor } from "./components/Editor.jsx";
 import { setPanSmoothing, startScrollEffects } from "./lib/scroll.js";
 import { preloadShared } from "./lib/assets.js";
 import { LoadingScreen } from "./components/Loading.jsx";
+import { VIDEO_RE } from "./components/Motion.jsx";
 
 // Every tab is a JSON file in src/config/pages (named after its id). The main
 // tab is main.json. site.json holds the defaults, the tab order and the fonts.
@@ -559,11 +560,11 @@ export default function App() {
         if (it.type === "gif") add("gif", it.file);
         if (it.thumbnail) add("image", it.thumbnail);
         if (it.yHover?.on) {
-          add("gif", it.yHover.open);
-          add("gif", it.yHover.close);
+          add("video", it.yHover.open);
+          add("video", it.yHover.close);
         }
       }
-    add("gif", LOADING.gif);
+    add("video", LOADING.gif);
     const list = [...urls];
     if (list.length === 0) {
       setLoadPct(100);
@@ -578,7 +579,17 @@ export default function App() {
       setLoadPct((done / list.length) * 100);
       if (done === list.length) setLoadDone(true);
     };
-    const imgs = list.map((u) => {
+    // Videos are fetched as video (fast to start); pictures and GIFs as images.
+    const loaders = list.map((u) => {
+      if (VIDEO_RE.test(u)) {
+        const v = document.createElement("video");
+        v.preload = "auto";
+        v.muted = true;
+        v.onloadeddata = finish;
+        v.onerror = finish;
+        v.src = u;
+        return v;
+      }
       const im = new Image();
       im.onload = finish;
       im.onerror = finish;
@@ -587,7 +598,7 @@ export default function App() {
     });
     return () => {
       cancelled = true;
-      imgs.forEach((im) => (im.onload = im.onerror = null));
+      loaders.forEach((el) => (el.onload = el.onloadeddata = el.onerror = null));
     };
   }, [LOADING.on, loadRun]);
   const dismissLoad = () => {
