@@ -1,5 +1,6 @@
 import React from "react";
 import { useMedia } from "../lib/media.js";
+import { Motion } from "./Motion.jsx";
 import { boxCss, hashString } from "../lib/boxes.js";
 
 // The skip button is a text-box highlight: a filled box with a wobbly, moving edge.
@@ -12,16 +13,15 @@ const SKIP_CSS = boxCss(SKIP_BOX, hashString(SKIP_BOX));
  * (optional) hides it at once, even before everything has loaded.
  */
 export function LoadingScreen({ cfg, colours, font, skipFont, progress, onDismiss }) {
-  const gif = useMedia("gif", cfg.gif || "");
+  const gif = useMedia("video", cfg.gif || "");
   const skip = cfg.skip || {};
 
   return (
     <div className="loading-screen" role="dialog" aria-label="Loading" style={{ background: colours.background }}>
       {gif.url && (
-        <img
+        <Motion
           className="loading-gif"
-          src={gif.url}
-          alt=""
+          url={gif.url}
           style={{
             width: `${Number(cfg.gifSize) || 240}px`,
             left: `${Number(cfg.gifX) || 0}%`,

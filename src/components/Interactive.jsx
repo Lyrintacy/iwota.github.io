@@ -1,6 +1,7 @@
 import React, { createContext, useContext, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { useMedia } from "../lib/media.js";
+import { Motion } from "./Motion.jsx";
 import { onPointer, refreshHover, useHoverRegion } from "../lib/hover.js";
 import { DEFAULT_CARD, DEFAULT_FX, DEFAULT_LINK, cardsOf, cornerRadius, parseAspect } from "../lib/model.js";
 import { NavContext, pageHref } from "../lib/nav.js";
@@ -197,8 +198,8 @@ export function ButtonItem({ item, editing }) {
   // band, the closing GIF plays once, then the button is back to normal.
   const yh = item.yHover || {};
   const yhOn = !!yh.on && !editing && !(yh.noPhones && phoneNow);
-  const yhOpen = useMedia("gif", yh.open || "");
-  const yhClose = useMedia("gif", yh.close || "");
+  const yhOpen = useMedia("video", yh.open || "");
+  const yhClose = useMedia("video", yh.close || "");
   const [yhOver, setYhOver] = useState(false);
   const [yhPhase, setYhPhase] = useState("idle"); // idle | open | closing
   useEffect(() => {
@@ -389,11 +390,12 @@ export function ButtonItem({ item, editing }) {
     >
       {base && <img className="media" src={base} alt={item.alt || ""} style={{ objectFit: fit }} />}
       {yhUrl && (
-        <img
+        <Motion
           key={yhPhase}
+          url={yhUrl}
+          loop={yhPhase === "open"}
+          onEnded={() => setYhPhase((p) => (p === "closing" ? "idle" : p))}
           className="media yh-layer"
-          src={yhUrl}
-          alt=""
           style={{ objectFit: yh.mode === "mask" ? "cover" : "fill" }}
         />
       )}
