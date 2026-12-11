@@ -662,6 +662,34 @@ export function bandTop(section, pageH) {
 }
 
 /**
+ * After sections are reordered (`after`, the new list; `before`, the old one), each
+ * top band and each bottom band takes a place in its group's slots: the first slot
+ * is where the group began, and the gaps between slots are kept. Bands that stay
+ * in their group move to the slot their new position calls for. Content sections
+ * stack in list order (contentLayout), and their children move with their band.
+ */
+export function slideBands(before, after) {
+  const group = (s) => (isBand(s) && !isContent(s) ? (s.anchor === "bottom" ? "bottom" : "top") : "");
+  const num = (v) => Number(v) || 0;
+  const starts = new Map();
+  for (const g of ["top", "bottom"]) {
+    const slots = before
+      .filter((s) => group(s) === g)
+      .sort((a, b) => num(a.start) - num(b.start));
+    const moved = after.filter((s) => group(s) === g);
+    if (slots.length < 2 || moved.length !== slots.length) continue;
+    let cursor = num(slots[0].start);
+    moved.forEach((s, k) => {
+      starts.set(s.id, cursor);
+      const next = slots[k + 1];
+      const gap = next ? num(next.start) - (num(slots[k].start) + num(slots[k].height)) : 0;
+      cursor += num(s.height) + gap;
+    });
+  }
+  return after.map((s) => (starts.has(s.id) ? { ...s, start: starts.get(s.id) } : s));
+}
+
+/**
  * Content sections stack in list order: each starts where the one before it ends
  * (plus its own gap, `start`) and is `height` tall. Returns each one's top and the
  * bottom of the stack.

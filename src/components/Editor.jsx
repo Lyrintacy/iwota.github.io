@@ -2,7 +2,7 @@ import React, { useEffect, useLayoutEffect, useRef, useState } from "react";
 import images from "virtual:images";
 import { ANCHORS, COLORS, DEFAULT_DESIGN, DEFAULT_UI, DEFAULT_LINK, DEFAULT_MOBILE, DEFAULT_SPEED, DEFAULT_TEXT, ROLES, SIZE_UNITS, TYPES, UNITS, formatAt, isBand, isContent, newItem, newSection, opensFullScreen, pageSlug, removeColour, toggleFormat, wrapBox, unwrapBox, parseAspect, uid, DEFAULT_CARD, cardsOf, textStyles, TEXT_TAGS, styleOf, BUILTIN_TEXT_STYLES } from "../lib/model.js";
 import { hasExt, useMedia } from "../lib/media.js";
-import { fontFamily, orderedItems } from "../lib/model.js";
+import { fontFamily, orderedItems, slideBands } from "../lib/model.js";
 
 const TYPE_LABEL = {
   button: "Button",
@@ -1480,7 +1480,13 @@ export function Editor({
   // Drag and drop reorders lists (sections and items here; cards and fonts below).
   const moveIn = (key, from, to) =>
     setPage((p) => ({ ...p, [key]: moveIdx(p[key] || [], from, to) }));
-  const sectionRow = useReorder((from, to) => moveIn("sections", from, to), !phone);
+  // Top and bottom bands keep their slots on the page (slideBands); their items move with them.
+  const reorderSections = (from, to) =>
+    setPage((p) => {
+      const list = p.sections || [];
+      return { ...p, sections: slideBands(list, moveIdx(list, from, to)) };
+    });
+  const sectionRow = useReorder((from, to) => reorderSections(from, to), !phone);
   const itemRow = useReorder(
     (from, to) => (phone ? writePhoneOrder((ids) => moveIdx(ids, from, to)) : moveIn("items", from, to)),
     true,
@@ -1507,24 +1513,50 @@ export function Editor({
     setPage((p) => ({ ...p, sections: [...(p.sections || []), created] }));
     setSelectedSectionId(created.id);
   };
-  const moveSection = (delta) =>
-    setPage((p) => {
-      const list = [...(p.sections || [])];
-      const to = sIdx + delta;
-      if (to < 0 || to >= list.length) return p;
-      [list[sIdx], list[to]] = [list[to], list[sIdx]];
-      return { ...p, sections: list };
-    });
+  const moveSection = (delta) => {
+    const to = sIdx + delta;
+    if (to < 0 || to >= sections.length) return;
+    reorderSections(sIdx, to);
+  };
+  // The copy gets copies of the items inside the section, and their phone overrides.
   const duplicateSection = () => {
     const copy = {
       ...structuredClone(section),
       id: uid("section"),
       start: isContent(section) ? 0 : isBand(section) ? section.start + section.height : 0,
     };
+    const kids = page.items.filter((i) => i.parent === section.id);
+    const kidIds = Object.fromEntries(kids.map((k) => [k.id, uid(k.type)]));
+    const newKids = kids.map((k) => ({ ...structuredClone(k), id: kidIds[k.id], parent: copy.id }));
     setPage((p) => {
       const list = [...(p.sections || [])];
       list.splice(sIdx + 1, 0, copy);
-      return { ...p, sections: list };
+      const m = p.mobile;
+      let mobile = m;
+      if (m) {
+        const items = { ...(m.items || {}) };
+        kids.forEach((k) => {
+          if (m.items?.[k.id]) items[kidIds[k.id]] = structuredClone(m.items[k.id]);
+        });
+        const sectionsOver = { ...(m.sections || {}) };
+        if (m.sections?.[section.id]) sectionsOver[copy.id] = structuredClone(m.sections[section.id]);
+        // Phone order: each copy goes right after the item it copies.
+        let itemOrder = m.itemOrder;
+        if (itemOrder?.length) {
+          itemOrder = [...itemOrder];
+          kids.forEach((k) => {
+            const at = itemOrder.indexOf(k.id);
+            if (at >= 0) itemOrder.splice(at + 1, 0, kidIds[k.id]);
+          });
+        }
+        mobile = { ...m, items, sections: sectionsOver, ...(itemOrder ? { itemOrder } : {}) };
+      }
+      return {
+        ...p,
+        sections: list,
+        items: [...p.items, ...newKids],
+        ...(mobile ? { mobile } : {}),
+      };
     });
     setSelectedSectionId(copy.id);
   };
