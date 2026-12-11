@@ -1134,8 +1134,8 @@
         "on": true,
         "mode": "stretch",
         "noPhones": true,
-        "open": "ui/Button/ReadmoreOpenPurple.gif",
-        "close": "ui/Button/ReadmoreClosePurple.gif"
+        "open": "ui/Button/ReadmoreOpenPurple-ezgif.com-gif-to-webp-converter.webp",
+        "close": "ui/Button/ReadmoreClosePurple-ezgif.com-gif-to-webp-converter.webp"
       }
     },
     {
@@ -1168,7 +1168,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "PolarProtocol/IMG_4659.GIF",
+      "file": "PolarProtocol/PPAvatar.png",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
