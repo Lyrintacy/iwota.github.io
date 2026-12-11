@@ -560,11 +560,11 @@ export default function App() {
         if (it.type === "gif") add("gif", it.file);
         if (it.thumbnail) add("image", it.thumbnail);
         if (it.yHover?.on) {
-          add("video", it.yHover.open);
-          add("video", it.yHover.close);
+          add("anim", it.yHover.open);
+          add("anim", it.yHover.close);
         }
       }
-    add("video", LOADING.gif);
+    add("anim", LOADING.gif);
     const list = [...urls];
     if (list.length === 0) {
       setLoadPct(100);

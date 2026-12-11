@@ -198,8 +198,8 @@ export function ButtonItem({ item, editing }) {
   // band, the closing GIF plays once, then the button is back to normal.
   const yh = item.yHover || {};
   const yhOn = !!yh.on && !editing && !(yh.noPhones && phoneNow);
-  const yhOpen = useMedia("video", yh.open || "");
-  const yhClose = useMedia("video", yh.close || "");
+  const yhOpen = useMedia("anim", yh.open || "");
+  const yhClose = useMedia("anim", yh.close || "");
   const [yhOver, setYhOver] = useState(false);
   const [yhPhase, setYhPhase] = useState("idle"); // idle | open | closing
   useEffect(() => {

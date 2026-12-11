@@ -1,11 +1,12 @@
 import React from "react";
+import { PlayOnce } from "../lib/anim.jsx";
 
-// A video file (MP4 or WebM) is the fastest, smallest way to show an animation. A GIF still works.
+// A video file (MP4 or WebM) is the fastest, smallest way to show an animation.
 export const VIDEO_RE = /\.(mp4|webm)(\?|#|$)/i;
 
 /**
- * A looping (or one-time) animation: a muted video when the file is MP4/WebM, else an image.
- * `onEnded` fires when a video finishes (not for a GIF, which the caller times itself).
+ * An animation: a muted video when the file is MP4/WebM, else an image (GIF, WebP or PNG).
+ * `loop` false plays once and holds the last frame. A video does this natively.
  */
 export function Motion({ url, className, style, loop = true, onEnded }) {
   if (!url) return null;
@@ -23,5 +24,6 @@ export function Motion({ url, className, style, loop = true, onEnded }) {
         onEnded={onEnded}
       />
     );
+  if (!loop) return <PlayOnce url={url} className={className} style={style} />;
   return <img className={className} style={style} src={url} alt="" />;
 }

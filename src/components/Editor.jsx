@@ -698,6 +698,7 @@ const KINDS = {
   picture: /\.(png|jpe?g|gif|mp4|webm)$/i,
   gif: /\.gif$/i,
   video: /\.(mp4|webm)$/i,
+  anim: /\.(mp4|webm|webp|png|gif)$/i,
 };
 function imageChoices(type) {
   const files = images.filter((f) => KINDS[type]?.test(f));
@@ -734,7 +735,7 @@ function FilePath({ label, value: rawValue, type, onChange, placeholder }) {
         ))}
       </datalist>
       <div className="file-preview">
-        {url && type !== "video" && <img src={url} alt="" />}
+        {url && !/\.(mp4|webm)$/i.test(url) && <img src={url} alt="" />}
         <span className="hint">
           {value.trim() ? (
             <>
@@ -2381,16 +2382,16 @@ export function Editor({
                     {itemView.yHover?.on && (
                       <>
                         <FilePath
-                          label="Video (MP4, fastest) or GIF while the mouse is in the button's height"
+                          label="Animation while the mouse is in the button's height (MP4 or WebM fastest; WebP, PNG or GIF)"
                           value={itemView.yHover.open}
-                          type="video"
+                          type="anim"
                           placeholder="0/hover"
                           onChange={(open) => patch({ yHover: { ...itemView.yHover, open } })}
                         />
                         <FilePath
-                          label="Closing video or GIF, played once when the mouse leaves (optional)"
+                          label="Closing animation, played once when the mouse leaves (optional; same formats)"
                           value={itemView.yHover.close}
-                          type="video"
+                          type="anim"
                           placeholder="0/close"
                           onChange={(close) => patch({ yHover: { ...itemView.yHover, close } })}
                         />
@@ -2675,9 +2676,9 @@ export function Editor({
             onChange={(n) => setUi("loading", { barColour: Number(n) })}
           />
           <FilePath
-            label="Looping video (MP4, fastest) or GIF"
+            label="Looping animation (MP4 or WebM fastest; WebP, PNG or GIF)"
             value={ui.loading.gif}
-            type="video"
+            type="anim"
             placeholder="0/loading"
             onChange={(gif) => setUi("loading", { gif })}
           />

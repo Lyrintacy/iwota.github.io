@@ -13,7 +13,7 @@ const SKIP_CSS = boxCss(SKIP_BOX, hashString(SKIP_BOX));
  * (optional) hides it at once, even before everything has loaded.
  */
 export function LoadingScreen({ cfg, colours, font, skipFont, progress, onDismiss }) {
-  const gif = useMedia("video", cfg.gif || "");
+  const gif = useMedia("anim", cfg.gif || "");
   const skip = cfg.skip || {};
 
   return (

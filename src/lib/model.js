@@ -185,7 +185,7 @@ export const DEFAULT_MOBILE = {
   sections: {},
 };
 const COLOR_CODE = { n: "text", s: "secondary", h: "highlight" };
-const DEFAULT_EXT = { image: "png", gif: "gif", video: "mp4", animated: "png" };
+const DEFAULT_EXT = { image: "png", gif: "gif", video: "mp4", anim: "mp4", animated: "png" };
 
 export function uid(prefix) {
   return `${prefix}-${Math.random().toString(36).slice(2, 7)}`;

@@ -4,17 +4,20 @@ import { mediaUrl } from "./model.js";
 // Extensions tried, in order, when a path is typed without one.
 export const CANDIDATES = {
   // Upper-case variants too: hosting is case-sensitive and many files are .JPEG/.PNG.
-  image: ["png", "PNG", "jpeg", "JPEG", "jpg", "JPG"],
-  gif: ["gif", "GIF"],
+  image: ["png", "PNG", "jpeg", "JPEG", "jpg", "JPG", "webp", "WEBP"],
+  gif: ["gif", "GIF", "webp", "WEBP", "png", "PNG"],
   video: ["mp4", "MP4", "webm", "WEBM"],
+  // Y-hover and loading animations: a video, or an animated WebP, PNG or GIF.
+  anim: ["mp4", "MP4", "webm", "WEBM", "webp", "WEBP", "png", "PNG", "gif", "GIF"],
   // A picture that may be a still or an animated GIF (card pictures).
-  picture: ["png", "PNG", "jpeg", "JPEG", "jpg", "JPG", "gif", "GIF"],
+  picture: ["png", "PNG", "jpeg", "JPEG", "jpg", "JPG", "webp", "WEBP", "gif", "GIF"],
 };
+const VIDEO_EXT = /\.(mp4|webm)$/i;
 export const hasExt = (file = "") => /\.[a-z0-9]+$/i.test(file.split("/").pop());
 const isUrl = (file) => /^https?:\/\//i.test(file);
 
 // Works from the dev server, GitHub Pages and file:// (no fetch needed).
-function loads(url, type) {
+function loads(url, isVideo) {
   return new Promise((resolve) => {
     const done = (ok) => {
       clearTimeout(timer);
@@ -22,8 +25,8 @@ function loads(url, type) {
     };
     const timer = setTimeout(() => done(false), 8000);
     try {
-      const el = type === "video" ? document.createElement("video") : new Image();
-      if (type === "video") {
+      const el = isVideo ? document.createElement("video") : new Image();
+      if (isVideo) {
         el.preload = "metadata";
         el.onloadedmetadata = () => done(true);
       } else el.onload = () => done(true);
@@ -45,7 +48,7 @@ export function findExtension(file, type) {
       key,
       (async () => {
         for (const ext of CANDIDATES[type] || []) {
-          if (await loads(mediaUrl({ type, file: `${file}.${ext}` }), type)) return ext;
+          if (await loads(mediaUrl({ type, file: `${file}.${ext}` }), VIDEO_EXT.test(ext))) return ext;
         }
         return null;
       })(),
