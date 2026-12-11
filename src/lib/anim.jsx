@@ -148,7 +148,7 @@ async function readAuto(url) {
  * if none is given, the last frame the browser reads. The parent remounts it (via `key`)
  * to play again.
  */
-export function PlayOnce({ url, still = "", className, style }) {
+export function PlayOnce({ url, still = "", className, style, onEnded }) {
   const [timing, setTiming] = useState(null);
   const [freeze, setFreeze] = useState("");
   const [done, setDone] = useState(false);
@@ -160,7 +160,10 @@ export function PlayOnce({ url, still = "", className, style }) {
     setFreeze(still || "");
     setDone(false);
     animTiming(url).then((t) => {
-      if (live && t) setTiming(t);
+      if (!live) return;
+      // Not an animation (or its length is unknown): it is already at its end.
+      if (t) setTiming(t);
+      else setDone(true);
     });
     if (!still)
       animAuto(url).then((a) => {
@@ -178,6 +181,11 @@ export function PlayOnce({ url, still = "", className, style }) {
     const t = setTimeout(() => setDone(true), Math.max(0, left));
     return () => clearTimeout(t);
   }, [timing, freeze]);
+  const endRef = useRef(onEnded);
+  endRef.current = onEnded;
+  useEffect(() => {
+    if (done) endRef.current?.();
+  }, [done]);
   const src = done && freeze ? freeze : url;
   return <img className={className} style={style} src={src} alt="" />;
 }

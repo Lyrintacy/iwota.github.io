@@ -236,11 +236,31 @@ export function ButtonItem({ item, editing }) {
       document.documentElement.removeEventListener("mouseleave", leave);
     };
   }, [yhOn]);
+  // The opening clip always plays to its end. If the mouse left before that, the
+  // closing clip starts as soon as the opening clip ends (it is not cut short).
+  const yhOpenedRef = useRef(false); // the opening clip has reached its end
+  const yhLeftRef = useRef(false); // the mouse left while the opening clip was playing
+  const yhClosing = () => setYhPhase(yh.close ? "closing" : "idle");
   useEffect(() => {
     if (!yhOn) return;
-    if (yhOver) setYhPhase("open");
-    else setYhPhase((p) => (p === "open" ? (yh.close ? "closing" : "idle") : p));
+    if (yhOver) {
+      yhLeftRef.current = false;
+      if (yhPhase !== "open") {
+        yhOpenedRef.current = false;
+        setYhPhase("open");
+      }
+    } else if (yhPhase === "open") {
+      if (yhOpenedRef.current) yhClosing();
+      else yhLeftRef.current = true;
+    }
   }, [yhOver, yhOn]);
+  const yhOpened = () => {
+    yhOpenedRef.current = true;
+    if (yhLeftRef.current) {
+      yhLeftRef.current = false;
+      yhClosing();
+    }
+  };
   const yhUrl = yhPhase === "open" ? yhOpen.url : yhPhase === "closing" ? yhClose.url : "";
   const yhStill = yhPhase === "open" ? yhOpenStill.url : yhPhase === "closing" ? yhCloseStill.url : "";
   const waiting = useContext(WaitContext);
@@ -393,6 +413,7 @@ export function ButtonItem({ item, editing }) {
           url={yhUrl}
           still={yhStill}
           loop={false}
+          onEnded={yhPhase === "open" ? yhOpened : undefined}
           className="media yh-layer"
           style={{ objectFit: yh.mode === "mask" ? "cover" : "fill" }}
         />

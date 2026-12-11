@@ -9,6 +9,7 @@ export const VIDEO_RE = /\.(mp4|webm)(\?|#|$)/i;
  * `loop` false plays once and then holds the last frame: a video does this natively; an
  * image shows `still` (a PNG of its last frame) if given.
  */
+// `onEnded` fires when a play-once animation reaches its last frame.
 export function Motion({ url, still, className, style, loop = true, onEnded }) {
   if (!url) return null;
   if (VIDEO_RE.test(url))
@@ -25,6 +26,9 @@ export function Motion({ url, still, className, style, loop = true, onEnded }) {
         onEnded={onEnded}
       />
     );
-  if (!loop) return <PlayOnce url={url} still={still} className={className} style={style} />;
+  if (!loop)
+    return (
+      <PlayOnce url={url} still={still} className={className} style={style} onEnded={onEnded} />
+    );
   return <img className={className} style={style} src={url} alt="" />;
 }
