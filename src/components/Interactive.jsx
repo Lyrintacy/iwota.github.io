@@ -239,11 +239,6 @@ export function ButtonItem({ item, editing }) {
     if (yhOver) setYhPhase("open");
     else setYhPhase((p) => (p === "open" ? (yh.close ? "closing" : "idle") : p));
   }, [yhOver, yhOn]);
-  useEffect(() => {
-    if (yhPhase !== "closing") return;
-    const t = setTimeout(() => setYhPhase("idle"), Math.max(0, Number(yh.closeMs) || 600));
-    return () => clearTimeout(t);
-  }, [yhPhase]);
   const yhUrl = yhPhase === "open" ? yhOpen.url : yhPhase === "closing" ? yhClose.url : "";
   const waiting = useContext(WaitContext);
   const waitKey = useRef({}).current; // this button's entry in the waiting list
@@ -393,8 +388,7 @@ export function ButtonItem({ item, editing }) {
         <Motion
           key={yhPhase}
           url={yhUrl}
-          loop={yhPhase === "open"}
-          onEnded={() => setYhPhase((p) => (p === "closing" ? "idle" : p))}
+          loop={false}
           className="media yh-layer"
           style={{ objectFit: yh.mode === "mask" ? "cover" : "fill" }}
         />

@@ -2403,11 +2403,6 @@ export function Editor({
                           ]}
                           onChange={(mode) => patch({ yHover: { ...itemView.yHover, mode } })}
                         />
-                        <NumberField
-                          label="Closing GIF length (ms)"
-                          value={itemView.yHover.closeMs ?? 600}
-                          onChange={(closeMs) => patch({ yHover: { ...itemView.yHover, closeMs } })}
-                        />
                         <Check
                           label="Turn off on phones"
                           checked={!!itemView.yHover.noPhones}
