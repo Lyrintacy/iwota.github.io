@@ -1,0 +1,14 @@
+{
+  "id": "nana-into-the-banana",
+  "title": "Nana Into The Banana",
+  "useDefaults": true,
+  "showInBar": false,
+  "keepWhenOpened": false,
+  "canvas": {
+    "height": 1200,
+    "designWidth": 1200,
+    "designHeight": 800
+  },
+  "items": [],
+  "sections": []
+}

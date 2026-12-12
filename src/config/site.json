@@ -3,14 +3,15 @@
   "tabs": [
     "main",
     "polar-protocol",
-    "cv"
+    "cv",
+    "nana-into-the-banana"
   ],
   "palette": [
-    "#ebf7cc",
-    "#f6b0d8",
-    "#6257df",
-    "#67186b",
-    "#03300a",
+    "#fff8eb",
+    "#fe6d74",
+    "#ffcb77",
+    "#24e5d2",
+    "#2684a8",
     "#ffffff",
     "#b1ff3d",
     "#ff47a0"
