@@ -24,8 +24,8 @@ import { ErrorBoundary } from "./components/ErrorBoundary.jsx";
 import { Editor } from "./components/Editor.jsx";
 import { setPanSmoothing, startScrollEffects } from "./lib/scroll.js";
 import { preloadShared } from "./lib/assets.js";
+import { loadFile, needsLoad, pageAssetUrls } from "./lib/pageAssets.js";
 import { LoadingScreen } from "./components/Loading.jsx";
-import { VIDEO_RE } from "./components/Motion.jsx";
 
 // Every tab is a JSON file in src/config/pages (named after its id). The main
 // tab is main.json. site.json holds the defaults, the tab order and the fonts.
@@ -523,22 +523,17 @@ export default function App() {
   // The tab bar's look: palette colours and a font from the site settings.
   const rootHex = (n) => (n ? site.palette[n - 1] : undefined);
 
-  // Loading screen: shown once per browser (unless turned off), while the pictures load.
-  // The page's fixed overlays are not rendered until everything has loaded.
+  // Loading screen: shown whenever a file the main page needs is not in the browser's
+  // cache yet (checked on each visit), while the files load. The page's fixed overlays
+  // are not rendered until everything has loaded.
   const LOADING = ui.loading;
-  const [loadSeen, setLoadSeen] = useState(() => {
-    try {
-      return localStorage.getItem("loading-seen") === "1";
-    } catch {
-      return false;
-    }
-  });
+  const [needLoad, setNeedLoad] = useState(null); // null: checking; true/false
   const [loadDone, setLoadDone] = useState(false);
   const [loadPct, setLoadPct] = useState(0);
   const [loadRun, setLoadRun] = useState(0); // counts each test run, so the pictures are checked again
   const [preview, setPreview] = useState(false); // shown by the test button: not marked as seen
   const previewRef = useRef(false);
-  const showLoad = (!!LOADING.on && !loadSeen && !editing) || preview;
+  const showLoad = (!!LOADING.on && needLoad === true && !editing) || preview;
   const overlaysReady = !LOADING.on || loadDone;
   const previewLoading = () => {
     previewRef.current = true;
@@ -549,58 +544,30 @@ export default function App() {
   };
   useEffect(() => {
     if (!LOADING.on && loadRun === 0) return;
-    const urls = new Set();
-    const add = (type, file) => {
-      const u = file ? mediaUrl({ type, file }) : "";
-      if (u) urls.add(u);
-    };
-    for (const page of Object.values(pages))
-      for (const it of page.items || []) {
-        if (it.type === "image" || it.type === "button") add("image", it.file);
-        if (it.type === "gif") add("gif", it.file);
-        if (it.thumbnail) add("image", it.thumbnail);
-        if (it.yHover?.on) {
-          add("anim", it.yHover.open);
-          add("anim", it.yHover.close);
-          add("image", it.yHover.openStill);
-          add("image", it.yHover.closeStill);
-        }
-      }
-    add("anim", LOADING.gif);
-    const list = [...urls];
-    if (list.length === 0) {
-      setLoadPct(100);
-      setLoadDone(true);
-      return;
-    }
-    let done = 0;
     let cancelled = false;
-    const finish = () => {
+    (async () => {
+      const page = pages.main || Object.values(pages)[0];
+      const list = page ? await pageAssetUrls(page, site, LOADING.gif) : [];
+      const pending = await Promise.all(list.map(needsLoad));
       if (cancelled) return;
-      done++;
-      setLoadPct((done / list.length) * 100);
-      if (done === list.length) setLoadDone(true);
-    };
-    // Videos are fetched as video (fast to start); pictures and GIFs as images.
-    const loaders = list.map((u) => {
-      if (VIDEO_RE.test(u)) {
-        const v = document.createElement("video");
-        v.preload = "auto";
-        v.muted = true;
-        v.onloadeddata = finish;
-        v.onerror = finish;
-        v.src = u;
-        return v;
+      setNeedLoad(pending.some(Boolean));
+      if (list.length === 0) {
+        setLoadPct(100);
+        setLoadDone(true);
+        return;
       }
-      const im = new Image();
-      im.onload = finish;
-      im.onerror = finish;
-      im.src = u;
-      return im;
-    });
+      let done = 0;
+      list.forEach((u) =>
+        loadFile(u).then(() => {
+          if (cancelled) return;
+          done++;
+          setLoadPct((done / list.length) * 100);
+          if (done === list.length) setLoadDone(true);
+        }),
+      );
+    })();
     return () => {
       cancelled = true;
-      loaders.forEach((el) => (el.onload = el.onloadeddata = el.onerror = null));
     };
   }, [LOADING.on, loadRun]);
   const dismissLoad = () => {
@@ -609,12 +576,7 @@ export default function App() {
       previewRef.current = false;
       return;
     }
-    setLoadSeen(true);
-    try {
-      localStorage.setItem("loading-seen", "1");
-    } catch {
-      // Storage can be blocked: the screen then shows on every visit.
-    }
+    setNeedLoad(false);
   };
   // Loaded: the screen hides itself at once (a short moment at 100%).
   useEffect(() => {
