@@ -4,14 +4,16 @@
     "main",
     "polar-protocol",
     "cv",
-    "nana-into-the-banana"
+    "nana-into-the-banana",
+    "dontmindme",
+    "jupitershinesonyou"
   ],
   "palette": [
-    "#fff8eb",
-    "#fe6d74",
-    "#ffcb77",
-    "#24e5d2",
-    "#2684a8",
+    "#ecf7cd",
+    "#f7b0d8",
+    "#6357df",
+    "#67186b",
+    "#033009",
     "#ffffff",
     "#b1ff3d",
     "#ff47a0"

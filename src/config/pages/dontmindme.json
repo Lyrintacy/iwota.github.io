@@ -1,0 +1,95 @@
+{
+  "id": "dontmindme",
+  "title": "DontMindMe",
+  "useDefaults": false,
+  "showInBar": false,
+  "keepWhenOpened": false,
+  "canvas": {
+    "height": 1200,
+    "designWidth": 1200,
+    "designHeight": 800
+  },
+  "items": [],
+  "sections": [],
+  "settings": {
+    "palette": [
+      "#eeeeee",
+      "#ffb59c",
+      "#ff507b",
+      "#a21595",
+      "#1a183f",
+      "#ffffff",
+      "#b1ff3d",
+      "#ff47a0"
+    ],
+    "roles": {
+      "background": 4,
+      "text": 1,
+      "secondary": 5,
+      "highlight": 2
+    },
+    "text": {
+      "body": 16,
+      "h1": 56,
+      "h2": 36,
+      "h3": 24
+    },
+    "fonts": [
+      {
+        "id": "serif",
+        "name": "Serif",
+        "family": "Georgia, \"Times New Roman\", serif",
+        "file": ""
+      },
+      {
+        "id": "rounded",
+        "name": "Rounded",
+        "family": "\"Trebuchet MS\", Verdana, sans-serif",
+        "file": ""
+      },
+      {
+        "id": "mono",
+        "name": "Monospace",
+        "family": "ui-monospace, Menlo, Consolas, monospace",
+        "file": ""
+      },
+      {
+        "id": "font",
+        "name": "Sans",
+        "family": "Comic Sans MS",
+        "file": "Comic Sans MS.ttf"
+      },
+      {
+        "id": "font-2",
+        "name": "Kids",
+        "family": "KidsplaypersonaluseBold-YzjBy",
+        "file": "KidsplaypersonaluseBold-YzjBy.otf"
+      },
+      {
+        "id": "font-3",
+        "name": "Papyrus",
+        "family": "papyrus",
+        "file": "papyrus.ttf"
+      },
+      {
+        "id": "font-4",
+        "name": "Mario",
+        "family": "SuperMabroz-j93xO",
+        "file": "SuperMabroz-j93xO.ttf"
+      },
+      {
+        "id": "font-5",
+        "name": "Dahlia",
+        "family": "dahlia-bold",
+        "file": "dahlia-bold.otf"
+      }
+    ],
+    "textStyles": [
+      {
+        "id": "secondary-text",
+        "name": "Secondary Text",
+        "tag": "p"
+      }
+    ]
+  }
+}
