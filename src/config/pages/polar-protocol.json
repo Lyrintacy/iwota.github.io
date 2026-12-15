@@ -5,27 +5,26 @@
   "showInBar": true,
   "keepWhenOpened": false,
   "canvas": {
-    "height": 2148,
+    "height": 3589,
     "designWidth": 1200,
     "designHeight": 800
   },
   "items": [
     {
-      "id": "h1-polar-protocol-0-0",
       "type": "text",
       "name": "",
       "parent": "section-polar-protocol-0",
       "h": {
-        "anchor": "stretch",
-        "offset": 56,
-        "offsetEnd": 56,
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
         "unit": "px",
-        "size": 100,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 40,
+        "offset": 110,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -41,27 +40,28 @@
         "axis": "x"
       },
       "text": "The Polar Protocol",
-      "font": "",
+      "font": "font-5",
       "level": "h1",
       "align": "left",
-      "color": "3"
+      "color": "3",
+      "id": "text-polar-protocol-0-1",
+      "size": 60
     },
     {
-      "id": "p-polar-protocol-0-1",
       "type": "text",
       "name": "",
       "parent": "section-polar-protocol-0",
       "h": {
-        "anchor": "stretch",
-        "offset": 56,
-        "offsetEnd": 56,
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
         "unit": "px",
-        "size": 100,
+        "size": 500,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 132,
+        "offset": 280,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -76,28 +76,66 @@
         "on": false,
         "axis": "x"
       },
-      "text": "A top-down arcade shooter. A robot snowman fights Heat Inc. to protect the polar ice caps: shoot enemies until they freeze into snowballs, then roll them through the crowd.",
-      "font": "",
-      "level": "p",
+      "text": "A top-down arcade shooter. A robot snowman fights Heat Inc. to protect the polar ice caps.",
+      "font": "font",
+      "level": "h3",
       "align": "left",
-      "color": "3"
+      "color": "3",
+      "id": "text-polar-protocol-0-2",
+      "size": 26
     },
     {
-      "id": "p-polar-protocol-0-2",
       "type": "text",
       "name": "",
       "parent": "section-polar-protocol-0",
       "h": {
-        "anchor": "stretch",
-        "offset": 56,
-        "offsetEnd": 56,
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
         "unit": "px",
-        "size": 100,
+        "size": 480,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 208,
+        "offset": 430,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Shoot enemies until they freeze into snowballs, then roll them through the crowd. Every enemy a snowball hits multiplies your score.",
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": "3",
+      "id": "text-polar-protocol-0-3",
+      "size": 18
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-polar-protocol-0",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 480,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 580,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -113,22 +151,517 @@
         "axis": "x"
       },
       "text": "**Windows · Top-down shooter · Name your own price**",
-      "font": "",
+      "font": "font",
       "level": "p",
       "align": "left",
-      "color": "3"
+      "color": "3",
+      "id": "text-polar-protocol-0-4",
+      "size": 18
     },
     {
-      "id": "video-polar-protocol-0-3",
+      "id": "panel-polar-protocol-0-5",
+      "type": "image",
+      "name": "Ice panel",
+      "parent": "section-polar-protocol-0",
+      "h": {
+        "anchor": "start",
+        "offset": 650,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 470,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 640,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 2
+    },
+    {
+      "id": "video-polar-protocol-0-6",
       "type": "video",
       "name": "Video placeholder: gameplay: shoot, freeze, roll",
       "parent": "section-polar-protocol-0",
       "h": {
-        "anchor": "stretch",
-        "offset": 56,
-        "offsetEnd": 56,
+        "anchor": "start",
+        "offset": 690,
+        "offsetEnd": 0,
         "unit": "px",
-        "size": 100,
+        "size": 390,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 120,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 470,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "poster": "",
+      "controls": true,
+      "loop": false,
+      "autoplay": false,
+      "caption": "Video placeholder: gameplay: shoot, freeze, roll. Swap in an MP4 later.",
+      "captionPosition": "below",
+      "captionColour": "4",
+      "captionSize": 14,
+      "phoneOnly": false,
+      "radius": 25,
+      "mute": false,
+      "link": {
+        "kind": "page",
+        "url": "",
+        "section": "",
+        "page": "polar-protocol",
+        "newTab": false
+      }
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-polar-protocol-1",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 1040,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 70,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Shoot. Freeze. Roll.",
+      "font": "font-5",
+      "level": "h2",
+      "align": "left",
+      "color": "3",
+      "id": "text-polar-protocol-1-1",
+      "size": 36
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-polar-protocol-1",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 300,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 170,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "01 Shoot",
+      "font": "font-5",
+      "level": "h3",
+      "align": "left",
+      "color": "3",
+      "id": "text-polar-protocol-1-2",
+      "size": 24
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-polar-protocol-1",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 300,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 215,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Hit an enemy several times to turn it into a snowball. Each hit counts.",
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": "3",
+      "id": "text-polar-protocol-1-3",
+      "size": 18
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-polar-protocol-1",
+      "h": {
+        "anchor": "start",
+        "offset": 460,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 300,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 250,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "02 Freeze",
+      "font": "font-5",
+      "level": "h3",
+      "align": "left",
+      "color": "3",
+      "id": "text-polar-protocol-1-4",
+      "size": 24
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-polar-protocol-1",
+      "h": {
+        "anchor": "start",
+        "offset": 460,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 300,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 295,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "A frozen enemy is immobilised. Reposition the snowball before you throw it, so a bad spot never costs you the shot.",
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": "3",
+      "id": "text-polar-protocol-1-5",
+      "size": 18
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-polar-protocol-1",
+      "h": {
+        "anchor": "start",
+        "offset": 840,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 300,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 330,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "03 Roll",
+      "font": "font-5",
+      "level": "h3",
+      "align": "left",
+      "color": "3",
+      "id": "text-polar-protocol-1-6",
+      "size": 24
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-polar-protocol-1",
+      "h": {
+        "anchor": "start",
+        "offset": 840,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 300,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 375,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Roll it in any direction, bouncing it through the crowd. The score multiplies with every enemy it takes out.",
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": "3",
+      "id": "text-polar-protocol-1-7",
+      "size": 18
+    },
+    {
+      "id": "video-polar-protocol-2-1",
+      "type": "video",
+      "name": "Video placeholder: a big snowball rolling through a group of enemies",
+      "parent": "section-polar-protocol-2",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 560,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 400,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "poster": "",
+      "controls": true,
+      "loop": false,
+      "autoplay": false,
+      "caption": "Video placeholder: a big snowball rolling through a group of enemies. Swap in an MP4 later.",
+      "captionPosition": "below",
+      "captionColour": "5",
+      "captionSize": 14,
+      "phoneOnly": false,
+      "radius": 25,
+      "mute": false,
+      "link": {
+        "kind": "page",
+        "url": "",
+        "section": "",
+        "page": "polar-protocol",
+        "newTab": false
+      }
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-polar-protocol-2",
+      "h": {
+        "anchor": "start",
+        "offset": 700,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 420,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 90,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "All directions, not two",
+      "font": "font-5",
+      "level": "h2",
+      "align": "left",
+      "color": "5",
+      "id": "text-polar-protocol-2-2",
+      "size": 36
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-polar-protocol-2",
+      "h": {
+        "anchor": "start",
+        "offset": 700,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 420,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 160,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Snow Bros rolls its snowball left or right. Here you roll it in any direction, so the angle is yours to choose.",
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": "5",
+      "id": "text-polar-protocol-2-3",
+      "size": 18
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-polar-protocol-2",
+      "h": {
+        "anchor": "start",
+        "offset": 700,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 420,
         "sizeUnit": "px"
       },
       "v": {
@@ -136,42 +669,6 @@
         "offset": 260,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 360,
-        "sizeUnit": "px"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "file": "",
-      "poster": "",
-      "controls": true,
-      "loop": false,
-      "autoplay": false
-    },
-    {
-      "id": "caption-polar-protocol-0-3",
-      "type": "text",
-      "name": "",
-      "parent": "section-polar-protocol-0",
-      "h": {
-        "anchor": "stretch",
-        "offset": 56,
-        "offsetEnd": 56,
-        "unit": "px",
-        "size": 100,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 636,
-        "offsetEnd": 0,
-        "unit": "px",
         "size": 0,
         "sizeUnit": "auto"
       },
@@ -184,316 +681,508 @@
         "on": false,
         "axis": "x"
       },
-      "text": "{box1-3:Video placeholder: gameplay: shoot, freeze, roll. Swap in an MP4 later.}",
-      "font": "",
+      "text": "The top-down view opens more angles, and where an enemy stands matters more. Repositioning the snowball before you fire keeps every spot useful.",
+      "font": "font",
       "level": "p",
       "align": "left",
-      "color": "3"
+      "color": "5",
+      "id": "text-polar-protocol-2-4",
+      "size": 18
     },
     {
-      "id": "h2-polar-protocol-1-0",
-      "type": "text",
-      "name": "",
-      "parent": "section-polar-protocol-1",
-      "h": {
-        "anchor": "stretch",
-        "offset": 56,
-        "offsetEnd": 56,
-        "unit": "px",
-        "size": 100,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 40,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "Freeze, then roll",
-      "font": "",
-      "level": "h2",
-      "align": "left",
-      "color": "4"
-    },
-    {
-      "id": "p-polar-protocol-1-1",
-      "type": "text",
-      "name": "",
-      "parent": "section-polar-protocol-1",
-      "h": {
-        "anchor": "stretch",
-        "offset": 56,
-        "offsetEnd": 56,
-        "unit": "px",
-        "size": 100,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 112,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "Inspired by Snow Bros. Shooting an enemy several times turns it into a snowball. You can roll that snowball in any direction, not just left or right, and each enemy it hits multiplies the score.",
-      "font": "",
-      "level": "p",
-      "align": "left",
-      "color": "4"
-    },
-    {
-      "id": "p-polar-protocol-1-2",
-      "type": "text",
-      "name": "",
-      "parent": "section-polar-protocol-1",
-      "h": {
-        "anchor": "stretch",
-        "offset": 56,
-        "offsetEnd": 56,
-        "unit": "px",
-        "size": 100,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 188,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "Reposition the snowball before you throw it, so a poor enemy position never locks you out of a good shot.",
-      "font": "",
-      "level": "p",
-      "align": "left",
-      "color": "4"
-    },
-    {
-      "id": "video-polar-protocol-1-3",
-      "type": "video",
-      "name": "Video placeholder: rolling a big snowball through a group of enemies",
-      "parent": "section-polar-protocol-1",
-      "h": {
-        "anchor": "stretch",
-        "offset": 56,
-        "offsetEnd": 56,
-        "unit": "px",
-        "size": 100,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 240,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 360,
-        "sizeUnit": "px"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "file": "",
-      "poster": "",
-      "controls": true,
-      "loop": false,
-      "autoplay": false
-    },
-    {
-      "id": "caption-polar-protocol-1-3",
-      "type": "text",
-      "name": "",
-      "parent": "section-polar-protocol-1",
-      "h": {
-        "anchor": "stretch",
-        "offset": 56,
-        "offsetEnd": 56,
-        "unit": "px",
-        "size": 100,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 616,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "{box2-4:Video placeholder: rolling a big snowball through a group of enemies. Swap in an MP4 later.}",
-      "font": "",
-      "level": "p",
-      "align": "left",
-      "color": "4"
-    },
-    {
-      "id": "h2-polar-protocol-2-0",
-      "type": "text",
-      "name": "",
-      "parent": "section-polar-protocol-2",
-      "h": {
-        "anchor": "stretch",
-        "offset": 56,
-        "offsetEnd": 56,
-        "unit": "px",
-        "size": 100,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 40,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "Designing the enemies",
-      "font": "",
-      "level": "h2",
-      "align": "left",
-      "color": "5"
-    },
-    {
-      "id": "p-polar-protocol-2-1",
-      "type": "text",
-      "name": "",
-      "parent": "section-polar-protocol-2",
-      "h": {
-        "anchor": "stretch",
-        "offset": 56,
-        "offsetEnd": 56,
-        "unit": "px",
-        "size": 100,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 112,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "**Shooter:** stationary, fires at the player.\n**Bouncer:** chases the player and bursts when in range.\n**King:** dashes at the target and leaves delayed explosions.",
-      "font": "",
-      "level": "p",
-      "align": "left",
-      "color": "5"
-    },
-    {
-      "id": "p-polar-protocol-2-2",
-      "type": "text",
-      "name": "",
-      "parent": "section-polar-protocol-2",
-      "h": {
-        "anchor": "stretch",
-        "offset": 56,
-        "offsetEnd": 56,
-        "unit": "px",
-        "size": 100,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 212,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "**Special enemies** are immune to regular shots and only break when hit by a big snowball. This pushes players to use the snowball mechanic to progress.",
-      "font": "",
-      "level": "p",
-      "align": "left",
-      "color": "5"
-    },
-    {
-      "id": "h2-polar-protocol-3-0",
       "type": "text",
       "name": "",
       "parent": "section-polar-protocol-3",
       "h": {
-        "anchor": "stretch",
-        "offset": 56,
-        "offsetEnd": 56,
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
         "unit": "px",
-        "size": 100,
+        "size": 1040,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 40,
+        "offset": 60,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Three kinds of enemy",
+      "font": "font-5",
+      "level": "h2",
+      "align": "left",
+      "color": "4",
+      "id": "text-polar-protocol-3-1",
+      "size": 36
+    },
+    {
+      "id": "panel-polar-protocol-3-2",
+      "type": "image",
+      "name": "Shooter card",
+      "parent": "section-polar-protocol-3",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 320,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 150,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 300,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 1
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-polar-protocol-3",
+      "h": {
+        "anchor": "start",
+        "offset": 106,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 268,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 176,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Shooter",
+      "font": "font-5",
+      "level": "h3",
+      "align": "left",
+      "color": "3",
+      "id": "text-polar-protocol-3-3",
+      "size": 24
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-polar-protocol-3",
+      "h": {
+        "anchor": "start",
+        "offset": 106,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 268,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 230,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Stays in place and fires at you once you're in range.",
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": "3",
+      "id": "text-polar-protocol-3-4",
+      "size": 18
+    },
+    {
+      "id": "panel-polar-protocol-3-5",
+      "type": "image",
+      "name": "Bouncer card",
+      "parent": "section-polar-protocol-3",
+      "h": {
+        "anchor": "start",
+        "offset": 440,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 320,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 200,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 300,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 1
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-polar-protocol-3",
+      "h": {
+        "anchor": "start",
+        "offset": 466,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 268,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 226,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Bouncer",
+      "font": "font-5",
+      "level": "h3",
+      "align": "left",
+      "color": "3",
+      "id": "text-polar-protocol-3-6",
+      "size": 24
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-polar-protocol-3",
+      "h": {
+        "anchor": "start",
+        "offset": 466,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 268,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 280,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Chases you, then bursts when you're in range, on a cooldown.",
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": "3",
+      "id": "text-polar-protocol-3-7",
+      "size": 18
+    },
+    {
+      "id": "panel-polar-protocol-3-8",
+      "type": "image",
+      "name": "King card",
+      "parent": "section-polar-protocol-3",
+      "h": {
+        "anchor": "start",
+        "offset": 800,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 320,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 250,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 300,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 1
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-polar-protocol-3",
+      "h": {
+        "anchor": "start",
+        "offset": 826,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 268,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 276,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "King",
+      "font": "font-5",
+      "level": "h3",
+      "align": "left",
+      "color": "3",
+      "id": "text-polar-protocol-3-9",
+      "size": 24
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-polar-protocol-3",
+      "h": {
+        "anchor": "start",
+        "offset": 826,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 268,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 330,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Dashes at your position, overshooting if it can, and leaves delayed explosions.",
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": "3",
+      "id": "text-polar-protocol-3-10",
+      "size": 18
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-polar-protocol-3",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 1040,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 600,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "**Special enemies** are immune to regular shots. Only a big snowball can break them, which forces you to use the snowball mechanic to progress.",
+      "font": "font",
+      "level": "h3",
+      "align": "left",
+      "color": "4",
+      "id": "text-polar-protocol-3-11",
+      "size": 26
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-polar-protocol-4",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 560,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -509,27 +1198,28 @@
         "axis": "x"
       },
       "text": "My role",
-      "font": "",
+      "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "1"
+      "color": "1",
+      "id": "text-polar-protocol-4-1",
+      "size": 36
     },
     {
-      "id": "p-polar-protocol-3-1",
       "type": "text",
       "name": "",
-      "parent": "section-polar-protocol-3",
+      "parent": "section-polar-protocol-4",
       "h": {
-        "anchor": "stretch",
-        "offset": 56,
-        "offsetEnd": 56,
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
         "unit": "px",
-        "size": 100,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 112,
+        "offset": 150,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -544,28 +1234,29 @@
         "on": false,
         "axis": "x"
       },
-      "text": "I was the **Product Owner**. With other designers I set the pitch, core gameplay and game loop.",
-      "font": "",
-      "level": "p",
+      "text": "I was the Product Owner. With other designers I set the pitch, core gameplay and game loop.",
+      "font": "font",
+      "level": "h3",
       "align": "left",
-      "color": "1"
+      "color": "1",
+      "id": "text-polar-protocol-4-2",
+      "size": 26
     },
     {
-      "id": "p-polar-protocol-3-2",
       "type": "text",
       "name": "",
-      "parent": "section-polar-protocol-3",
+      "parent": "section-polar-protocol-4",
       "h": {
-        "anchor": "stretch",
-        "offset": 56,
-        "offsetEnd": 56,
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
         "unit": "px",
-        "size": 100,
+        "size": 540,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 164,
+        "offset": 290,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -580,28 +1271,29 @@
         "on": false,
         "axis": "x"
       },
-      "text": "I ran quality assurance, directed artists through the Lead Artist, distributed tasks across the programmers so the project stayed cohesive, and kept the producers up to date.",
-      "font": "",
+      "text": "I ran quality assurance, directed artists through the Lead Artist, and split tasks across the programmers so the project stayed cohesive. I also kept the producers up to date.",
+      "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1"
+      "color": "1",
+      "id": "text-polar-protocol-4-3",
+      "size": 18
     },
     {
-      "id": "p-polar-protocol-3-3",
       "type": "text",
       "name": "",
-      "parent": "section-polar-protocol-3",
+      "parent": "section-polar-protocol-4",
       "h": {
-        "anchor": "stretch",
-        "offset": 56,
-        "offsetEnd": 56,
+        "anchor": "start",
+        "offset": 700,
+        "offsetEnd": 0,
         "unit": "px",
-        "size": 100,
+        "size": 420,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 240,
+        "offset": 100,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -616,28 +1308,251 @@
         "on": false,
         "axis": "x"
       },
-      "text": "**3 weeks · Team of 13 · Unity**",
-      "font": "",
-      "level": "p",
+      "text": "13",
+      "font": "font-5",
+      "level": "h1",
       "align": "left",
-      "color": "1"
+      "color": "1",
+      "id": "text-polar-protocol-4-4",
+      "size": 64
     },
     {
-      "id": "p-polar-protocol-3-4",
       "type": "text",
       "name": "",
-      "parent": "section-polar-protocol-3",
+      "parent": "section-polar-protocol-4",
       "h": {
-        "anchor": "stretch",
-        "offset": 56,
-        "offsetEnd": 56,
+        "anchor": "start",
+        "offset": 700,
+        "offsetEnd": 0,
         "unit": "px",
-        "size": 100,
+        "size": 420,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 292,
+        "offset": 170,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "people on the team",
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": "1",
+      "id": "text-polar-protocol-4-5",
+      "size": 18
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-polar-protocol-4",
+      "h": {
+        "anchor": "start",
+        "offset": 700,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 420,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 260,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "3",
+      "font": "font-5",
+      "level": "h1",
+      "align": "left",
+      "color": "1",
+      "id": "text-polar-protocol-4-6",
+      "size": 64
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-polar-protocol-4",
+      "h": {
+        "anchor": "start",
+        "offset": 700,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 420,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 330,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "weeks of production",
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": "1",
+      "id": "text-polar-protocol-4-7",
+      "size": 18
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-polar-protocol-4",
+      "h": {
+        "anchor": "start",
+        "offset": 700,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 420,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 420,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Unity",
+      "font": "font-5",
+      "level": "h1",
+      "align": "left",
+      "color": "1",
+      "id": "text-polar-protocol-4-8",
+      "size": 64
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-polar-protocol-4",
+      "h": {
+        "anchor": "start",
+        "offset": 700,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 420,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 490,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "the engine",
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": "1",
+      "id": "text-polar-protocol-4-9",
+      "size": 18
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-polar-protocol-5",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 1040,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 70,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Try the snowball for yourself",
+      "font": "font-5",
+      "level": "h2",
+      "align": "left",
+      "color": "3",
+      "id": "text-polar-protocol-5-1",
+      "size": 36
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-polar-protocol-5",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 1040,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 130,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -653,10 +1568,12 @@
         "axis": "x"
       },
       "text": "[Play it on itch.io](https://futuregames.itch.io/thepolarprotocol)",
-      "font": "",
+      "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1"
+      "color": "3",
+      "id": "text-polar-protocol-5-2",
+      "size": 18
     }
   ],
   "sections": [
@@ -666,7 +1583,7 @@
       "name": "Hero",
       "anchor": "top",
       "start": 0,
-      "height": 728,
+      "height": 880,
       "background": 1,
       "overlay": {
         "colour": 1,
@@ -676,11 +1593,11 @@
     {
       "id": "section-polar-protocol-1",
       "kind": "band",
-      "name": "Mechanic",
+      "name": "Three beats",
       "anchor": "top",
-      "start": 728,
-      "height": 708,
-      "background": 2,
+      "start": 880,
+      "height": 547,
+      "background": 1,
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -689,10 +1606,10 @@
     {
       "id": "section-polar-protocol-2",
       "kind": "band",
-      "name": "Design",
+      "name": "Why it works",
       "anchor": "top",
-      "start": 1436,
-      "height": 328,
+      "start": 1427,
+      "height": 576,
       "background": 3,
       "overlay": {
         "colour": 1,
@@ -702,11 +1619,37 @@
     {
       "id": "section-polar-protocol-3",
       "kind": "band",
-      "name": "Role",
+      "name": "Enemies",
       "anchor": "top",
-      "start": 1764,
-      "height": 384,
+      "start": 2003,
+      "height": 768,
+      "background": 2,
+      "overlay": {
+        "colour": 1,
+        "opacity": 0
+      }
+    },
+    {
+      "id": "section-polar-protocol-4",
+      "kind": "band",
+      "name": "My role",
+      "anchor": "top",
+      "start": 2771,
+      "height": 578,
       "background": 4,
+      "overlay": {
+        "colour": 1,
+        "opacity": 0
+      }
+    },
+    {
+      "id": "section-polar-protocol-5",
+      "kind": "band",
+      "name": "Play",
+      "anchor": "top",
+      "start": 3349,
+      "height": 240,
+      "background": 1,
       "overlay": {
         "colour": 1,
         "opacity": 0
