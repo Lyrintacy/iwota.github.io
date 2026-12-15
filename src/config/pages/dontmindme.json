@@ -5,7 +5,7 @@
   "showInBar": false,
   "keepWhenOpened": false,
   "canvas": {
-    "height": 17238,
+    "height": 17812,
     "designWidth": 1200,
     "designHeight": 800
   },
@@ -16,10 +16,10 @@
       "parent": "section-dontmindme-0",
       "h": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 1040,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -53,15 +53,15 @@
       "parent": "section-dontmindme-0",
       "h": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 1040,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 208,
+        "offset": 308,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -90,15 +90,15 @@
       "parent": "section-dontmindme-0",
       "h": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 1040,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 316,
+        "offset": 456,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -122,61 +122,24 @@
       "size": 16
     },
     {
-      "type": "text",
-      "name": "",
-      "parent": "section-dontmindme-0",
-      "h": {
-        "anchor": "start",
-        "offset": 80,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 1040,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 354.0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "[PLAY ON ITCH.IO](https://futuregames.itch.io/dontmindme)",
-      "font": "font",
-      "level": "p",
-      "align": "left",
-      "color": "1",
-      "id": "text-dontmindme-0-4",
-      "size": 20
-    },
-    {
-      "id": "panel-dontmindme-0-5",
+      "id": "panel-dontmindme-0-4",
       "type": "image",
       "name": "Media placeholder",
       "parent": "section-dontmindme-0",
       "h": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 1040,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 414.0,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 420,
+        "size": 352,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -217,7 +180,7 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 1
+      "emptyColour": 4
     },
     {
       "type": "text",
@@ -225,15 +188,15 @@
       "parent": "section-dontmindme-0",
       "h": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 1040,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 844.0,
+        "offset": 466,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -253,7 +216,7 @@
       "level": "p",
       "align": "left",
       "color": "1",
-      "id": "text-dontmindme-0-6",
+      "id": "text-dontmindme-0-5",
       "size": 16
     },
     {
@@ -262,10 +225,10 @@
       "parent": "section-dontmindme-1",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 80.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 196.0,
+        "size": 236.0,
         "sizeUnit": "px"
       },
       "v": {
@@ -289,7 +252,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "3",
+      "color": "4",
       "id": "text-dontmindme-1-1",
       "size": 16
     },
@@ -299,10 +262,10 @@
       "parent": "section-dontmindme-1",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 80.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 196.0,
+        "size": 236.0,
         "sizeUnit": "px"
       },
       "v": {
@@ -326,7 +289,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "3",
+      "color": "4",
       "id": "text-dontmindme-1-2",
       "size": 24
     },
@@ -336,10 +299,10 @@
       "parent": "section-dontmindme-1",
       "h": {
         "anchor": "start",
-        "offset": 388.0,
+        "offset": 348.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 196.0,
+        "size": 236.0,
         "sizeUnit": "px"
       },
       "v": {
@@ -363,7 +326,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "3",
+      "color": "4",
       "id": "text-dontmindme-1-3",
       "size": 16
     },
@@ -373,10 +336,10 @@
       "parent": "section-dontmindme-1",
       "h": {
         "anchor": "start",
-        "offset": 388.0,
+        "offset": 348.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 196.0,
+        "size": 236.0,
         "sizeUnit": "px"
       },
       "v": {
@@ -400,7 +363,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "3",
+      "color": "4",
       "id": "text-dontmindme-1-4",
       "size": 24
     },
@@ -413,7 +376,7 @@
         "offset": 616.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 196.0,
+        "size": 236.0,
         "sizeUnit": "px"
       },
       "v": {
@@ -437,7 +400,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "3",
+      "color": "4",
       "id": "text-dontmindme-1-5",
       "size": 16
     },
@@ -450,7 +413,7 @@
         "offset": 616.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 196.0,
+        "size": 236.0,
         "sizeUnit": "px"
       },
       "v": {
@@ -474,7 +437,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "3",
+      "color": "4",
       "id": "text-dontmindme-1-6",
       "size": 24
     },
@@ -484,10 +447,10 @@
       "parent": "section-dontmindme-1",
       "h": {
         "anchor": "start",
-        "offset": 844.0,
+        "offset": 884.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 196.0,
+        "size": 236.0,
         "sizeUnit": "px"
       },
       "v": {
@@ -511,7 +474,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "3",
+      "color": "4",
       "id": "text-dontmindme-1-7",
       "size": 16
     },
@@ -521,10 +484,10 @@
       "parent": "section-dontmindme-1",
       "h": {
         "anchor": "start",
-        "offset": 844.0,
+        "offset": 884.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 196.0,
+        "size": 236.0,
         "sizeUnit": "px"
       },
       "v": {
@@ -548,7 +511,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "3",
+      "color": "4",
       "id": "text-dontmindme-1-8",
       "size": 24
     },
@@ -558,10 +521,10 @@
       "parent": "section-dontmindme-1",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -585,7 +548,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "3",
+      "color": "4",
       "id": "text-dontmindme-1-9",
       "size": 20
     },
@@ -595,10 +558,10 @@
       "parent": "section-dontmindme-2",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -632,10 +595,10 @@
       "parent": "section-dontmindme-2",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -655,7 +618,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "*Don't Mind Me* is a 3D stealth-action game in which the player takes control of a dungeon mimic defending its treasure from an invading D&D adventuring party.\n\nArmed with a multi-purpose tongue, the player can manipulate objects, traverse the dungeon, activate environmental traps and ambush unsuspecting adventurers. Each run features a procedurally generated dungeon and a randomly assembled party, creating different encounters and opportunities for the player.\n\nThe project had already established its theme and genre when I joined. My challenge was to expand that initial concept into an engaging gameplay experience, particularly by finding ways to make the fantasy of playing as a mimic work within a fast-paced stealth-action game.",
+      "text": "*Don't Mind Me* is a 3D stealth-action game in which the player takes control of a dungeon mimic defending its treasure from an invading D&D adventuring party.\n\n**Armed with a multi-purpose tongue, the player can manipulate objects, traverse the dungeon, activate environmental traps and ambush unsuspecting adventurers.** Each run features a procedurally generated dungeon and a randomly assembled party, creating different encounters and opportunities for the player.\n\n**The project had already established its theme and genre when I joined.** My challenge was to expand that initial concept into an engaging gameplay experience, particularly by finding ways to make the fantasy of playing as a mimic work within a fast-paced stealth-action game.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -670,18 +633,18 @@
       "parent": "section-dontmindme-2",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 636,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 340,
+        "size": 352,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -722,7 +685,7 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 1
+      "emptyColour": 4
     },
     {
       "type": "text",
@@ -730,15 +693,15 @@
       "parent": "section-dontmindme-2",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 986,
+        "offset": 466,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -767,10 +730,10 @@
       "parent": "section-dontmindme-3",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -804,15 +767,15 @@
       "parent": "section-dontmindme-3",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 212,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -841,15 +804,15 @@
       "parent": "section-dontmindme-3",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 218,
+        "offset": 300,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -864,7 +827,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "A mimic is fundamentally a stationary creature. Its most recognisable behaviour is disguising itself as an ordinary treasure chest and waiting for unsuspecting adventurers to approach.\n\nThis presented an interesting design challenge. We wanted to create a stealth-action experience around a character whose defining characteristic was remaining in one place.\n\nA common approach in stealth games is to give the player superior mobility or a wider range of actions than their opponents. This often allows players to overcome much stronger enemies through their ability to move, react and exploit opportunities.\n\nRather than following that convention, we wanted to preserve the mimic's unusual nature while giving it enough agency to support engaging gameplay.\n\nOur solution was to build the experience around one of the creature's most recognisable features: its long tongue.\n\nInstead of treating it as a simple attack, we expanded it into a multi-purpose tool connecting traversal, environmental interaction and combat.\n\nThis allowed us to preserve the identity of the mimic while introducing a much more dynamic playstyle.",
+      "text": "**A mimic is fundamentally a stationary creature.** Its most recognisable behaviour is disguising itself as an ordinary treasure chest and waiting for unsuspecting adventurers to approach.\n\n**This presented an interesting design challenge.** We wanted to create a stealth-action experience around a character whose defining characteristic was remaining in one place.\n\n**A common approach in stealth games is to give the player superior mobility or a wider range of actions than their opponents.** This often allows players to overcome much stronger enemies through their ability to move, react and exploit opportunities.\n\nRather than following that convention, we wanted to preserve the mimic's unusual nature while giving it enough agency to support engaging gameplay.\n\nOur solution was to build the experience around one of the creature's most recognisable features: its long tongue.\n\nInstead of treating it as a simple attack, we expanded it into a multi-purpose tool connecting traversal, environmental interaction and combat.\n\nThis allowed us to preserve the identity of the mimic while introducing a much more dynamic playstyle.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -879,18 +842,18 @@
       "parent": "section-dontmindme-3",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 744,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1046,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 260,
+        "size": 352,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -939,15 +902,15 @@
       "parent": "section-dontmindme-3",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 744,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1316,
+        "offset": 466,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -976,10 +939,10 @@
       "parent": "section-dontmindme-4",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -1003,7 +966,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "2",
+      "color": "4",
       "id": "text-dontmindme-4-1",
       "size": 44
     },
@@ -1013,10 +976,10 @@
       "parent": "section-dontmindme-4",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -1040,7 +1003,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "2",
+      "color": "4",
       "id": "text-dontmindme-4-2",
       "size": 24
     },
@@ -1050,10 +1013,10 @@
       "parent": "section-dontmindme-4",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -1073,11 +1036,11 @@
         "on": false,
         "axis": "x"
       },
-      "text": "The tongue became the central gameplay system, with different applications reinforcing one another rather than functioning as isolated abilities.\n\n**Traversal — Turning the tongue into a grappling hook**\n\nThe tongue can attach to walls and pull the mimic towards them, allowing the player to traverse the dungeon at high speed.\n\nCombined with the contorted level layouts and their numerous edges, this creates opportunities to cut corners and move through the environment much faster than the adventurers.\n\nThis was particularly important for establishing the contrast between the mimic's physical nature and its actual gameplay capabilities. Despite being a creature normally associated with remaining stationary, the player can rapidly navigate the dungeon and exploit its geometry.\n\n**Environmental interaction — Using the tongue to manipulate the dungeon**\n\nThe player can manually grab objects, wield them and interact with environmental mechanisms.\n\nWe also introduced objects such as bones that could be manipulated using the tongue. Rather than being restricted to predefined interactions, players could physically swing these objects into enemies with considerable force or launch them as projectiles.\n\nEnvironmental traps added another layer of interaction, allowing the mimic to activate mechanisms and use the dungeon itself against the invading party.\n\nThese features reinforce the fantasy of playing as a creature that uses its surroundings as an extension of its body.\n\n**Combat — Turning the environment into a weapon**\n\nThe tongue's interaction and traversal capabilities naturally extend into combat.\n\nPlayers can manipulate objects, utilise environmental traps and take advantage of the physical interactions provided by the system to deal with enemies.\n\nThis creates a combat experience in which the player's surroundings become an important part of their offensive potential.\n\nRather than relying exclusively on direct attacks, the player is encouraged to look for opportunities to manipulate the environment and use their abilities in combination.",
+      "text": "The tongue became the central gameplay system, with different applications reinforcing one another rather than functioning as isolated abilities.\n\n**Traversal — Turning the tongue into a grappling hook**\n\nThe tongue can attach to walls and pull the mimic towards them, allowing the player to traverse the dungeon at high speed.\n\nCombined with the contorted level layouts and their numerous edges, this creates opportunities to cut corners and move through the environment much faster than the adventurers.\n\n**This was particularly important for establishing the contrast between the mimic's physical nature and its actual gameplay capabilities.** Despite being a creature normally associated with remaining stationary, the player can rapidly navigate the dungeon and exploit its geometry.\n\n**Environmental interaction — Using the tongue to manipulate the dungeon**\n\nThe player can manually grab objects, wield them and interact with environmental mechanisms.\n\n**We also introduced objects such as bones that could be manipulated using the tongue.** Rather than being restricted to predefined interactions, players could physically swing these objects into enemies with considerable force or launch them as projectiles.\n\nEnvironmental traps added another layer of interaction, allowing the mimic to activate mechanisms and use the dungeon itself against the invading party.\n\nThese features reinforce the fantasy of playing as a creature that uses its surroundings as an extension of its body.\n\n**Combat — Turning the environment into a weapon**\n\nThe tongue's interaction and traversal capabilities naturally extend into combat.\n\nPlayers can manipulate objects, utilise environmental traps and take advantage of the physical interactions provided by the system to deal with enemies.\n\nThis creates a combat experience in which the player's surroundings become an important part of their offensive potential.\n\nRather than relying exclusively on direct attacks, the player is encouraged to look for opportunities to manipulate the environment and use their abilities in combination.",
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "2",
+      "color": "4",
       "id": "text-dontmindme-4-3",
       "size": 20
     },
@@ -1088,18 +1051,18 @@
       "parent": "section-dontmindme-4",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 104.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1814,
+        "offset": 1966,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 260,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -1148,15 +1111,15 @@
       "parent": "section-dontmindme-4",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 104.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 2084,
+        "offset": 2432.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1175,7 +1138,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "2",
+      "color": "4",
       "id": "text-dontmindme-4-5",
       "size": 16
     },
@@ -1186,18 +1149,18 @@
       "parent": "section-dontmindme-4",
       "h": {
         "anchor": "start",
-        "offset": 616.0,
+        "offset": 640.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1814,
+        "offset": 1966,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 260,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -1246,15 +1209,15 @@
       "parent": "section-dontmindme-4",
       "h": {
         "anchor": "start",
-        "offset": 616.0,
+        "offset": 640.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 2084,
+        "offset": 2432.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1273,7 +1236,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "2",
+      "color": "4",
       "id": "text-dontmindme-4-7",
       "size": 16
     },
@@ -1283,10 +1246,10 @@
       "parent": "section-dontmindme-5",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -1320,15 +1283,15 @@
       "parent": "section-dontmindme-5",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 212,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1357,15 +1320,15 @@
       "parent": "section-dontmindme-5",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 218,
+        "offset": 300,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1380,7 +1343,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "While the tongue provides the player with considerable mobility, we also wanted to preserve the original fantasy of a mimic waiting for its prey.\n\nTo achieve this, we designed a stealth mechanic based on the creature's ability to disguise itself.\n\nWhen the player remains stationary for a period of time, the mimic enters a hidden state, disguising itself as an ordinary treasure chest. While hidden, it charges a powerful tongue slash that can lethally punish unsuspecting adventurers.\n\nThis creates a distinct change in the gameplay rhythm.\n\nThe player can rapidly traverse the dungeon, search for opportunities and manipulate the environment. Alternatively, they can deliberately remain in one place, prepare an ambush and lure enemies towards them.\n\nThe most satisfying opportunities arise when an adventurer approaches the disguised mimic to investigate what appears to be an ordinary chest, only to become the victim of the trap.",
+      "text": "While the tongue provides the player with considerable mobility, we also wanted to preserve the original fantasy of a mimic waiting for its prey.\n\nTo achieve this, we designed a stealth mechanic based on the creature's ability to disguise itself.\n\n**When the player remains stationary for a period of time, the mimic enters a hidden state, disguising itself as an ordinary treasure chest.** While hidden, it charges a powerful tongue slash that can lethally punish unsuspecting adventurers.\n\nThis creates a distinct change in the gameplay rhythm.\n\n**The player can rapidly traverse the dungeon, search for opportunities and manipulate the environment.** Alternatively, they can deliberately remain in one place, prepare an ambush and lure enemies towards them.\n\nThe most satisfying opportunities arise when an adventurer approaches the disguised mimic to investigate what appears to be an ordinary chest, only to become the victim of the trap.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -1395,18 +1358,18 @@
       "parent": "section-dontmindme-5",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 744,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 886,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 300,
+        "size": 352,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -1455,15 +1418,15 @@
       "parent": "section-dontmindme-5",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 744,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1196,
+        "offset": 466,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1492,15 +1455,15 @@
       "parent": "section-dontmindme-5",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1248,
+        "offset": 1284,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1529,15 +1492,15 @@
       "parent": "section-dontmindme-5",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1306,
+        "offset": 1342,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1566,10 +1529,10 @@
       "parent": "section-dontmindme-6",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -1593,7 +1556,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "2",
+      "color": "4",
       "id": "text-dontmindme-6-1",
       "size": 44
     },
@@ -1603,15 +1566,15 @@
       "parent": "section-dontmindme-6",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 212,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1630,7 +1593,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "2",
+      "color": "4",
       "id": "text-dontmindme-6-2",
       "size": 24
     },
@@ -1640,15 +1603,15 @@
       "parent": "section-dontmindme-6",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 218,
+        "offset": 300,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1663,11 +1626,11 @@
         "on": false,
         "axis": "x"
       },
-      "text": "I worked closely with another designer on the logic and behaviour of the invading adventuring party.\n\nOur goal was to create enemies that felt recognisable through their D&D classes and races, while remaining predictable enough for players to anticipate their behaviour and plan encounters accordingly.\n\nDifferent classes and races were given preferences for particular types of treasure and activities. This influenced the rooms they were likely to visit and what the player could expect to find them doing.\n\nWe also wanted their behaviour to reflect the archetypes associated with their respective classes.\n\nFor example:\n\n**Paladins and Clerics** are more inclined to remain together and support other party members, making them more likely to move as a group.\n\n**Barbarians and Fighters** are more likely to scout the dungeon, quickly searching for the mimic rather than spending as much time collecting treasure.\n\n**Rogues and Wizards** are more focused on exploration and searching for valuable items such as gold and magical scrolls.\n\nThese distinctions give the party a degree of predictability without making every encounter identical. The player can learn their tendencies and use that knowledge to anticipate where individual adventurers might go.",
+      "text": "I worked closely with another designer on the logic and behaviour of the invading adventuring party.\n\nOur goal was to create enemies that felt recognisable through their D&D classes and races, while remaining predictable enough for players to anticipate their behaviour and plan encounters accordingly.\n\n**Different classes and races were given preferences for particular types of treasure and activities.** This influenced the rooms they were likely to visit and what the player could expect to find them doing.\n\nWe also wanted their behaviour to reflect the archetypes associated with their respective classes.\n\nFor example:\n\n**Paladins and Clerics** are more inclined to remain together and support other party members, making them more likely to move as a group.\n\n**Barbarians and Fighters** are more likely to scout the dungeon, quickly searching for the mimic rather than spending as much time collecting treasure.\n\n**Rogues and Wizards** are more focused on exploration and searching for valuable items such as gold and magical scrolls.\n\n**These distinctions give the party a degree of predictability without making every encounter identical.** The player can learn their tendencies and use that knowledge to anticipate where individual adventurers might go.",
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "2",
+      "color": "4",
       "id": "text-dontmindme-6-3",
       "size": 20
     },
@@ -1678,18 +1641,18 @@
       "parent": "section-dontmindme-6",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1174,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 240,
+        "size": 352,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -1730,7 +1693,7 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 2
+      "emptyColour": 4
     },
     {
       "type": "text",
@@ -1738,15 +1701,15 @@
       "parent": "section-dontmindme-6",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1424,
+        "offset": 466,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1765,7 +1728,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "2",
+      "color": "4",
       "id": "text-dontmindme-6-5",
       "size": 16
     },
@@ -1775,15 +1738,15 @@
       "parent": "section-dontmindme-6",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1476,
+        "offset": 1636,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1802,7 +1765,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "2",
+      "color": "4",
       "id": "text-dontmindme-6-6",
       "size": 24
     },
@@ -1812,15 +1775,15 @@
       "parent": "section-dontmindme-6",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1534,
+        "offset": 1694,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1835,11 +1798,11 @@
         "on": false,
         "axis": "x"
       },
-      "text": "We also designed a system that makes the party increasingly dangerous as its members begin to disappear.\n\nWhen an adventurer is killed, their Charisma statistic influences whether they let out a scream, potentially alerting nearby party members to investigate the location of the murder.\n\nThis creates opportunities for the player to manipulate the situation. A kill might remain unnoticed, or it could attract additional adventurers who need to be dealt with.\n\nOn top of this, surviving members gradually become more aggressive as they discover that their companions are being killed.\n\nAs the party loses members, its priorities shift from collecting treasure towards actively searching for the mimic and eliminating it.\n\nThis creates a natural progression in the encounter structure. Initially, the player faces individual adventurers focused on exploring and looting the dungeon. As the situation develops, the remaining enemies become increasingly hostile and their actions more directly target the player.\n\nThe party therefore becomes more dangerous precisely because of the player's success in eliminating its members.",
+      "text": "We also designed a system that makes the party increasingly dangerous as its members begin to disappear.\n\nWhen an adventurer is killed, their Charisma statistic influences whether they let out a scream, potentially alerting nearby party members to investigate the location of the murder.\n\n**This creates opportunities for the player to manipulate the situation.** A kill might remain unnoticed, or it could attract additional adventurers who need to be dealt with.\n\nOn top of this, surviving members gradually become more aggressive as they discover that their companions are being killed.\n\nAs the party loses members, its priorities shift from collecting treasure towards actively searching for the mimic and eliminating it.\n\n**This creates a natural progression in the encounter structure.** Initially, the player faces individual adventurers focused on exploring and looting the dungeon. As the situation develops, the remaining enemies become increasingly hostile and their actions more directly target the player.\n\nThe party therefore becomes more dangerous precisely because of the player's success in eliminating its members.",
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "2",
+      "color": "4",
       "id": "text-dontmindme-6-7",
       "size": 20
     },
@@ -1850,18 +1813,18 @@
       "parent": "section-dontmindme-6",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 744,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 2330,
+        "offset": 1660,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 240,
+        "size": 352,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -1902,7 +1865,7 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 2
+      "emptyColour": 4
     },
     {
       "type": "text",
@@ -1910,15 +1873,15 @@
       "parent": "section-dontmindme-6",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 744,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 2580,
+        "offset": 2022,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1937,7 +1900,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "2",
+      "color": "4",
       "id": "text-dontmindme-6-9",
       "size": 16
     },
@@ -1947,10 +1910,10 @@
       "parent": "section-dontmindme-7",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -1984,15 +1947,15 @@
       "parent": "section-dontmindme-7",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 212,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2021,15 +1984,15 @@
       "parent": "section-dontmindme-7",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 218,
+        "offset": 300,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2059,18 +2022,18 @@
       "parent": "section-dontmindme-7",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 744,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 790,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 280,
+        "size": 352,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -2119,15 +2082,15 @@
       "parent": "section-dontmindme-7",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 744,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1080,
+        "offset": 466,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2156,10 +2119,10 @@
       "parent": "section-dontmindme-8",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -2183,7 +2146,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "1",
+      "color": "4",
       "id": "text-dontmindme-8-1",
       "size": 44
     },
@@ -2193,10 +2156,10 @@
       "parent": "section-dontmindme-8",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -2220,7 +2183,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "1",
+      "color": "4",
       "id": "text-dontmindme-8-2",
       "size": 24
     },
@@ -2230,10 +2193,10 @@
       "parent": "section-dontmindme-8",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -2253,11 +2216,11 @@
         "on": false,
         "axis": "x"
       },
-      "text": "I was responsible for the game's UI and UX design, including interface layouts and the creation of all UI assets.\n\nAnother important aspect of my work was tutorialisation. With several interconnected gameplay systems, we needed to introduce the player's abilities and interactions in a way that made them understandable without interrupting the overall experience.\n\nI also created the gameplay indicators and tongue slash VFX, supporting the readability and feedback of the mimic's abilities.\n\nThe tongue is involved in so many different actions that communicating its interactions clearly was particularly important. Its visual feedback needed to reinforce what the player was doing and make the consequences of their actions understandable.\n\nAdditionally, I was responsible for asset scouting, finding suitable assets for the adventurers, music and sound effects.",
+      "text": "I was responsible for the game's UI and UX design, including interface layouts and the creation of all UI assets.\n\n**Another important aspect of my work was tutorialisation.** With several interconnected gameplay systems, we needed to introduce the player's abilities and interactions in a way that made them understandable without interrupting the overall experience.\n\nI also created the gameplay indicators and tongue slash VFX, supporting the readability and feedback of the mimic's abilities.\n\n**The tongue is involved in so many different actions that communicating its interactions clearly was particularly important.** Its visual feedback needed to reinforce what the player was doing and make the consequences of their actions understandable.\n\nAdditionally, I was responsible for asset scouting, finding suitable assets for the adventurers, music and sound effects.",
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": "4",
       "id": "text-dontmindme-8-3",
       "size": 20
     },
@@ -2268,18 +2231,18 @@
       "parent": "section-dontmindme-8",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 104.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 874,
+        "offset": 930,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 240,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -2320,7 +2283,7 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 2
+      "emptyColour": 4
     },
     {
       "type": "text",
@@ -2328,15 +2291,15 @@
       "parent": "section-dontmindme-8",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 104.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1124,
+        "offset": 1396.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2355,7 +2318,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": "4",
       "id": "text-dontmindme-8-5",
       "size": 16
     },
@@ -2366,18 +2329,18 @@
       "parent": "section-dontmindme-8",
       "h": {
         "anchor": "start",
-        "offset": 616.0,
+        "offset": 640.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 874,
+        "offset": 930,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 240,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -2418,7 +2381,7 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 2
+      "emptyColour": 4
     },
     {
       "type": "text",
@@ -2426,15 +2389,15 @@
       "parent": "section-dontmindme-8",
       "h": {
         "anchor": "start",
-        "offset": 616.0,
+        "offset": 640.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1124,
+        "offset": 1396.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2453,7 +2416,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": "4",
       "id": "text-dontmindme-8-7",
       "size": 16
     },
@@ -2463,10 +2426,10 @@
       "parent": "section-dontmindme-9",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -2500,10 +2463,10 @@
       "parent": "section-dontmindme-9",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -2523,7 +2486,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "I was responsible for driving the redesign of the game after its prototype phase. This involved developing ideas beyond their initial concepts, refining them into more engaging gameplay systems and encouraging discussions that pushed the design further.\nAlthough this was not an officially assigned leadership position, it emerged naturally during development. I often became a point of contact for team members who needed clarification, feedback or updates about the overall state of the project.\nMy individual responsibilities covered several areas:",
+      "text": "**I was responsible for driving the redesign of the game after its prototype phase.** This involved developing ideas beyond their initial concepts, refining them into more engaging gameplay systems and encouraging discussions that pushed the design further.\n**Although this was not an officially assigned leadership position, it emerged naturally during development.** I often became a point of contact for team members who needed clarification, feedback or updates about the overall state of the project.\nMy individual responsibilities covered several areas:",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -2537,15 +2500,15 @@
       "parent": "section-dontmindme-9",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 80.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 272.0,
+        "size": 325.3333333333333,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 476,
+        "offset": 508,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2574,15 +2537,15 @@
       "parent": "section-dontmindme-9",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 80.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 272.0,
+        "size": 325.3333333333333,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 564,
+        "offset": 596,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2611,15 +2574,15 @@
       "parent": "section-dontmindme-9",
       "h": {
         "anchor": "start",
-        "offset": 464.0,
+        "offset": 437.3333333333333,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 272.0,
+        "size": 325.3333333333333,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 476,
+        "offset": 508,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2648,15 +2611,15 @@
       "parent": "section-dontmindme-9",
       "h": {
         "anchor": "start",
-        "offset": 464.0,
+        "offset": 437.3333333333333,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 272.0,
+        "size": 325.3333333333333,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 564,
+        "offset": 596,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2685,15 +2648,15 @@
       "parent": "section-dontmindme-9",
       "h": {
         "anchor": "start",
-        "offset": 768.0,
+        "offset": 794.6666666666666,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 272.0,
+        "size": 325.3333333333333,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 476,
+        "offset": 508,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2722,15 +2685,15 @@
       "parent": "section-dontmindme-9",
       "h": {
         "anchor": "start",
-        "offset": 768.0,
+        "offset": 794.6666666666666,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 272.0,
+        "size": 325.3333333333333,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 564,
+        "offset": 596,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2759,10 +2722,10 @@
       "parent": "section-dontmindme-10",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -2796,15 +2759,15 @@
       "parent": "section-dontmindme-10",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 212,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2819,7 +2782,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "In the second week, we established a Jira board containing the project's tasks and used a MoSCoW prioritisation framework to organise development.\n\nThis allowed team members to focus on completing the essential features before moving on to lower-priority tasks, accommodating differences in development pace across the team.\n\nDiscord was our primary communication channel, while Miro was used for sharing documentation and design ideas. One example was the documentation for D&D party behaviours, which included descriptions and concrete examples of how different classes should behave.\n\nI acted as a bridge between the team and the producer, gathering information about task progress and communicating relevant updates. When I identified missing elements, broader project issues or concerns regarding scope, I brought them to the producer's attention, ideally alongside potential solutions.\n\nI also worked closely with the other designers and programmers. Together with another designer, I created documentation where necessary, clarified design requirements and discussed possible implementation approaches.\n\nThis was particularly important when collaborating with the level designers, whose work needed to accommodate the procedural generation system.",
+      "text": "In the second week, we established a Jira board containing the project's tasks and used a MoSCoW prioritisation framework to organise development.\n\nThis allowed team members to focus on completing the essential features before moving on to lower-priority tasks, accommodating differences in development pace across the team.\n\n**Discord was our primary communication channel, while Miro was used for sharing documentation and design ideas.** One example was the documentation for D&D party behaviours, which included descriptions and concrete examples of how different classes should behave.\n\n**I acted as a bridge between the team and the producer, gathering information about task progress and communicating relevant updates.** When I identified missing elements, broader project issues or concerns regarding scope, I brought them to the producer's attention, ideally alongside potential solutions.\n\n**I also worked closely with the other designers and programmers.** Together with another designer, I created documentation where necessary, clarified design requirements and discussed possible implementation approaches.\n\nThis was particularly important when collaborating with the level designers, whose work needed to accommodate the procedural generation system.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -2833,10 +2796,10 @@
       "parent": "section-dontmindme-11",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -2860,7 +2823,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "2",
+      "color": "4",
       "id": "text-dontmindme-11-1",
       "size": 24
     },
@@ -2870,10 +2833,10 @@
       "parent": "section-dontmindme-11",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -2897,7 +2860,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "2",
+      "color": "4",
       "id": "text-dontmindme-11-2",
       "size": 16
     },
@@ -2907,10 +2870,10 @@
       "parent": "section-dontmindme-12",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -2934,7 +2897,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "1",
+      "color": "2",
       "id": "text-dontmindme-12-1",
       "size": 44
     },
@@ -2944,10 +2907,10 @@
       "parent": "section-dontmindme-12",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -2971,7 +2934,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": "2",
       "id": "text-dontmindme-12-2",
       "size": 20
     }
@@ -2983,7 +2946,7 @@
       "name": "Hero",
       "anchor": "top",
       "start": 0,
-      "height": 996,
+      "height": 642,
       "background": 4,
       "overlay": {
         "colour": 1,
@@ -2995,9 +2958,9 @@
       "kind": "band",
       "name": "Snapshot",
       "anchor": "top",
-      "start": 996,
+      "start": 642,
       "height": 366,
-      "background": 1,
+      "background": 2,
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -3008,8 +2971,8 @@
       "kind": "band",
       "name": "Overview",
       "anchor": "top",
-      "start": 1362,
-      "height": 1138,
+      "start": 1008,
+      "height": 924,
       "background": 2,
       "overlay": {
         "colour": 1,
@@ -3021,8 +2984,8 @@
       "kind": "band",
       "name": "Reimagining",
       "anchor": "top",
-      "start": 2500,
-      "height": 1468,
+      "start": 1932,
+      "height": 1544,
       "background": 2,
       "overlay": {
         "colour": 1,
@@ -3034,9 +2997,9 @@
       "kind": "band",
       "name": "Tongue",
       "anchor": "top",
-      "start": 3968,
-      "height": 2260,
-      "background": 5,
+      "start": 3476,
+      "height": 2608,
+      "background": 2,
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -3047,8 +3010,8 @@
       "kind": "band",
       "name": "Stealth",
       "anchor": "top",
-      "start": 6228,
-      "height": 1978,
+      "start": 6084,
+      "height": 2110,
       "background": 2,
       "overlay": {
         "colour": 1,
@@ -3060,9 +3023,9 @@
       "kind": "band",
       "name": "Party",
       "anchor": "top",
-      "start": 8206,
-      "height": 2732,
-      "background": 5,
+      "start": 8194,
+      "height": 2906,
+      "background": 2,
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -3073,8 +3036,8 @@
       "kind": "band",
       "name": "Procedural",
       "anchor": "top",
-      "start": 10938,
-      "height": 1232,
+      "start": 11100,
+      "height": 1256,
       "background": 2,
       "overlay": {
         "colour": 1,
@@ -3086,9 +3049,9 @@
       "kind": "band",
       "name": "UI",
       "anchor": "top",
-      "start": 12170,
-      "height": 1276,
-      "background": 4,
+      "start": 12356,
+      "height": 1548,
+      "background": 2,
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -3099,8 +3062,8 @@
       "kind": "band",
       "name": "Contribution",
       "anchor": "top",
-      "start": 13446,
-      "height": 1524,
+      "start": 13904,
+      "height": 1396,
       "background": 2,
       "overlay": {
         "colour": 1,
@@ -3112,8 +3075,8 @@
       "kind": "band",
       "name": "Collaboration",
       "anchor": "top",
-      "start": 14970,
-      "height": 1088,
+      "start": 15300,
+      "height": 1236,
       "background": 2,
       "overlay": {
         "colour": 1,
@@ -3125,9 +3088,9 @@
       "kind": "band",
       "name": "Reflection",
       "anchor": "top",
-      "start": 16058,
-      "height": 828,
-      "background": 5,
+      "start": 16536,
+      "height": 924,
+      "background": 2,
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -3138,9 +3101,9 @@
       "kind": "band",
       "name": "Play",
       "anchor": "top",
-      "start": 16886,
+      "start": 17460,
       "height": 352,
-      "background": 4,
+      "background": 5,
       "overlay": {
         "colour": 1,
         "opacity": 0

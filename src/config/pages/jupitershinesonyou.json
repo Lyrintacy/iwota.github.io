@@ -5,7 +5,7 @@
   "showInBar": false,
   "keepWhenOpened": false,
   "canvas": {
-    "height": 20408,
+    "height": 20810,
     "designWidth": 1200,
     "designHeight": 800
   },
@@ -16,10 +16,10 @@
       "parent": "section-jupitershinesonyou-0",
       "h": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 1040,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -53,10 +53,10 @@
       "parent": "section-jupitershinesonyou-0",
       "h": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 1040,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -85,61 +85,24 @@
       "size": 28
     },
     {
-      "type": "text",
-      "name": "",
-      "parent": "section-jupitershinesonyou-0",
-      "h": {
-        "anchor": "start",
-        "offset": 80,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 1040,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 416,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "[PLAY THE DEMO ON ITCH.IO](https://fikou.itch.io/jupiter-shines-on-you)",
-      "font": "font",
-      "level": "p",
-      "align": "left",
-      "color": "4",
-      "id": "text-jupitershinesonyou-0-3",
-      "size": 20
-    },
-    {
-      "id": "panel-jupitershinesonyou-0-4",
+      "id": "panel-jupitershinesonyou-0-3",
       "type": "image",
       "name": "Media placeholder",
       "parent": "section-jupitershinesonyou-0",
       "h": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 1040,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 476,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 420,
+        "size": 352,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -180,7 +143,7 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 1
+      "emptyColour": 2
     },
     {
       "type": "text",
@@ -188,15 +151,15 @@
       "parent": "section-jupitershinesonyou-0",
       "h": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 1040,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 906,
+        "offset": 466,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -216,7 +179,7 @@
       "level": "p",
       "align": "left",
       "color": "4",
-      "id": "text-jupitershinesonyou-0-5",
+      "id": "text-jupitershinesonyou-0-4",
       "size": 16
     },
     {
@@ -225,10 +188,10 @@
       "parent": "section-jupitershinesonyou-1",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 80.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 196.0,
+        "size": 236.0,
         "sizeUnit": "px"
       },
       "v": {
@@ -262,10 +225,10 @@
       "parent": "section-jupitershinesonyou-1",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 80.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 196.0,
+        "size": 236.0,
         "sizeUnit": "px"
       },
       "v": {
@@ -299,10 +262,10 @@
       "parent": "section-jupitershinesonyou-1",
       "h": {
         "anchor": "start",
-        "offset": 388.0,
+        "offset": 348.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 196.0,
+        "size": 236.0,
         "sizeUnit": "px"
       },
       "v": {
@@ -336,10 +299,10 @@
       "parent": "section-jupitershinesonyou-1",
       "h": {
         "anchor": "start",
-        "offset": 388.0,
+        "offset": 348.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 196.0,
+        "size": 236.0,
         "sizeUnit": "px"
       },
       "v": {
@@ -376,7 +339,7 @@
         "offset": 616.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 196.0,
+        "size": 236.0,
         "sizeUnit": "px"
       },
       "v": {
@@ -413,7 +376,7 @@
         "offset": 616.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 196.0,
+        "size": 236.0,
         "sizeUnit": "px"
       },
       "v": {
@@ -447,10 +410,10 @@
       "parent": "section-jupitershinesonyou-1",
       "h": {
         "anchor": "start",
-        "offset": 844.0,
+        "offset": 884.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 196.0,
+        "size": 236.0,
         "sizeUnit": "px"
       },
       "v": {
@@ -484,10 +447,10 @@
       "parent": "section-jupitershinesonyou-1",
       "h": {
         "anchor": "start",
-        "offset": 844.0,
+        "offset": 884.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 196.0,
+        "size": 236.0,
         "sizeUnit": "px"
       },
       "v": {
@@ -521,10 +484,10 @@
       "parent": "section-jupitershinesonyou-1",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -558,10 +521,10 @@
       "parent": "section-jupitershinesonyou-2",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -595,10 +558,10 @@
       "parent": "section-jupitershinesonyou-2",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -633,18 +596,18 @@
       "parent": "section-jupitershinesonyou-2",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 764,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 320,
+        "size": 352,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -693,15 +656,15 @@
       "parent": "section-jupitershinesonyou-2",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1094,
+        "offset": 466,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -730,10 +693,10 @@
       "parent": "section-jupitershinesonyou-3",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -767,10 +730,10 @@
       "parent": "section-jupitershinesonyou-3",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -804,15 +767,15 @@
       "parent": "section-jupitershinesonyou-3",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 270,
+        "offset": 300,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -827,7 +790,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "During the initial design phase, we first considered creating a puzzle-based boss encounter inspired by characters such as GLaDOS from *Portal*.\n\nHowever, after evaluating the scope and our team's strengths, we decided that designing a puzzle-focused experience was not the best direction for us. Instead, we explored the relatively underrepresented on-rails shooter genre.\n\nOne of the main problems we identified in traditional rail shooters was their handling of depth perception.\n\nWhen projectiles travel towards the player from the depth of the screen, it can become difficult to judge their distance, direction and timing. This is particularly problematic when the player character occupies the centre of the screen, overlapping with incoming threats and obscuring important visual information.\n\nWe wanted to address this while preserving the genre's distinctive presentation.\n\nOur solution was to remove unrestricted three-dimensional flying and establish a more controlled perspective, positioning the player towards the bottom of the screen while projectiles approach from the depth.\n\nThis made the incoming attacks easier to interpret spatially and created a more deliberate dodging experience.",
+      "text": "During the initial design phase, we first considered creating a puzzle-based boss encounter inspired by characters such as GLaDOS from *Portal*.\n\n**However, after evaluating the scope and our team's strengths, we decided that designing a puzzle-focused experience was not the best direction for us.** Instead, we explored the relatively underrepresented on-rails shooter genre.\n\nOne of the main problems we identified in traditional rail shooters was their handling of depth perception.\n\n**When projectiles travel towards the player from the depth of the screen, it can become difficult to judge their distance, direction and timing.** This is particularly problematic when the player character occupies the centre of the screen, overlapping with incoming threats and obscuring important visual information.\n\nWe wanted to address this while preserving the genre's distinctive presentation.\n\nOur solution was to remove unrestricted three-dimensional flying and establish a more controlled perspective, positioning the player towards the bottom of the screen while projectiles approach from the depth.\n\nThis made the incoming attacks easier to interpret spatially and created a more deliberate dodging experience.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -841,15 +804,15 @@
       "parent": "section-jupitershinesonyou-3",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1130,
+        "offset": 1448,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -878,15 +841,15 @@
       "parent": "section-jupitershinesonyou-3",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1188,
+        "offset": 1506,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -901,7 +864,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Traditional rail shooters often have relatively slow and static gameplay compared with modern action games.\n\nTo address this, we incorporated elements from danmaku and bullet-hell games, particularly *Touhou Project*.\n\nModern displays provide more screen space for presenting complex projectile formations, giving us an opportunity to combine the controlled perspective of a third-person rail shooter with much denser attack patterns.\n\nThis shifted some of the challenge away from unrestricted movement and towards timing, positioning and decision-making.\n\nThe player would need to navigate increasingly elaborate projectile formations, identify opportunities to parry and understand how different attacks interact with one another.\n\nWe also decided to keep the camera relatively controlled during combat. A fully dynamic camera introduces additional movement and potential occlusion on top of already-moving projectiles, making it more difficult for players to judge incoming threats.\n\nA controlled camera therefore provided a more consistent foundation for reading and responding to bullet patterns.",
+      "text": "Traditional rail shooters often have relatively slow and static gameplay compared with modern action games.\n\nTo address this, we incorporated elements from danmaku and bullet-hell games, particularly *Touhou Project*.\n\nModern displays provide more screen space for presenting complex projectile formations, giving us an opportunity to combine the controlled perspective of a third-person rail shooter with much denser attack patterns.\n\nThis shifted some of the challenge away from unrestricted movement and towards timing, positioning and decision-making.\n\nThe player would need to navigate increasingly elaborate projectile formations, identify opportunities to parry and understand how different attacks interact with one another.\n\n**We also decided to keep the camera relatively controlled during combat.** A fully dynamic camera introduces additional movement and potential occlusion on top of already-moving projectiles, making it more difficult for players to judge incoming threats.\n\nA controlled camera therefore provided a more consistent foundation for reading and responding to bullet patterns.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -916,18 +879,18 @@
       "parent": "section-jupitershinesonyou-3",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 744,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1984,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 300,
+        "size": 352,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -976,15 +939,15 @@
       "parent": "section-jupitershinesonyou-3",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 744,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 2294,
+        "offset": 466,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1013,10 +976,10 @@
       "parent": "section-jupitershinesonyou-4",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -1040,7 +1003,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "2",
+      "color": "3",
       "id": "text-jupitershinesonyou-4-1",
       "size": 44
     },
@@ -1050,15 +1013,15 @@
       "parent": "section-jupitershinesonyou-4",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 212,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1077,7 +1040,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "2",
+      "color": "3",
       "id": "text-jupitershinesonyou-4-2",
       "size": 24
     },
@@ -1087,15 +1050,15 @@
       "parent": "section-jupitershinesonyou-4",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 218,
+        "offset": 270,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1114,7 +1077,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "2",
+      "color": "3",
       "id": "text-jupitershinesonyou-4-3",
       "size": 20
     },
@@ -1125,18 +1088,18 @@
       "parent": "section-jupitershinesonyou-4",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 104.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1334,
+        "offset": 1506,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 240,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -1185,15 +1148,15 @@
       "parent": "section-jupitershinesonyou-4",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 104.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1584,
+        "offset": 1972.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1212,7 +1175,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "2",
+      "color": "3",
       "id": "text-jupitershinesonyou-4-5",
       "size": 16
     },
@@ -1223,18 +1186,18 @@
       "parent": "section-jupitershinesonyou-4",
       "h": {
         "anchor": "start",
-        "offset": 616.0,
+        "offset": 640.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1334,
+        "offset": 1506,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 240,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -1283,15 +1246,15 @@
       "parent": "section-jupitershinesonyou-4",
       "h": {
         "anchor": "start",
-        "offset": 616.0,
+        "offset": 640.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1584,
+        "offset": 1972.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1310,7 +1273,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "2",
+      "color": "3",
       "id": "text-jupitershinesonyou-4-7",
       "size": 16
     },
@@ -1320,15 +1283,15 @@
       "parent": "section-jupitershinesonyou-4",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1660,
+        "offset": 2048.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1347,7 +1310,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "2",
+      "color": "3",
       "id": "text-jupitershinesonyou-4-8",
       "size": 24
     },
@@ -1357,15 +1320,15 @@
       "parent": "section-jupitershinesonyou-4",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1718,
+        "offset": 2106.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1380,11 +1343,11 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Another important consideration was ensuring that player actions were clearly communicated.\n\nThe experience relies heavily on projectile-based combat, dodging and parrying. As a result, visual effects play an important role in communicating successful interactions, impacts and the state of different attacks.\n\nWe deliberately focused on projectile-based attacks and special abilities rather than introducing complex physical attack animations.\n\nThis allowed us to create varied encounters through projectile behaviour while keeping the animation and implementation scope manageable.",
+      "text": "Another important consideration was ensuring that player actions were clearly communicated.\n\n**The experience relies heavily on projectile-based combat, dodging and parrying.** As a result, visual effects play an important role in communicating successful interactions, impacts and the state of different attacks.\n\nWe deliberately focused on projectile-based attacks and special abilities rather than introducing complex physical attack animations.\n\nThis allowed us to create varied encounters through projectile behaviour while keeping the animation and implementation scope manageable.",
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "2",
+      "color": "3",
       "id": "text-jupitershinesonyou-4-9",
       "size": 20
     },
@@ -1395,18 +1358,18 @@
       "parent": "section-jupitershinesonyou-4",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 2130,
+        "offset": 2072.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 240,
+        "size": 352,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -1455,15 +1418,15 @@
       "parent": "section-jupitershinesonyou-4",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 2380,
+        "offset": 2434.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1482,7 +1445,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "2",
+      "color": "3",
       "id": "text-jupitershinesonyou-4-11",
       "size": 16
     },
@@ -1492,10 +1455,10 @@
       "parent": "section-jupitershinesonyou-5",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -1529,15 +1492,15 @@
       "parent": "section-jupitershinesonyou-5",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 212,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1567,18 +1530,18 @@
       "parent": "section-jupitershinesonyou-5",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 104.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 412,
+        "offset": 488,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 230,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -1627,15 +1590,15 @@
       "parent": "section-jupitershinesonyou-5",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 104.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 652,
+        "offset": 954.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1664,15 +1627,15 @@
       "parent": "section-jupitershinesonyou-5",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 80.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 504.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 704,
+        "offset": 1006.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1701,15 +1664,15 @@
       "parent": "section-jupitershinesonyou-5",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 80.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 504.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 792,
+        "offset": 1094.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1739,18 +1702,18 @@
       "parent": "section-jupitershinesonyou-5",
       "h": {
         "anchor": "start",
-        "offset": 616.0,
+        "offset": 640.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 412,
+        "offset": 488,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 230,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -1799,15 +1762,15 @@
       "parent": "section-jupitershinesonyou-5",
       "h": {
         "anchor": "start",
-        "offset": 616.0,
+        "offset": 640.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 652,
+        "offset": 954.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1839,12 +1802,12 @@
         "offset": 616.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 504.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 704,
+        "offset": 1006.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1876,12 +1839,12 @@
         "offset": 616.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 504.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 792,
+        "offset": 1094.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1911,18 +1874,18 @@
       "parent": "section-jupitershinesonyou-5",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 104.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1924,
+        "offset": 2122.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 230,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -1971,15 +1934,15 @@
       "parent": "section-jupitershinesonyou-5",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 104.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 2164,
+        "offset": 2588.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2008,15 +1971,15 @@
       "parent": "section-jupitershinesonyou-5",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 80.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 504.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 2216,
+        "offset": 2640.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2045,15 +2008,15 @@
       "parent": "section-jupitershinesonyou-5",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 80.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 504.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 2304,
+        "offset": 2728.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2068,7 +2031,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "This attack creates two variations of intersecting projectile formations around the player: a cross-shaped pattern and an X-shaped pattern.\n\nBoth formations contain overlapping projectiles, including parryable shots and regular incoming threats.\n\nBecause parrying restores one health point while a regular projectile removes one, the player must carefully judge which projectiles they can safely intercept. A successful parry does not necessarily mean that the player will emerge unharmed if they fail to account for overlapping threats.\n\nThe two formations also encourage different movement responses.\n\nThe cross-shaped attack primarily fires along the ground, encouraging the player to gain verticality and move into the air to avoid its trajectory.\n\nThe X-shaped formation breaks that pattern by introducing diagonal threats, forcing players to consider horizontal movement as well.\n\nTowards the end of the attack, projectile speed increases, adding another layer of pressure and making it more difficult to rely on the same movement pattern throughout the encounter.",
+      "text": "This attack creates two variations of intersecting projectile formations around the player: a cross-shaped pattern and an X-shaped pattern.\n\nBoth formations contain overlapping projectiles, including parryable shots and regular incoming threats.\n\n**Because parrying restores one health point while a regular projectile removes one, the player must carefully judge which projectiles they can safely intercept.** A successful parry does not necessarily mean that the player will emerge unharmed if they fail to account for overlapping threats.\n\nThe two formations also encourage different movement responses.\n\nThe cross-shaped attack primarily fires along the ground, encouraging the player to gain verticality and move into the air to avoid its trajectory.\n\nThe X-shaped formation breaks that pattern by introducing diagonal threats, forcing players to consider horizontal movement as well.\n\nTowards the end of the attack, projectile speed increases, adding another layer of pressure and making it more difficult to rely on the same movement pattern throughout the encounter.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -2083,18 +2046,18 @@
       "parent": "section-jupitershinesonyou-5",
       "h": {
         "anchor": "start",
-        "offset": 616.0,
+        "offset": 640.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1924,
+        "offset": 2122.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 230,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -2143,15 +2106,15 @@
       "parent": "section-jupitershinesonyou-5",
       "h": {
         "anchor": "start",
-        "offset": 616.0,
+        "offset": 640.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 2164,
+        "offset": 2588.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2183,12 +2146,12 @@
         "offset": 616.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 504.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 2216,
+        "offset": 2640.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2220,12 +2183,12 @@
         "offset": 616.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 504.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 2304,
+        "offset": 2728.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2254,15 +2217,15 @@
       "parent": "section-jupitershinesonyou-5",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 3596,
+        "offset": 3892.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2291,15 +2254,15 @@
       "parent": "section-jupitershinesonyou-5",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 3654,
+        "offset": 3950.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2328,10 +2291,10 @@
       "parent": "section-jupitershinesonyou-6",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -2355,7 +2318,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "4",
+      "color": "3",
       "id": "text-jupitershinesonyou-6-1",
       "size": 44
     },
@@ -2365,15 +2328,15 @@
       "parent": "section-jupitershinesonyou-6",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 212,
+        "offset": 264,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2392,7 +2355,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "4",
+      "color": "3",
       "id": "text-jupitershinesonyou-6-2",
       "size": 20
     },
@@ -2403,18 +2366,18 @@
       "parent": "section-jupitershinesonyou-6",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1008,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 260,
+        "size": 352,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -2455,7 +2418,7 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 1
+      "emptyColour": 2
     },
     {
       "type": "text",
@@ -2463,15 +2426,15 @@
       "parent": "section-jupitershinesonyou-6",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1278,
+        "offset": 466,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2490,7 +2453,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "4",
+      "color": "3",
       "id": "text-jupitershinesonyou-6-4",
       "size": 16
     },
@@ -2500,10 +2463,10 @@
       "parent": "section-jupitershinesonyou-7",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -2527,7 +2490,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "4",
+      "color": "3",
       "id": "text-jupitershinesonyou-7-1",
       "size": 44
     },
@@ -2537,15 +2500,15 @@
       "parent": "section-jupitershinesonyou-7",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 212,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2564,7 +2527,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "4",
+      "color": "3",
       "id": "text-jupitershinesonyou-7-2",
       "size": 24
     },
@@ -2574,15 +2537,15 @@
       "parent": "section-jupitershinesonyou-7",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 218,
+        "offset": 270,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2601,7 +2564,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "4",
+      "color": "3",
       "id": "text-jupitershinesonyou-7-3",
       "size": 20
     },
@@ -2612,18 +2575,18 @@
       "parent": "section-jupitershinesonyou-7",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 744,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1014,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 280,
+        "size": 352,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -2664,7 +2627,7 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 1
+      "emptyColour": 2
     },
     {
       "type": "text",
@@ -2672,15 +2635,15 @@
       "parent": "section-jupitershinesonyou-7",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 744,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1304,
+        "offset": 466,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2699,7 +2662,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "4",
+      "color": "3",
       "id": "text-jupitershinesonyou-7-5",
       "size": 16
     },
@@ -2709,10 +2672,10 @@
       "parent": "section-jupitershinesonyou-8",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -2736,7 +2699,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "1",
+      "color": "3",
       "id": "text-jupitershinesonyou-8-1",
       "size": 44
     },
@@ -2746,15 +2709,15 @@
       "parent": "section-jupitershinesonyou-8",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 212,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2773,7 +2736,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "1",
+      "color": "3",
       "id": "text-jupitershinesonyou-8-2",
       "size": 24
     },
@@ -2783,15 +2746,15 @@
       "parent": "section-jupitershinesonyou-8",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 218,
+        "offset": 270,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2806,11 +2769,11 @@
         "on": false,
         "axis": "x"
       },
-      "text": "I also wrote the narrative and contributed to establishing the wider premise behind the boss encounters.\n\nThe game revolves around a tournament that takes place every seven years, in which the Pantheon of Twelve compete for domination.\n\nRather than risking their own lives, the gods use divinely transformed cybernetic humans as their avatars.\n\nThe protagonist is the Avatar of Jupiter, the God of Skies and current King of the Gods.\n\nThe boss we developed for the assignment is the Avatar of Juno, the Colossal Mechanical Mother.\n\nHer identity as a mother figure directly influenced our approach to the boss's design. We wanted her to have a distinctive summoner role, reflected in her mechanical appearance and the idea of releasing minions during combat.\n\nThis was also part of a wider development direction we envisioned for the game.\n\nThe boss encounter would serve as one of twelve major confrontations, each representing a different Roman god and embodying a distinctive visual identity and combat style.\n\nDefeating an avatar would allow the protagonist to absorb its soul and gain a related ability, in a progression structure inspired by games such as *Mega Man*.\n\nThe broader concept also included linear stages, different environments and a shop where players could spend points collected throughout the levels to purchase alternative abilities.\n\nAlthough the assignment only delivered the first encounter, this wider direction influenced our approach to Juno's identity and the way we designed her attacks.",
+      "text": "I also wrote the narrative and contributed to establishing the wider premise behind the boss encounters.\n\nThe game revolves around a tournament that takes place every seven years, in which the Pantheon of Twelve compete for domination.\n\nRather than risking their own lives, the gods use divinely transformed cybernetic humans as their avatars.\n\nThe protagonist is the Avatar of Jupiter, the God of Skies and current King of the Gods.\n\nThe boss we developed for the assignment is the Avatar of Juno, the Colossal Mechanical Mother.\n\n**Her identity as a mother figure directly influenced our approach to the boss's design.** We wanted her to have a distinctive summoner role, reflected in her mechanical appearance and the idea of releasing minions during combat.\n\nThis was also part of a wider development direction we envisioned for the game.\n\nThe boss encounter would serve as one of twelve major confrontations, each representing a different Roman god and embodying a distinctive visual identity and combat style.\n\nDefeating an avatar would allow the protagonist to absorb its soul and gain a related ability, in a progression structure inspired by games such as *Mega Man*.\n\nThe broader concept also included linear stages, different environments and a shop where players could spend points collected throughout the levels to purchase alternative abilities.\n\nAlthough the assignment only delivered the first encounter, this wider direction influenced our approach to Juno's identity and the way we designed her attacks.",
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": "3",
       "id": "text-jupitershinesonyou-8-3",
       "size": 20
     },
@@ -2821,18 +2784,18 @@
       "parent": "section-jupitershinesonyou-8",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1462,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 240,
+        "size": 352,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -2881,15 +2844,15 @@
       "parent": "section-jupitershinesonyou-8",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1712,
+        "offset": 466,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2908,7 +2871,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": "3",
       "id": "text-jupitershinesonyou-8-5",
       "size": 16
     },
@@ -2918,10 +2881,10 @@
       "parent": "section-jupitershinesonyou-9",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -2955,10 +2918,10 @@
       "parent": "section-jupitershinesonyou-9",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -2992,10 +2955,10 @@
       "parent": "section-jupitershinesonyou-9",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -3015,7 +2978,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Playtesting was an important part of understanding how clearly the game communicated its mechanics.\n\nDuring an earlier playtest of another project, *I Hate Fish*, I noticed how unrestricted player movement could undermine boss encounters.\n\nBecause the player could freely position themselves anywhere in the arena, many of the boss's attacks struggled to create meaningful pressure. To maintain the challenge, the boss would have needed attacks capable of targeting practically any position, which risked making its behaviour feel incoherent or unnecessarily chaotic.\n\nThis reinforced the importance of movement restrictions when designing a controlled encounter. Limitations can be valuable design tools, allowing attacks to become more deliberate and meaningful.\n\nI also noticed how the absence of appropriate visual effects could significantly weaken the experience, even when the underlying mechanics were present.\n\nFor *Jupiter Shines On You*, we conducted blind playtests with people who had not previously played the game.\n\nWe observed their behaviour and paid attention to which information they noticed, which elements they overlooked and what they prioritised during gameplay.\n\nWe also watched for situations in which players attempted to perform actions that the game did not actually support. These observations helped us identify misleading visual cues and areas where the intended mechanics were not being communicated clearly enough.\n\nThis was particularly useful for a projectile-heavy game, where misunderstanding the direction or timing of an attack can immediately affect the player's ability to respond.",
+      "text": "Playtesting was an important part of understanding how clearly the game communicated its mechanics.\n\nDuring an earlier playtest of another project, *I Hate Fish*, I noticed how unrestricted player movement could undermine boss encounters.\n\n**Because the player could freely position themselves anywhere in the arena, many of the boss's attacks struggled to create meaningful pressure.** To maintain the challenge, the boss would have needed attacks capable of targeting practically any position, which risked making its behaviour feel incoherent or unnecessarily chaotic.\n\n**This reinforced the importance of movement restrictions when designing a controlled encounter.** Limitations can be valuable design tools, allowing attacks to become more deliberate and meaningful.\n\nI also noticed how the absence of appropriate visual effects could significantly weaken the experience, even when the underlying mechanics were present.\n\nFor *Jupiter Shines On You*, we conducted blind playtests with people who had not previously played the game.\n\nWe observed their behaviour and paid attention to which information they noticed, which elements they overlooked and what they prioritised during gameplay.\n\n**We also watched for situations in which players attempted to perform actions that the game did not actually support.** These observations helped us identify misleading visual cues and areas where the intended mechanics were not being communicated clearly enough.\n\nThis was particularly useful for a projectile-heavy game, where misunderstanding the direction or timing of an attack can immediately affect the player's ability to respond.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -3029,10 +2992,10 @@
       "parent": "section-jupitershinesonyou-10",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -3066,10 +3029,10 @@
       "parent": "section-jupitershinesonyou-10",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -3089,7 +3052,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "My work on the project covered gameplay content, technical implementation, VFX and visual presentation.\nThe overall boss vision and several design decisions were developed collaboratively with the rest of the team. My individual ownership was particularly focused on the projectile systems, attack content and the visual communication of gameplay.",
+      "text": "My work on the project covered gameplay content, technical implementation, VFX and visual presentation.\n**The overall boss vision and several design decisions were developed collaboratively with the rest of the team.** My individual ownership was particularly focused on the projectile systems, attack content and the visual communication of gameplay.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -3103,10 +3066,10 @@
       "parent": "section-jupitershinesonyou-10",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 80.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 272.0,
+        "size": 325.3333333333333,
         "sizeUnit": "px"
       },
       "v": {
@@ -3140,10 +3103,10 @@
       "parent": "section-jupitershinesonyou-10",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 80.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 272.0,
+        "size": 325.3333333333333,
         "sizeUnit": "px"
       },
       "v": {
@@ -3177,10 +3140,10 @@
       "parent": "section-jupitershinesonyou-10",
       "h": {
         "anchor": "start",
-        "offset": 464.0,
+        "offset": 437.3333333333333,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 272.0,
+        "size": 325.3333333333333,
         "sizeUnit": "px"
       },
       "v": {
@@ -3214,10 +3177,10 @@
       "parent": "section-jupitershinesonyou-10",
       "h": {
         "anchor": "start",
-        "offset": 464.0,
+        "offset": 437.3333333333333,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 272.0,
+        "size": 325.3333333333333,
         "sizeUnit": "px"
       },
       "v": {
@@ -3251,10 +3214,10 @@
       "parent": "section-jupitershinesonyou-10",
       "h": {
         "anchor": "start",
-        "offset": 768.0,
+        "offset": 794.6666666666666,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 272.0,
+        "size": 325.3333333333333,
         "sizeUnit": "px"
       },
       "v": {
@@ -3288,10 +3251,10 @@
       "parent": "section-jupitershinesonyou-10",
       "h": {
         "anchor": "start",
-        "offset": 768.0,
+        "offset": 794.6666666666666,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 272.0,
+        "size": 325.3333333333333,
         "sizeUnit": "px"
       },
       "v": {
@@ -3325,10 +3288,10 @@
       "parent": "section-jupitershinesonyou-11",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -3352,7 +3315,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "2",
+      "color": "3",
       "id": "text-jupitershinesonyou-11-1",
       "size": 24
     },
@@ -3362,10 +3325,10 @@
       "parent": "section-jupitershinesonyou-11",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -3389,7 +3352,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "2",
+      "color": "3",
       "id": "text-jupitershinesonyou-11-2",
       "size": 16
     },
@@ -3399,10 +3362,10 @@
       "parent": "section-jupitershinesonyou-12",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -3426,7 +3389,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "4",
+      "color": "2",
       "id": "text-jupitershinesonyou-12-1",
       "size": 44
     },
@@ -3436,10 +3399,10 @@
       "parent": "section-jupitershinesonyou-12",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -3463,7 +3426,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "4",
+      "color": "2",
       "id": "text-jupitershinesonyou-12-2",
       "size": 20
     }
@@ -3475,7 +3438,7 @@
       "name": "Hero",
       "anchor": "top",
       "start": 0,
-      "height": 1058,
+      "height": 642,
       "background": 2,
       "overlay": {
         "colour": 1,
@@ -3487,7 +3450,7 @@
       "kind": "band",
       "name": "Snapshot",
       "anchor": "top",
-      "start": 1058,
+      "start": 642,
       "height": 336,
       "background": 1,
       "overlay": {
@@ -3500,8 +3463,8 @@
       "kind": "band",
       "name": "Overview",
       "anchor": "top",
-      "start": 1394,
-      "height": 1246,
+      "start": 978,
+      "height": 1116,
       "background": 1,
       "overlay": {
         "colour": 1,
@@ -3513,8 +3476,8 @@
       "kind": "band",
       "name": "Reinterpreting",
       "anchor": "top",
-      "start": 2640,
-      "height": 2446,
+      "start": 2094,
+      "height": 2718,
       "background": 1,
       "overlay": {
         "colour": 1,
@@ -3526,9 +3489,9 @@
       "kind": "band",
       "name": "Readability",
       "anchor": "top",
-      "start": 5086,
-      "height": 2532,
-      "background": 5,
+      "start": 4812,
+      "height": 2774,
+      "background": 1,
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -3539,8 +3502,8 @@
       "kind": "band",
       "name": "Bosses",
       "anchor": "top",
-      "start": 7618,
-      "height": 4102,
+      "start": 7586,
+      "height": 4430,
       "background": 1,
       "overlay": {
         "colour": 1,
@@ -3552,9 +3515,9 @@
       "kind": "band",
       "name": "Framework",
       "anchor": "top",
-      "start": 11720,
-      "height": 1430,
-      "background": 2,
+      "start": 12016,
+      "height": 1412,
+      "background": 1,
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -3565,9 +3528,9 @@
       "kind": "band",
       "name": "Visual",
       "anchor": "top",
-      "start": 13150,
-      "height": 1456,
-      "background": 2,
+      "start": 13428,
+      "height": 1386,
+      "background": 1,
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -3578,9 +3541,9 @@
       "kind": "band",
       "name": "Narrative",
       "anchor": "top",
-      "start": 14606,
-      "height": 1864,
-      "background": 4,
+      "start": 14814,
+      "height": 1930,
+      "background": 1,
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -3591,8 +3554,8 @@
       "kind": "band",
       "name": "Playtesting",
       "anchor": "top",
-      "start": 16470,
-      "height": 1466,
+      "start": 16744,
+      "height": 1594,
       "background": 1,
       "overlay": {
         "colour": 1,
@@ -3604,8 +3567,8 @@
       "kind": "band",
       "name": "Contribution",
       "anchor": "top",
-      "start": 17936,
-      "height": 1268,
+      "start": 18338,
+      "height": 1172,
       "background": 1,
       "overlay": {
         "colour": 1,
@@ -3617,9 +3580,9 @@
       "kind": "band",
       "name": "Reflection",
       "anchor": "top",
-      "start": 19204,
-      "height": 852,
-      "background": 5,
+      "start": 19510,
+      "height": 948,
+      "background": 1,
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -3630,9 +3593,9 @@
       "kind": "band",
       "name": "Play",
       "anchor": "top",
-      "start": 20056,
+      "start": 20458,
       "height": 352,
-      "background": 2,
+      "background": 5,
       "overlay": {
         "colour": 1,
         "opacity": 0

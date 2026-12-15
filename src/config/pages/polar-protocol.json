@@ -5,7 +5,7 @@
   "showInBar": true,
   "keepWhenOpened": false,
   "canvas": {
-    "height": 13368,
+    "height": 13080,
     "designWidth": 1200,
     "designHeight": 800
   },
@@ -16,10 +16,10 @@
       "parent": "section-polar-protocol-0",
       "h": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 1040,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -53,15 +53,15 @@
       "parent": "section-polar-protocol-0",
       "h": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 1040,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 208,
+        "offset": 308,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -90,15 +90,15 @@
       "parent": "section-polar-protocol-0",
       "h": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 1040,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 316,
+        "offset": 456,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -122,61 +122,24 @@
       "size": 16
     },
     {
-      "type": "text",
-      "name": "",
-      "parent": "section-polar-protocol-0",
-      "h": {
-        "anchor": "start",
-        "offset": 80,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 1040,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 354.0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "[PLAY THE GAME ON ITCH.IO](https://futuregames.itch.io/thepolarprotocol)",
-      "font": "font",
-      "level": "p",
-      "align": "left",
-      "color": "4",
-      "id": "text-polar-protocol-0-4",
-      "size": 20
-    },
-    {
-      "id": "panel-polar-protocol-0-5",
+      "id": "panel-polar-protocol-0-4",
       "type": "image",
       "name": "Media placeholder",
       "parent": "section-polar-protocol-0",
       "h": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 1040,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 414.0,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 420,
+        "size": 352,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -217,7 +180,7 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 1
+      "emptyColour": 2
     },
     {
       "type": "text",
@@ -225,15 +188,15 @@
       "parent": "section-polar-protocol-0",
       "h": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 1040,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 844.0,
+        "offset": 466,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -253,7 +216,7 @@
       "level": "p",
       "align": "left",
       "color": "4",
-      "id": "text-polar-protocol-0-6",
+      "id": "text-polar-protocol-0-5",
       "size": 16
     },
     {
@@ -262,10 +225,10 @@
       "parent": "section-polar-protocol-1",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 80.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 196.0,
+        "size": 236.0,
         "sizeUnit": "px"
       },
       "v": {
@@ -299,10 +262,10 @@
       "parent": "section-polar-protocol-1",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 80.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 196.0,
+        "size": 236.0,
         "sizeUnit": "px"
       },
       "v": {
@@ -336,10 +299,10 @@
       "parent": "section-polar-protocol-1",
       "h": {
         "anchor": "start",
-        "offset": 388.0,
+        "offset": 348.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 196.0,
+        "size": 236.0,
         "sizeUnit": "px"
       },
       "v": {
@@ -373,10 +336,10 @@
       "parent": "section-polar-protocol-1",
       "h": {
         "anchor": "start",
-        "offset": 388.0,
+        "offset": 348.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 196.0,
+        "size": 236.0,
         "sizeUnit": "px"
       },
       "v": {
@@ -413,7 +376,7 @@
         "offset": 616.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 196.0,
+        "size": 236.0,
         "sizeUnit": "px"
       },
       "v": {
@@ -450,7 +413,7 @@
         "offset": 616.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 196.0,
+        "size": 236.0,
         "sizeUnit": "px"
       },
       "v": {
@@ -484,10 +447,10 @@
       "parent": "section-polar-protocol-1",
       "h": {
         "anchor": "start",
-        "offset": 844.0,
+        "offset": 884.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 196.0,
+        "size": 236.0,
         "sizeUnit": "px"
       },
       "v": {
@@ -521,10 +484,10 @@
       "parent": "section-polar-protocol-1",
       "h": {
         "anchor": "start",
-        "offset": 844.0,
+        "offset": 884.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 196.0,
+        "size": 236.0,
         "sizeUnit": "px"
       },
       "v": {
@@ -558,10 +521,10 @@
       "parent": "section-polar-protocol-1",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -595,10 +558,10 @@
       "parent": "section-polar-protocol-2",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -632,10 +595,10 @@
       "parent": "section-polar-protocol-2",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -655,7 +618,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "*The Polar Protocol* is a fast-paced top-down arcade shooter in which players freeze enemies into large snowballs before launching them into other enemies, creating chain reactions and maximising their score.\n\nAcross seven handcrafted levels, players face increasingly challenging encounters, requiring them to make effective use of the game's central mechanic. Special enemies further reinforce this by introducing opponents that can only be defeated through snowball attacks.\n\nThe project was inspired by *Snow Bros.*, particularly its central mechanic of transforming enemies into snowballs and using those snowballs as weapons. My goal was to recontextualise this familiar mechanic into a top-down environment, expanding its possibilities while preserving the simplicity and immediate appeal of an arcade game.",
+      "text": "*The Polar Protocol* is a fast-paced top-down arcade shooter in which players freeze enemies into large snowballs before launching them into other enemies, creating chain reactions and maximising their score.\n\n**Across seven handcrafted levels, players face increasingly challenging encounters, requiring them to make effective use of the game's central mechanic.** Special enemies further reinforce this by introducing opponents that can only be defeated through snowball attacks.\n\n**The project was inspired by *Snow Bros.*, particularly its central mechanic of transforming enemies into snowballs and using those snowballs as weapons.** My goal was to recontextualise this familiar mechanic into a top-down environment, expanding its possibilities while preserving the simplicity and immediate appeal of an arcade game.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -670,18 +633,18 @@
       "parent": "section-polar-protocol-2",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 636,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 340,
+        "size": 352,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -730,15 +693,15 @@
       "parent": "section-polar-protocol-2",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 986,
+        "offset": 466,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -767,10 +730,10 @@
       "parent": "section-polar-protocol-3",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -804,10 +767,10 @@
       "parent": "section-polar-protocol-3",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -841,15 +804,15 @@
       "parent": "section-polar-protocol-3",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 270,
+        "offset": 300,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -864,7 +827,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "The central design challenge was adapting a mechanic originally built around a limited number of pushing directions into a top-down environment.\n\nIn *Snow Bros.*, players have two options when pushing a snowball: left or right. Moving the mechanic into a top-down perspective introduced significantly more possible angles, giving players greater freedom to determine where they launch a snowball and how many enemies they can hit with it.\n\nHowever, this additional freedom introduced a new problem.\n\nThe positioning of an enemy at the moment it became a snowball now had a much greater impact on the player's available opportunities. Depending on where an enemy was frozen, the resulting snowball could have very little potential for a successful chain reaction.\n\nThis created a dependency on enemy positioning that could make the experience unnecessarily frustrating.\n\nTo address this, I introduced the ability to reposition a formed snowball before launching it.\n\nRather than being restricted by the original position of an enemy, players can adjust the snowball and choose a more favourable launch direction. This preserves the importance of positioning while giving players greater control over how they approach each encounter.\n\nThe result is a mechanic that retains its original simplicity but offers substantially more flexibility and room for mastery.",
+      "text": "The central design challenge was adapting a mechanic originally built around a limited number of pushing directions into a top-down environment.\n\n**In *Snow Bros.*, players have two options when pushing a snowball: left or right.** Moving the mechanic into a top-down perspective introduced significantly more possible angles, giving players greater freedom to determine where they launch a snowball and how many enemies they can hit with it.\n\nHowever, this additional freedom introduced a new problem.\n\n**The positioning of an enemy at the moment it became a snowball now had a much greater impact on the player's available opportunities.** Depending on where an enemy was frozen, the resulting snowball could have very little potential for a successful chain reaction.\n\nThis created a dependency on enemy positioning that could make the experience unnecessarily frustrating.\n\nTo address this, I introduced the ability to reposition a formed snowball before launching it.\n\n**Rather than being restricted by the original position of an enemy, players can adjust the snowball and choose a more favourable launch direction.** This preserves the importance of positioning while giving players greater control over how they approach each encounter.\n\nThe result is a mechanic that retains its original simplicity but offers substantially more flexibility and room for mastery.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -879,18 +842,18 @@
       "parent": "section-polar-protocol-3",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 744,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1194,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 320,
+        "size": 352,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -939,15 +902,15 @@
       "parent": "section-polar-protocol-3",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 744,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1524,
+        "offset": 466,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -976,15 +939,15 @@
       "parent": "section-polar-protocol-3",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1600,
+        "offset": 1668,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1013,15 +976,15 @@
       "parent": "section-polar-protocol-3",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1658,
+        "offset": 1756,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1036,7 +999,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "The snowball mechanic was designed around encouraging players to hit as many enemies as possible with a single snowball.\n\nWhen a snowball collides with an enemy, it eliminates them instantly and continues rolling, allowing the player to create increasingly large chain reactions.\n\nEach additional enemy hit by the same snowball increases the score reward exponentially.\n\nThis creates a natural risk-reward opportunity. Rather than immediately launching a snowball into the nearest target, players are encouraged to consider their surroundings, positioning and possible trajectories before committing.\n\nA successful launch becomes more than just a way to eliminate enemies. It becomes an opportunity to maximise a score multiplier through careful positioning and execution.\n\nThis gives a relatively simple mechanic a rewarding skill ceiling, encouraging players to improve their understanding of angles, enemy placement and chain reactions.",
+      "text": "The snowball mechanic was designed around encouraging players to hit as many enemies as possible with a single snowball.\n\nWhen a snowball collides with an enemy, it eliminates them instantly and continues rolling, allowing the player to create increasingly large chain reactions.\n\nEach additional enemy hit by the same snowball increases the score reward exponentially.\n\n**This creates a natural risk-reward opportunity.** Rather than immediately launching a snowball into the nearest target, players are encouraged to consider their surroundings, positioning and possible trajectories before committing.\n\n**A successful launch becomes more than just a way to eliminate enemies.** It becomes an opportunity to maximise a score multiplier through careful positioning and execution.\n\nThis gives a relatively simple mechanic a rewarding skill ceiling, encouraging players to improve their understanding of angles, enemy placement and chain reactions.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -1051,18 +1014,18 @@
       "parent": "section-polar-protocol-3",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 2390,
+        "offset": 1692,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 300,
+        "size": 352,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -1111,15 +1074,15 @@
       "parent": "section-polar-protocol-3",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 2700,
+        "offset": 2054,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1148,15 +1111,15 @@
       "parent": "section-polar-protocol-3",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 2752,
+        "offset": 2676,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1185,15 +1148,15 @@
       "parent": "section-polar-protocol-3",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 2810,
+        "offset": 2734,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1222,10 +1185,10 @@
       "parent": "section-polar-protocol-4",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -1249,7 +1212,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "1",
+      "color": "3",
       "id": "text-polar-protocol-4-1",
       "size": 44
     },
@@ -1259,10 +1222,10 @@
       "parent": "section-polar-protocol-4",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -1286,7 +1249,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": "3",
       "id": "text-polar-protocol-4-2",
       "size": 20
     },
@@ -1297,18 +1260,18 @@
       "parent": "section-polar-protocol-4",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 104.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 464,
+        "offset": 488,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 230,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -1349,7 +1312,7 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 1
+      "emptyColour": 2
     },
     {
       "type": "text",
@@ -1357,15 +1320,15 @@
       "parent": "section-polar-protocol-4",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 104.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 704,
+        "offset": 954.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1384,7 +1347,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": "3",
       "id": "text-polar-protocol-4-4",
       "size": 16
     },
@@ -1394,15 +1357,15 @@
       "parent": "section-polar-protocol-4",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 80.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 504.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 756,
+        "offset": 1006.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1421,7 +1384,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "1",
+      "color": "3",
       "id": "text-polar-protocol-4-5",
       "size": 24
     },
@@ -1431,15 +1394,15 @@
       "parent": "section-polar-protocol-4",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 80.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 504.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 814,
+        "offset": 1064.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1454,11 +1417,11 @@
         "on": false,
         "axis": "x"
       },
-      "text": "A stationary enemy that fires projectiles at the player when they enter its range.\n\nIts purpose is to create ranged pressure and discourage players from remaining in one position for too long. While individually predictable, Shooters can become particularly dangerous when combined with other enemies that restrict the player's movement.",
+      "text": "A stationary enemy that fires projectiles at the player when they enter its range.\n\n**Its purpose is to create ranged pressure and discourage players from remaining in one position for too long.** While individually predictable, Shooters can become particularly dangerous when combined with other enemies that restrict the player's movement.",
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": "3",
       "id": "text-polar-protocol-4-6",
       "size": 20
     },
@@ -1469,18 +1432,18 @@
       "parent": "section-polar-protocol-4",
       "h": {
         "anchor": "start",
-        "offset": 616.0,
+        "offset": 640.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 464,
+        "offset": 488,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 230,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -1521,7 +1484,7 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 1
+      "emptyColour": 2
     },
     {
       "type": "text",
@@ -1529,15 +1492,15 @@
       "parent": "section-polar-protocol-4",
       "h": {
         "anchor": "start",
-        "offset": 616.0,
+        "offset": 640.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 704,
+        "offset": 954.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1556,7 +1519,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": "3",
       "id": "text-polar-protocol-4-8",
       "size": 16
     },
@@ -1569,12 +1532,12 @@
         "offset": 616.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 504.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 756,
+        "offset": 1006.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1593,7 +1556,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "1",
+      "color": "3",
       "id": "text-polar-protocol-4-9",
       "size": 24
     },
@@ -1606,12 +1569,12 @@
         "offset": 616.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 504.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 844,
+        "offset": 1064.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1630,7 +1593,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": "3",
       "id": "text-polar-protocol-4-10",
       "size": 20
     },
@@ -1641,18 +1604,18 @@
       "parent": "section-polar-protocol-4",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 104.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1368,
+        "offset": 1548.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 230,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -1693,7 +1656,7 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 1
+      "emptyColour": 2
     },
     {
       "type": "text",
@@ -1701,15 +1664,15 @@
       "parent": "section-polar-protocol-4",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 104.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1608,
+        "offset": 2014.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1728,7 +1691,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": "3",
       "id": "text-polar-protocol-4-12",
       "size": 16
     },
@@ -1738,15 +1701,15 @@
       "parent": "section-polar-protocol-4",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 80.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 504.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1660,
+        "offset": 2066.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1765,7 +1728,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "1",
+      "color": "3",
       "id": "text-polar-protocol-4-13",
       "size": 24
     },
@@ -1775,15 +1738,15 @@
       "parent": "section-polar-protocol-4",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 80.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 504.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1748,
+        "offset": 2154.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1798,11 +1761,11 @@
         "on": false,
         "axis": "x"
       },
-      "text": "A large special enemy that looks towards the player's position before performing a dash, potentially overshooting its target and creating delayed damaging explosions.\n\nThe King demands attention and deliberate movement. Its attacks require players to commit to escaping in a particular direction in time, or use the surrounding walls to position themselves outside its possible dash trajectory.\n\nAn additional challenge comes from its ability to initiate a dash while the player is outside its vision, making it important to remain aware of the enemy even when it is not directly engaging the player.\n\nRather than simply running away, players are encouraged to understand the enemy's behaviour and use the environment to their advantage.",
+      "text": "A large special enemy that looks towards the player's position before performing a dash, potentially overshooting its target and creating delayed damaging explosions.\n\n**The King demands attention and deliberate movement.** Its attacks require players to commit to escaping in a particular direction in time, or use the surrounding walls to position themselves outside its possible dash trajectory.\n\nAn additional challenge comes from its ability to initiate a dash while the player is outside its vision, making it important to remain aware of the enemy even when it is not directly engaging the player.\n\nRather than simply running away, players are encouraged to understand the enemy's behaviour and use the environment to their advantage.",
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": "3",
       "id": "text-polar-protocol-4-14",
       "size": 20
     },
@@ -1813,18 +1776,18 @@
       "parent": "section-polar-protocol-4",
       "h": {
         "anchor": "start",
-        "offset": 616.0,
+        "offset": 640.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1368,
+        "offset": 1548.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 230,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -1865,7 +1828,7 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 1
+      "emptyColour": 2
     },
     {
       "type": "text",
@@ -1873,15 +1836,15 @@
       "parent": "section-polar-protocol-4",
       "h": {
         "anchor": "start",
-        "offset": 616.0,
+        "offset": 640.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 456.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1608,
+        "offset": 2014.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1900,7 +1863,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": "3",
       "id": "text-polar-protocol-4-16",
       "size": 16
     },
@@ -1913,12 +1876,12 @@
         "offset": 616.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 504.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1660,
+        "offset": 2066.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1937,7 +1900,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "1",
+      "color": "3",
       "id": "text-polar-protocol-4-17",
       "size": 24
     },
@@ -1950,12 +1913,12 @@
         "offset": 616.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 424.0,
+        "size": 504.0,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1748,
+        "offset": 2154.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1970,11 +1933,11 @@
         "on": false,
         "axis": "x"
       },
-      "text": "A special enemy that launches projectiles which, after a delay, fall onto randomly selected positions around the player. Their placement is governed by a Poisson distribution.\n\nThe Queen creates constant pressure over a wider area, restricting the player's available space and sometimes forcing them to take particular routes through the arena.\n\nThis can also make the player more vulnerable to other enemies by limiting their ability to freely reposition.",
+      "text": "**A special enemy that launches projectiles which, after a delay, fall onto randomly selected positions around the player.** Their placement is governed by a Poisson distribution.\n\nThe Queen creates constant pressure over a wider area, restricting the player's available space and sometimes forcing them to take particular routes through the arena.\n\nThis can also make the player more vulnerable to other enemies by limiting their ability to freely reposition.",
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": "3",
       "id": "text-polar-protocol-4-18",
       "size": 20
     },
@@ -1984,15 +1947,15 @@
       "parent": "section-polar-protocol-4",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 2592,
+        "offset": 2902.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2011,7 +1974,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "1",
+      "color": "3",
       "id": "text-polar-protocol-4-19",
       "size": 24
     },
@@ -2021,15 +1984,15 @@
       "parent": "section-polar-protocol-4",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 2650,
+        "offset": 2960.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2048,7 +2011,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": "3",
       "id": "text-polar-protocol-4-20",
       "size": 20
     },
@@ -2058,10 +2021,10 @@
       "parent": "section-polar-protocol-5",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -2095,10 +2058,10 @@
       "parent": "section-polar-protocol-5",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -2118,7 +2081,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Our initial approach was to explore various arcade games and identify a simple, recognisable gameplay loop that could be developed into an enjoyable experience.\n\nRather than starting with a literal interpretation of the Saving the World theme, we first established the core gameplay concept and its arcade identity. Once the mechanic and direction were established, we incorporated the theme into the project.\n\nWe also had a defined target audience of players aged 12 and above. This influenced our approach to accessibility, particularly the decision to build the experience around a mechanic that is easy to understand and immediately enjoyable, while still offering opportunities for players to improve their execution and maximise their scores.\n\nWhen working with the concept artist, I also helped establish the visual direction for the protagonist. We aimed for a cute, eye-catching character with a distinguishable silhouette, drawing inspiration from *Mega Man* and *Snow Bros.*",
+      "text": "Our initial approach was to explore various arcade games and identify a simple, recognisable gameplay loop that could be developed into an enjoyable experience.\n\n**Rather than starting with a literal interpretation of the Saving the World theme, we first established the core gameplay concept and its arcade identity.** Once the mechanic and direction were established, we incorporated the theme into the project.\n\n**We also had a defined target audience of players aged 12 and above.** This influenced our approach to accessibility, particularly the decision to build the experience around a mechanic that is easy to understand and immediately enjoyable, while still offering opportunities for players to improve their execution and maximise their scores.\n\n**When working with the concept artist, I also helped establish the visual direction for the protagonist.** We aimed for a cute, eye-catching character with a distinguishable silhouette, drawing inspiration from *Mega Man* and *Snow Bros.*",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -2133,18 +2096,18 @@
       "parent": "section-polar-protocol-5",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 744,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 848,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 300,
+        "size": 352,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -2193,15 +2156,15 @@
       "parent": "section-polar-protocol-5",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 744,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1158,
+        "offset": 466,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2230,10 +2193,10 @@
       "parent": "section-polar-protocol-6",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -2267,10 +2230,10 @@
       "parent": "section-polar-protocol-6",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -2290,7 +2253,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "I was responsible for establishing the original game concept, core gameplay mechanic and overall gameplay loop. Following the team's decision to pursue my pitch, I also took on the Product Owner role, helping maintain the project's overall direction and cohesiveness.\nMy contributions covered several areas of development.",
+      "text": "**I was responsible for establishing the original game concept, core gameplay mechanic and overall gameplay loop.** Following the team's decision to pursue my pitch, I also took on the Product Owner role, helping maintain the project's overall direction and cohesiveness.\nMy contributions covered several areas of development.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -2304,15 +2267,15 @@
       "parent": "section-polar-protocol-6",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 80.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 272.0,
+        "size": 325.3333333333333,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 348,
+        "offset": 380,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2341,15 +2304,15 @@
       "parent": "section-polar-protocol-6",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 80.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 272.0,
+        "size": 325.3333333333333,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 406,
+        "offset": 438,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2378,15 +2341,15 @@
       "parent": "section-polar-protocol-6",
       "h": {
         "anchor": "start",
-        "offset": 464.0,
+        "offset": 437.3333333333333,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 272.0,
+        "size": 325.3333333333333,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 348,
+        "offset": 380,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2415,15 +2378,15 @@
       "parent": "section-polar-protocol-6",
       "h": {
         "anchor": "start",
-        "offset": 464.0,
+        "offset": 437.3333333333333,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 272.0,
+        "size": 325.3333333333333,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 436,
+        "offset": 468,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2452,15 +2415,15 @@
       "parent": "section-polar-protocol-6",
       "h": {
         "anchor": "start",
-        "offset": 768.0,
+        "offset": 794.6666666666666,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 272.0,
+        "size": 325.3333333333333,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 348,
+        "offset": 380,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2489,15 +2452,15 @@
       "parent": "section-polar-protocol-6",
       "h": {
         "anchor": "start",
-        "offset": 768.0,
+        "offset": 794.6666666666666,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 272.0,
+        "size": 325.3333333333333,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 436,
+        "offset": 468,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2526,10 +2489,10 @@
       "parent": "section-polar-protocol-7",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -2563,15 +2526,15 @@
       "parent": "section-polar-protocol-7",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 212,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2586,7 +2549,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "During the initial concept phase, we used Miro to share ideas, establish the pitch and communicate tasks to the artists. We later transitioned to Jira for task management, although its adoption across the team was limited.\n\nDiscord remained our primary communication channel for discussing ideas, resolving issues and coordinating work. GitHub was used for version control.\n\nAs Product Owner, I often acted as a point of contact for team members seeking clarification or feedback. During morning meetings, I helped communicate the overall direction and remind the team of the priorities we needed to maintain.\n\nWithin the design team, we regularly discussed possible solutions and evaluated different approaches before deciding which would best serve the game. With other disciplines, communication was largely handled through individual discussions, daily meetings and collaboration with the respective leads.",
+      "text": "**During the initial concept phase, we used Miro to share ideas, establish the pitch and communicate tasks to the artists.** We later transitioned to Jira for task management, although its adoption across the team was limited.\n\n**Discord remained our primary communication channel for discussing ideas, resolving issues and coordinating work.** GitHub was used for version control.\n\n**As Product Owner, I often acted as a point of contact for team members seeking clarification or feedback.** During morning meetings, I helped communicate the overall direction and remind the team of the priorities we needed to maintain.\n\n**Within the design team, we regularly discussed possible solutions and evaluated different approaches before deciding which would best serve the game.** With other disciplines, communication was largely handled through individual discussions, daily meetings and collaboration with the respective leads.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -2600,10 +2563,10 @@
       "parent": "section-polar-protocol-8",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -2637,10 +2600,10 @@
       "parent": "section-polar-protocol-8",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -2674,10 +2637,10 @@
       "parent": "section-polar-protocol-9",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -2701,7 +2664,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "2",
+      "color": "1",
       "id": "text-polar-protocol-9-1",
       "size": 44
     },
@@ -2711,10 +2674,10 @@
       "parent": "section-polar-protocol-9",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -2738,7 +2701,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "2",
+      "color": "1",
       "id": "text-polar-protocol-9-2",
       "size": 20
     }
@@ -2750,7 +2713,7 @@
       "name": "Hero",
       "anchor": "top",
       "start": 0,
-      "height": 996,
+      "height": 666,
       "background": 2,
       "overlay": {
         "colour": 1,
@@ -2762,7 +2725,7 @@
       "kind": "band",
       "name": "Snapshot",
       "anchor": "top",
-      "start": 996,
+      "start": 666,
       "height": 336,
       "background": 1,
       "overlay": {
@@ -2775,8 +2738,8 @@
       "kind": "band",
       "name": "Overview",
       "anchor": "top",
-      "start": 1332,
-      "height": 1138,
+      "start": 1002,
+      "height": 988,
       "background": 1,
       "overlay": {
         "colour": 1,
@@ -2788,8 +2751,8 @@
       "kind": "band",
       "name": "Mechanic",
       "anchor": "top",
-      "start": 2470,
-      "height": 3258,
+      "start": 1990,
+      "height": 3182,
       "background": 1,
       "overlay": {
         "colour": 1,
@@ -2801,9 +2764,9 @@
       "kind": "band",
       "name": "Enemies",
       "anchor": "top",
-      "start": 5728,
-      "height": 3162,
-      "background": 4,
+      "start": 5172,
+      "height": 3536,
+      "background": 1,
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -2814,8 +2777,8 @@
       "kind": "band",
       "name": "Theme",
       "anchor": "top",
-      "start": 8890,
-      "height": 1310,
+      "start": 8708,
+      "height": 1200,
       "background": 1,
       "overlay": {
         "colour": 1,
@@ -2827,8 +2790,8 @@
       "kind": "band",
       "name": "Contribution",
       "anchor": "top",
-      "start": 10200,
-      "height": 1236,
+      "start": 9908,
+      "height": 1140,
       "background": 1,
       "overlay": {
         "colour": 1,
@@ -2840,8 +2803,8 @@
       "kind": "band",
       "name": "Collaboration",
       "anchor": "top",
-      "start": 11436,
-      "height": 896,
+      "start": 11048,
+      "height": 948,
       "background": 1,
       "overlay": {
         "colour": 1,
@@ -2853,8 +2816,8 @@
       "kind": "band",
       "name": "Reflection",
       "anchor": "top",
-      "start": 12332,
-      "height": 684,
+      "start": 11996,
+      "height": 732,
       "background": 1,
       "overlay": {
         "colour": 1,
@@ -2866,9 +2829,9 @@
       "kind": "band",
       "name": "Play",
       "anchor": "top",
-      "start": 13016,
+      "start": 12728,
       "height": 352,
-      "background": 5,
+      "background": 4,
       "overlay": {
         "colour": 1,
         "opacity": 0

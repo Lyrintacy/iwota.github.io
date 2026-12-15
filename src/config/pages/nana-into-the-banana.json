@@ -5,7 +5,7 @@
   "showInBar": false,
   "keepWhenOpened": false,
   "canvas": {
-    "height": 12434,
+    "height": 12162,
     "designWidth": 1200,
     "designHeight": 800
   },
@@ -16,10 +16,10 @@
       "parent": "section-nana-into-the-banana-0",
       "h": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 1040,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -43,7 +43,7 @@
       "font": "font-5",
       "level": "h1",
       "align": "left",
-      "color": "5",
+      "color": "1",
       "id": "text-nana-into-the-banana-0-1",
       "size": 96
     },
@@ -53,10 +53,10 @@
       "parent": "section-nana-into-the-banana-0",
       "h": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 1040,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -80,7 +80,7 @@
       "font": "font",
       "level": "h3",
       "align": "left",
-      "color": "5",
+      "color": "1",
       "id": "text-nana-into-the-banana-0-2",
       "size": 28
     },
@@ -90,15 +90,15 @@
       "parent": "section-nana-into-the-banana-0",
       "h": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 1040,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 416,
+        "offset": 456,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -117,66 +117,29 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "5",
+      "color": "1",
       "id": "text-nana-into-the-banana-0-3",
       "size": 16
     },
     {
-      "type": "text",
-      "name": "",
-      "parent": "section-nana-into-the-banana-0",
-      "h": {
-        "anchor": "start",
-        "offset": 80,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 1040,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 454.0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "[PLAY ON ITCH.IO](https://futuregames.itch.io/nanaintothebanana)",
-      "font": "font",
-      "level": "p",
-      "align": "left",
-      "color": "5",
-      "id": "text-nana-into-the-banana-0-4",
-      "size": 20
-    },
-    {
-      "id": "panel-nana-into-the-banana-0-5",
+      "id": "panel-nana-into-the-banana-0-4",
       "type": "image",
       "name": "Media placeholder",
       "parent": "section-nana-into-the-banana-0",
       "h": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 1040,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 514.0,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 420,
+        "size": 352,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -217,7 +180,7 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 1
+      "emptyColour": 4
     },
     {
       "type": "text",
@@ -225,15 +188,15 @@
       "parent": "section-nana-into-the-banana-0",
       "h": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 1040,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 944.0,
+        "offset": 466,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -252,8 +215,8 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "5",
-      "id": "text-nana-into-the-banana-0-6",
+      "color": "1",
+      "id": "text-nana-into-the-banana-0-5",
       "size": 16
     },
     {
@@ -262,10 +225,10 @@
       "parent": "section-nana-into-the-banana-1",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 80.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 196.0,
+        "size": 236.0,
         "sizeUnit": "px"
       },
       "v": {
@@ -289,7 +252,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "3",
+      "color": "5",
       "id": "text-nana-into-the-banana-1-1",
       "size": 16
     },
@@ -299,10 +262,10 @@
       "parent": "section-nana-into-the-banana-1",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 80.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 196.0,
+        "size": 236.0,
         "sizeUnit": "px"
       },
       "v": {
@@ -326,7 +289,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "3",
+      "color": "5",
       "id": "text-nana-into-the-banana-1-2",
       "size": 24
     },
@@ -336,10 +299,10 @@
       "parent": "section-nana-into-the-banana-1",
       "h": {
         "anchor": "start",
-        "offset": 388.0,
+        "offset": 348.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 196.0,
+        "size": 236.0,
         "sizeUnit": "px"
       },
       "v": {
@@ -363,7 +326,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "3",
+      "color": "5",
       "id": "text-nana-into-the-banana-1-3",
       "size": 16
     },
@@ -373,10 +336,10 @@
       "parent": "section-nana-into-the-banana-1",
       "h": {
         "anchor": "start",
-        "offset": 388.0,
+        "offset": 348.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 196.0,
+        "size": 236.0,
         "sizeUnit": "px"
       },
       "v": {
@@ -400,7 +363,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "3",
+      "color": "5",
       "id": "text-nana-into-the-banana-1-4",
       "size": 24
     },
@@ -413,7 +376,7 @@
         "offset": 616.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 196.0,
+        "size": 236.0,
         "sizeUnit": "px"
       },
       "v": {
@@ -437,7 +400,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "3",
+      "color": "5",
       "id": "text-nana-into-the-banana-1-5",
       "size": 16
     },
@@ -450,7 +413,7 @@
         "offset": 616.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 196.0,
+        "size": 236.0,
         "sizeUnit": "px"
       },
       "v": {
@@ -474,7 +437,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "3",
+      "color": "5",
       "id": "text-nana-into-the-banana-1-6",
       "size": 24
     },
@@ -484,10 +447,10 @@
       "parent": "section-nana-into-the-banana-1",
       "h": {
         "anchor": "start",
-        "offset": 844.0,
+        "offset": 884.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 196.0,
+        "size": 236.0,
         "sizeUnit": "px"
       },
       "v": {
@@ -511,7 +474,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "3",
+      "color": "5",
       "id": "text-nana-into-the-banana-1-7",
       "size": 16
     },
@@ -521,10 +484,10 @@
       "parent": "section-nana-into-the-banana-1",
       "h": {
         "anchor": "start",
-        "offset": 844.0,
+        "offset": 884.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 196.0,
+        "size": 236.0,
         "sizeUnit": "px"
       },
       "v": {
@@ -548,7 +511,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "3",
+      "color": "5",
       "id": "text-nana-into-the-banana-1-8",
       "size": 24
     },
@@ -558,10 +521,10 @@
       "parent": "section-nana-into-the-banana-1",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -585,7 +548,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "3",
+      "color": "5",
       "id": "text-nana-into-the-banana-1-9",
       "size": 20
     },
@@ -595,10 +558,10 @@
       "parent": "section-nana-into-the-banana-2",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -632,10 +595,10 @@
       "parent": "section-nana-into-the-banana-2",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -655,7 +618,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "*Nana: Into the Banana* is a fast-paced survivors-like game set on a tropical island inhabited by hostile monkeys. Players defeat enemies, collect experience and gradually evolve their character, progressing from an ordinary girl towards her ultimate form: a banana.\n\nThe project was developed as part of an assignment to create a mobile game around the theme of Evolution.\n\nI proposed a deliberately absurd concept centred around a female protagonist gradually transforming into a banana. Rather than treating evolution as a purely visual transformation, I wanted it to influence the way players interact with the game, particularly through movement, combat and character progression.\n\nWe ultimately decided on a survivors-like structure, where players start relatively weak and develop into a more capable character, unlocking new possibilities for traversing the environment and dealing with increasingly demanding enemy encounters.",
+      "text": "***Nana: Into the Banana* is a fast-paced survivors-like game set on a tropical island inhabited by hostile monkeys.** Players defeat enemies, collect experience and gradually evolve their character, progressing from an ordinary girl towards her ultimate form: a banana.\n\nThe project was developed as part of an assignment to create a mobile game around the theme of Evolution.\n\n**I proposed a deliberately absurd concept centred around a female protagonist gradually transforming into a banana.** Rather than treating evolution as a purely visual transformation, I wanted it to influence the way players interact with the game, particularly through movement, combat and character progression.\n\nWe ultimately decided on a survivors-like structure, where players start relatively weak and develop into a more capable character, unlocking new possibilities for traversing the environment and dealing with increasingly demanding enemy encounters.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -670,18 +633,18 @@
       "parent": "section-nana-into-the-banana-2",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 764,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 340,
+        "size": 352,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -730,15 +693,15 @@
       "parent": "section-nana-into-the-banana-2",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1114,
+        "offset": 466,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -767,10 +730,10 @@
       "parent": "section-nana-into-the-banana-3",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -804,10 +767,10 @@
       "parent": "section-nana-into-the-banana-3",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -841,15 +804,15 @@
       "parent": "section-nana-into-the-banana-3",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 270,
+        "offset": 300,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -864,7 +827,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "One of my main responsibilities was designing the character controller and its progression.\n\nOur approach was to make evolution affect more than the character's appearance or numerical strength. Each transformation was intended to make the player more capable of navigating the environment, introducing greater mobility and additional means of traversal.\n\nThe player starts relatively slow and vulnerable, gradually developing into a more mobile character that can navigate the island and evade threats more effectively.\n\nThis creates a direct connection between the protagonist's physical evolution and the gameplay experience. As the character transforms, the player's relationship with the environment changes alongside it.\n\nRather than simply becoming stronger against enemies, the character gains more opportunities to control encounters through movement and positioning.",
+      "text": "One of my main responsibilities was designing the character controller and its progression.\n\n**Our approach was to make evolution affect more than the character's appearance or numerical strength.** Each transformation was intended to make the player more capable of navigating the environment, introducing greater mobility and additional means of traversal.\n\nThe player starts relatively slow and vulnerable, gradually developing into a more mobile character that can navigate the island and evade threats more effectively.\n\n**This creates a direct connection between the protagonist's physical evolution and the gameplay experience.** As the character transforms, the player's relationship with the environment changes alongside it.\n\nRather than simply becoming stronger against enemies, the character gains more opportunities to control encounters through movement and positioning.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -879,18 +842,18 @@
       "parent": "section-nana-into-the-banana-3",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 744,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 906,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 300,
+        "size": 352,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -939,15 +902,15 @@
       "parent": "section-nana-into-the-banana-3",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 744,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1216,
+        "offset": 466,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -976,15 +939,15 @@
       "parent": "section-nana-into-the-banana-3",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1268,
+        "offset": 1156,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1013,15 +976,15 @@
       "parent": "section-nana-into-the-banana-3",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1326,
+        "offset": 1244,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1036,7 +999,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "The game's progression loop also makes the act of evolving an active part of survival.\n\nDefeating enemies grants experience, but the cursed radio is part of the process through which the protagonist ascends and evolves. This gives the transformation a connection to the world and to the player's moment-to-moment survival rather than making it solely a numerical level-up.\n\nThe player is encouraged to pursue evolution while continuing to deal with the hostile island and its inhabitants.\n\nThe more capable the player becomes, the more opportunities they gain to navigate dangerous situations and pursue further progression.",
+      "text": "The game's progression loop also makes the act of evolving an active part of survival.\n\n**Defeating enemies grants experience, but the cursed radio is part of the process through which the protagonist ascends and evolves.** This gives the transformation a connection to the world and to the player's moment-to-moment survival rather than making it solely a numerical level-up.\n\nThe player is encouraged to pursue evolution while continuing to deal with the hostile island and its inhabitants.\n\nThe more capable the player becomes, the more opportunities they gain to navigate dangerous situations and pursue further progression.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -1050,10 +1013,10 @@
       "parent": "section-nana-into-the-banana-4",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -1077,7 +1040,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "2",
+      "color": "5",
       "id": "text-nana-into-the-banana-4-1",
       "size": 44
     },
@@ -1087,10 +1050,10 @@
       "parent": "section-nana-into-the-banana-4",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -1114,7 +1077,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "2",
+      "color": "5",
       "id": "text-nana-into-the-banana-4-2",
       "size": 24
     },
@@ -1124,15 +1087,15 @@
       "parent": "section-nana-into-the-banana-4",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 270,
+        "offset": 300,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1147,11 +1110,11 @@
         "on": false,
         "axis": "x"
       },
-      "text": "During the initial combat design, we explored several different weapon concepts. Two of the main candidates were a boomerang and a bomb.\n\nBoth offered interesting but fundamentally different gameplay opportunities.\n\nThe boomerang was a relatively straightforward ranged weapon that suited the survivors-like genre, allowing the character to damage enemies while focusing on movement and avoiding danger.\n\nThe bomb, on the other hand, reinforced the game's emphasis on movement. Its use encouraged players to approach enemies, time their actions and jump away from danger, turning traversal into an important part of combat.\n\nRather than choosing one concept over the other, I proposed combining both into a more focused combat kit.\n\nConsidering the project's scope, I wanted to avoid introducing a large collection of separate weapons acquired in the traditional survivors-like fashion. Instead, we could establish a starting kit built around a few complementary tools and develop them through a skill-tree progression system, with separate upgrade paths focusing on each.\n\nThe resulting combat kit consisted of three offensive elements:\n\n**Boomerang — Passive ranged offence**\n\nA passive tool that provides consistent ranged damage while the player focuses on movement and positioning.\n\n**Bomb — Active combat and positioning**\n\nAn active tool that encourages deliberate positioning and timing, reinforcing the importance of movement by requiring players to engage with enemies more directly.\n\n**Splats — Movement-based offence**\n\nA third offensive element based on the splats the character leaves behind while moving, adding another way for the player to interact with pursuing enemies.\n\nTogether, these tools create different relationships between movement and combat. The boomerang allows players to maintain offensive pressure while navigating the environment, the bomb rewards more deliberate engagements, and splats make the player's movement path another part of their offensive potential.\n\nThe skill-tree approach allowed us to expand these tools through progression without unnecessarily increasing the number of independent weapons.",
+      "text": "**During the initial combat design, we explored several different weapon concepts.** Two of the main candidates were a boomerang and a bomb.\n\nBoth offered interesting but fundamentally different gameplay opportunities.\n\nThe boomerang was a relatively straightforward ranged weapon that suited the survivors-like genre, allowing the character to damage enemies while focusing on movement and avoiding danger.\n\n**The bomb, on the other hand, reinforced the game's emphasis on movement.** Its use encouraged players to approach enemies, time their actions and jump away from danger, turning traversal into an important part of combat.\n\nRather than choosing one concept over the other, I proposed combining both into a more focused combat kit.\n\n**Considering the project's scope, I wanted to avoid introducing a large collection of separate weapons acquired in the traditional survivors-like fashion.** Instead, we could establish a starting kit built around a few complementary tools and develop them through a skill-tree progression system, with separate upgrade paths focusing on each.\n\nThe resulting combat kit consisted of three offensive elements:\n\n**Boomerang — Passive ranged offence**\n\nA passive tool that provides consistent ranged damage while the player focuses on movement and positioning.\n\n**Bomb — Active combat and positioning**\n\nAn active tool that encourages deliberate positioning and timing, reinforcing the importance of movement by requiring players to engage with enemies more directly.\n\n**Splats — Movement-based offence**\n\nA third offensive element based on the splats the character leaves behind while moving, adding another way for the player to interact with pursuing enemies.\n\n**Together, these tools create different relationships between movement and combat.** The boomerang allows players to maintain offensive pressure while navigating the environment, the bomb rewards more deliberate engagements, and splats make the player's movement path another part of their offensive potential.\n\nThe skill-tree approach allowed us to expand these tools through progression without unnecessarily increasing the number of independent weapons.",
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "2",
+      "color": "5",
       "id": "text-nana-into-the-banana-4-3",
       "size": 20
     },
@@ -1162,18 +1125,18 @@
       "parent": "section-nana-into-the-banana-4",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1898,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 300,
+        "size": 352,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -1214,7 +1177,7 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 3
+      "emptyColour": 4
     },
     {
       "type": "text",
@@ -1222,15 +1185,15 @@
       "parent": "section-nana-into-the-banana-4",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 2208,
+        "offset": 466,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1249,7 +1212,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "2",
+      "color": "5",
       "id": "text-nana-into-the-banana-4-5",
       "size": 16
     },
@@ -1259,10 +1222,10 @@
       "parent": "section-nana-into-the-banana-5",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -1296,15 +1259,15 @@
       "parent": "section-nana-into-the-banana-5",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 212,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1319,7 +1282,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Alongside the character controller and combat systems, I designed the enemy wave progression system.\n\nI created a time-based framework that allowed me to control enemy output and enemy types throughout a run.\n\nThis gave us direct control over how the enemy composition developed over time, allowing us to shape the pressure placed on the player as they progressed.\n\nThe system was particularly important for supporting the game's progression structure. As the character becomes more capable through evolution, the encounters need to continue challenging the player and encouraging them to use their growing arsenal and mobility.\n\nRather than treating enemy spawning as a single constant stream, the time-based approach provided a way to author how the experience developed throughout a run.",
+      "text": "Alongside the character controller and combat systems, I designed the enemy wave progression system.\n\nI created a time-based framework that allowed me to control enemy output and enemy types throughout a run.\n\nThis gave us direct control over how the enemy composition developed over time, allowing us to shape the pressure placed on the player as they progressed.\n\n**The system was particularly important for supporting the game's progression structure.** As the character becomes more capable through evolution, the encounters need to continue challenging the player and encouraging them to use their growing arsenal and mobility.\n\nRather than treating enemy spawning as a single constant stream, the time-based approach provided a way to author how the experience developed throughout a run.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -1334,18 +1297,18 @@
       "parent": "section-nana-into-the-banana-5",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 744,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 764,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 280,
+        "size": 352,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -1394,15 +1357,15 @@
       "parent": "section-nana-into-the-banana-5",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 744,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 352,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1054,
+        "offset": 466,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1431,10 +1394,10 @@
       "parent": "section-nana-into-the-banana-6",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -1458,7 +1421,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "1",
+      "color": "5",
       "id": "text-nana-into-the-banana-6-1",
       "size": 44
     },
@@ -1468,10 +1431,10 @@
       "parent": "section-nana-into-the-banana-6",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -1491,11 +1454,11 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Our interpretation of Evolution was deliberately literal and absurd: an anime-inspired female protagonist gradually transforming into what could arguably be considered an inferior lifeform — a banana.\n\nWe wanted to embrace the ridiculousness of the concept rather than approach the theme too seriously. The contrast between the protagonist's increasingly capable gameplay and her progressively more questionable physical transformation became an important part of the project's identity.\n\nThe target audience also influenced our choice of genre and overall direction. We decided on a high-mobility survivors-like experience, built around accessible controls, constant movement and increasingly chaotic encounters.\n\nThe humour helped give the project a distinctive identity and contributed to making the overall experience feel light-hearted despite its demanding survival gameplay.",
+      "text": "Our interpretation of Evolution was deliberately literal and absurd: an anime-inspired female protagonist gradually transforming into what could arguably be considered an inferior lifeform — a banana.\n\n**We wanted to embrace the ridiculousness of the concept rather than approach the theme too seriously.** The contrast between the protagonist's increasingly capable gameplay and her progressively more questionable physical transformation became an important part of the project's identity.\n\n**The target audience also influenced our choice of genre and overall direction.** We decided on a high-mobility survivors-like experience, built around accessible controls, constant movement and increasingly chaotic encounters.\n\nThe humour helped give the project a distinctive identity and contributed to making the overall experience feel light-hearted despite its demanding survival gameplay.",
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": "5",
       "id": "text-nana-into-the-banana-6-2",
       "size": 20
     },
@@ -1505,10 +1468,10 @@
       "parent": "section-nana-into-the-banana-7",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -1542,10 +1505,10 @@
       "parent": "section-nana-into-the-banana-7",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -1579,10 +1542,10 @@
       "parent": "section-nana-into-the-banana-7",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 80.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 272.0,
+        "size": 325.3333333333333,
         "sizeUnit": "px"
       },
       "v": {
@@ -1616,10 +1579,10 @@
       "parent": "section-nana-into-the-banana-7",
       "h": {
         "anchor": "start",
-        "offset": 160.0,
+        "offset": 80.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 272.0,
+        "size": 325.3333333333333,
         "sizeUnit": "px"
       },
       "v": {
@@ -1653,10 +1616,10 @@
       "parent": "section-nana-into-the-banana-7",
       "h": {
         "anchor": "start",
-        "offset": 464.0,
+        "offset": 437.3333333333333,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 272.0,
+        "size": 325.3333333333333,
         "sizeUnit": "px"
       },
       "v": {
@@ -1690,10 +1653,10 @@
       "parent": "section-nana-into-the-banana-7",
       "h": {
         "anchor": "start",
-        "offset": 464.0,
+        "offset": 437.3333333333333,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 272.0,
+        "size": 325.3333333333333,
         "sizeUnit": "px"
       },
       "v": {
@@ -1727,10 +1690,10 @@
       "parent": "section-nana-into-the-banana-7",
       "h": {
         "anchor": "start",
-        "offset": 768.0,
+        "offset": 794.6666666666666,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 272.0,
+        "size": 325.3333333333333,
         "sizeUnit": "px"
       },
       "v": {
@@ -1764,10 +1727,10 @@
       "parent": "section-nana-into-the-banana-7",
       "h": {
         "anchor": "start",
-        "offset": 768.0,
+        "offset": 794.6666666666666,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 272.0,
+        "size": 325.3333333333333,
         "sizeUnit": "px"
       },
       "v": {
@@ -1801,10 +1764,10 @@
       "parent": "section-nana-into-the-banana-8",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -1838,15 +1801,15 @@
       "parent": "section-nana-into-the-banana-8",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 212,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1875,10 +1838,10 @@
       "parent": "section-nana-into-the-banana-9",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -1902,7 +1865,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "2",
+      "color": "5",
       "id": "text-nana-into-the-banana-9-1",
       "size": 24
     },
@@ -1912,10 +1875,10 @@
       "parent": "section-nana-into-the-banana-9",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -1939,7 +1902,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "2",
+      "color": "5",
       "id": "text-nana-into-the-banana-9-2",
       "size": 16
     },
@@ -1949,10 +1912,10 @@
       "parent": "section-nana-into-the-banana-10",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -1976,7 +1939,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "5",
+      "color": "2",
       "id": "text-nana-into-the-banana-10-1",
       "size": 44
     },
@@ -1986,10 +1949,10 @@
       "parent": "section-nana-into-the-banana-10",
       "h": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 220,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 880,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -2013,7 +1976,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "5",
+      "color": "2",
       "id": "text-nana-into-the-banana-10-2",
       "size": 20
     }
@@ -2025,8 +1988,8 @@
       "name": "Hero",
       "anchor": "top",
       "start": 0,
-      "height": 1096,
-      "background": 3,
+      "height": 666,
+      "background": 4,
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -2037,9 +2000,9 @@
       "kind": "band",
       "name": "Snapshot",
       "anchor": "top",
-      "start": 1096,
+      "start": 666,
       "height": 336,
-      "background": 1,
+      "background": 3,
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -2050,8 +2013,8 @@
       "kind": "band",
       "name": "Overview",
       "anchor": "top",
-      "start": 1432,
-      "height": 1266,
+      "start": 1002,
+      "height": 1116,
       "background": 3,
       "overlay": {
         "colour": 1,
@@ -2063,8 +2026,8 @@
       "kind": "band",
       "name": "Evolution",
       "anchor": "top",
-      "start": 2698,
-      "height": 1870,
+      "start": 2118,
+      "height": 1852,
       "background": 3,
       "overlay": {
         "colour": 1,
@@ -2076,9 +2039,9 @@
       "kind": "band",
       "name": "Combat",
       "anchor": "top",
-      "start": 4568,
-      "height": 2360,
-      "background": 5,
+      "start": 3970,
+      "height": 2600,
+      "background": 3,
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -2089,8 +2052,8 @@
       "kind": "band",
       "name": "Waves",
       "anchor": "top",
-      "start": 6928,
-      "height": 1206,
+      "start": 6570,
+      "height": 1136,
       "background": 3,
       "overlay": {
         "colour": 1,
@@ -2102,9 +2065,9 @@
       "kind": "band",
       "name": "Theme",
       "anchor": "top",
-      "start": 8134,
-      "height": 884,
-      "background": 4,
+      "start": 7706,
+      "height": 948,
+      "background": 3,
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -2115,8 +2078,8 @@
       "kind": "band",
       "name": "Contribution",
       "anchor": "top",
-      "start": 9018,
-      "height": 1396,
+      "start": 8654,
+      "height": 1300,
       "background": 3,
       "overlay": {
         "colour": 1,
@@ -2128,8 +2091,8 @@
       "kind": "band",
       "name": "Collaboration",
       "anchor": "top",
-      "start": 10414,
-      "height": 864,
+      "start": 9954,
+      "height": 980,
       "background": 3,
       "overlay": {
         "colour": 1,
@@ -2141,9 +2104,9 @@
       "kind": "band",
       "name": "Reflection",
       "anchor": "top",
-      "start": 11278,
-      "height": 804,
-      "background": 5,
+      "start": 10934,
+      "height": 876,
+      "background": 3,
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -2154,9 +2117,9 @@
       "kind": "band",
       "name": "Play",
       "anchor": "top",
-      "start": 12082,
+      "start": 11810,
       "height": 352,
-      "background": 3,
+      "background": 5,
       "overlay": {
         "colour": 1,
         "opacity": 0
