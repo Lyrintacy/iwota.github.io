@@ -5,7 +5,7 @@
   "showInBar": false,
   "keepWhenOpened": false,
   "canvas": {
-    "height": 2960,
+    "height": 3908,
     "designWidth": 1200,
     "designHeight": 800
   },
@@ -56,7 +56,7 @@
         "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 640,
+        "size": 680,
         "sizeUnit": "px"
       },
       "v": {
@@ -76,7 +76,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "A 3D stealth-action game. Every run builds a random dungeon and a party of four.",
+      "text": "A 3D stealth-action game where you play the mimic: a trap that hides in plain sight and hunts the adventurers who came to steal its gold.",
       "font": "font",
       "level": "h3",
       "align": "left",
@@ -113,7 +113,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Windows · 3D stealth action · Influences: Hotline Miami, Katana Zero, Carrion",
+      "text": "Windows · Influences: Hotline Miami, Katana Zero, Carrion · Perforce, Diversion",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -200,7 +200,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Every run is a new mix",
+      "text": "A stealth game where the player is the trap",
       "font": "font-5",
       "level": "h2",
       "align": "left",
@@ -212,6 +212,117 @@
       "type": "text",
       "name": "",
       "parent": "section-dontmindme-1",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 540,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 170,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "I joined a project that already had its theme and genre: a stealth game in which the player is a mimic crossing a dungeon. Stealth was outside my comfort zone, and a mimic is a stationary creature, essentially a trap.",
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": "4",
+      "id": "text-dontmindme-1-2",
+      "size": 20
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-1",
+      "h": {
+        "anchor": "start",
+        "offset": 680,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 440,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 170,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Most stealth games give the player more mobility and smarter actions than the enemies. We chose to subvert that. The mimic's most recognisable feature, its long tongue, became its main tool.",
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": "4",
+      "id": "text-dontmindme-1-3",
+      "size": 20
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-2",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 1040,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 90,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Using the tongue",
+      "font": "font-5",
+      "level": "h2",
+      "align": "left",
+      "color": "2",
+      "id": "text-dontmindme-2-1",
+      "size": 44
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-2",
       "h": {
         "anchor": "start",
         "offset": 80,
@@ -237,18 +348,18 @@
         "on": false,
         "axis": "x"
       },
-      "text": "12",
+      "text": "Grab",
       "font": "font-5",
-      "level": "h1",
+      "level": "h3",
       "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-1-2",
-      "size": 64
+      "color": "2",
+      "id": "text-dontmindme-2-2",
+      "size": 24
     },
     {
       "type": "text",
       "name": "",
-      "parent": "section-dontmindme-1",
+      "parent": "section-dontmindme-2",
       "h": {
         "anchor": "start",
         "offset": 80,
@@ -259,7 +370,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 260,
+        "offset": 215,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -274,21 +385,95 @@
         "on": false,
         "axis": "x"
       },
-      "text": "classes to draw from",
+      "text": "The tongue grabs objects and interacts with the environment.",
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-1-3",
+      "color": "2",
+      "id": "text-dontmindme-2-3",
       "size": 20
     },
     {
       "type": "text",
       "name": "",
-      "parent": "section-dontmindme-1",
+      "parent": "section-dontmindme-2",
       "h": {
         "anchor": "start",
         "offset": 440,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 320,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 240,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Traverse",
+      "font": "font-5",
+      "level": "h3",
+      "align": "left",
+      "color": "2",
+      "id": "text-dontmindme-2-4",
+      "size": 24
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-2",
+      "h": {
+        "anchor": "start",
+        "offset": 440,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 320,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 285,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "It works like a grappling hook. The dungeon is full of edges, so the mimic moves much faster than the adventurers and cuts corners.",
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": "2",
+      "id": "text-dontmindme-2-5",
+      "size": 20
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-2",
+      "h": {
+        "anchor": "start",
+        "offset": 800,
         "offsetEnd": 0,
         "unit": "px",
         "size": 320,
@@ -311,55 +496,18 @@
         "on": false,
         "axis": "x"
       },
-      "text": "4",
+      "text": "Trap",
       "font": "font-5",
-      "level": "h1",
+      "level": "h3",
       "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-1-4",
-      "size": 64
+      "color": "2",
+      "id": "text-dontmindme-2-6",
+      "size": 24
     },
     {
       "type": "text",
       "name": "",
-      "parent": "section-dontmindme-1",
-      "h": {
-        "anchor": "start",
-        "offset": 440,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 320,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 290,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "races to draw from",
-      "font": "font",
-      "level": "p",
-      "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-1-5",
-      "size": 20
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-dontmindme-1",
+      "parent": "section-dontmindme-2",
       "h": {
         "anchor": "start",
         "offset": 800,
@@ -370,7 +518,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 230,
+        "offset": 245,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -385,49 +533,12 @@
         "on": false,
         "axis": "x"
       },
-      "text": "4",
-      "font": "font-5",
-      "level": "h1",
-      "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-1-6",
-      "size": 64
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-dontmindme-1",
-      "h": {
-        "anchor": "start",
-        "offset": 800,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 320,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 320,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "party members per run",
+      "text": "Traps placed in the environment can be triggered to damage enemies.",
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-1-7",
+      "color": "2",
+      "id": "text-dontmindme-2-7",
       "size": 20
     },
     {
@@ -439,12 +550,12 @@
         "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 480,
+        "size": 1040,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 90,
+        "offset": 430,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -459,107 +570,33 @@
         "on": false,
         "axis": "x"
       },
-      "text": "The Mimic",
-      "font": "font-5",
-      "level": "h2",
-      "align": "left",
-      "color": "2",
-      "id": "text-dontmindme-2-1",
-      "size": 44
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-dontmindme-2",
-      "h": {
-        "anchor": "start",
-        "offset": 80,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 460,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 160,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "The Mimic uses its tongue to grab, sling and attack enemies.",
+      "text": "The adventurers are much stronger than the mimic, and some can kill it in a few hits. Every fight has to be prepared for.",
       "font": "font",
-      "level": "p",
+      "level": "h3",
       "align": "left",
       "color": "2",
-      "id": "text-dontmindme-2-2",
-      "size": 20
+      "id": "text-dontmindme-2-8",
+      "size": 28
     },
     {
-      "type": "text",
-      "name": "",
-      "parent": "section-dontmindme-2",
-      "h": {
-        "anchor": "start",
-        "offset": 80,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 460,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 240,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "It can also hide as a chest and wait for a sneak attack.",
-      "font": "font",
-      "level": "p",
-      "align": "left",
-      "color": "2",
-      "id": "text-dontmindme-2-3",
-      "size": 20
-    },
-    {
-      "id": "video-dontmindme-2-4",
+      "id": "video-dontmindme-2-9",
       "type": "video",
-      "name": "Video placeholder: grabbing and slinging an enemy",
+      "name": "Video placeholder: grabbing, slinging and traversing with the tongue",
       "parent": "section-dontmindme-2",
       "h": {
-        "anchor": "start",
-        "offset": 600,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 520,
-        "sizeUnit": "px"
-      },
-      "v": {
         "anchor": "start",
         "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 260,
+        "size": 1040,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 540,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 380,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -576,57 +613,7 @@
       "controls": true,
       "loop": false,
       "autoplay": false,
-      "caption": "Video placeholder: grabbing and slinging an enemy. Swap in an MP4 later.",
-      "captionPosition": "below",
-      "captionColour": "2",
-      "captionSize": 14,
-      "phoneOnly": false,
-      "radius": 25,
-      "mute": false,
-      "link": {
-        "kind": "page",
-        "url": "",
-        "section": "",
-        "page": "polar-protocol",
-        "newTab": false
-      }
-    },
-    {
-      "id": "video-dontmindme-2-5",
-      "type": "video",
-      "name": "Video placeholder: hiding as a chest, then the sneak attack",
-      "parent": "section-dontmindme-2",
-      "h": {
-        "anchor": "start",
-        "offset": 600,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 520,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 420,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 260,
-        "sizeUnit": "px"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "file": "",
-      "poster": "",
-      "controls": true,
-      "loop": false,
-      "autoplay": false,
-      "caption": "Video placeholder: hiding as a chest, then the sneak attack. Swap in an MP4 later.",
+      "caption": "Video placeholder: grabbing, slinging and traversing with the tongue. Swap in an MP4 later.",
       "captionPosition": "below",
       "captionColour": "2",
       "captionSize": 14,
@@ -650,7 +637,205 @@
         "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 500,
+        "size": 1040,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 90,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Selling the fantasy of being a mimic",
+      "font": "font-5",
+      "level": "h2",
+      "align": "left",
+      "color": "4",
+      "id": "text-dontmindme-3-1",
+      "size": 44
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-3",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 540,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 170,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Selling the fantasy of being a mimic was our main selling point, so the core and the features were built around it.",
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": "4",
+      "id": "text-dontmindme-3-2",
+      "size": 20
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-3",
+      "h": {
+        "anchor": "start",
+        "offset": 680,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 440,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 170,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "The story",
+      "font": "font-5",
+      "level": "h3",
+      "align": "left",
+      "color": "4",
+      "id": "text-dontmindme-3-3",
+      "size": 24
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-3",
+      "h": {
+        "anchor": "start",
+        "offset": 680,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 440,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 215,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "A mimic protects its dungeon from a party of adventurers who came to steal the gold. You collect as much gold as you can, stop the party from taking the majority, and defeat them to win.",
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": "4",
+      "id": "text-dontmindme-3-4",
+      "size": 20
+    },
+    {
+      "id": "video-dontmindme-3-5",
+      "type": "video",
+      "name": "Video placeholder: hiding as a chest, then the sneak attack",
+      "parent": "section-dontmindme-3",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 1040,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 320,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 380,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "poster": "",
+      "controls": true,
+      "loop": false,
+      "autoplay": false,
+      "caption": "Video placeholder: hiding as a chest, then the sneak attack. Swap in an MP4 later.",
+      "captionPosition": "below",
+      "captionColour": "4",
+      "captionSize": 14,
+      "phoneOnly": false,
+      "radius": 25,
+      "mute": false,
+      "link": {
+        "kind": "page",
+        "url": "",
+        "section": "",
+        "page": "polar-protocol",
+        "newTab": false
+      }
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-4",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 1040,
         "sizeUnit": "px"
       },
       "v": {
@@ -674,20 +859,20 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-3-1",
+      "color": "1",
+      "id": "text-dontmindme-4-1",
       "size": 44
     },
     {
       "type": "text",
       "name": "",
-      "parent": "section-dontmindme-3",
+      "parent": "section-dontmindme-4",
       "h": {
         "anchor": "start",
         "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 500,
+        "size": 540,
         "sizeUnit": "px"
       },
       "v": {
@@ -711,186 +896,125 @@
       "font": "font",
       "level": "h3",
       "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-3-2",
-      "size": 28
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-dontmindme-3",
-      "h": {
-        "anchor": "start",
-        "offset": 80,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 500,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 230,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "I joined a project with an established idea and expanded it with design contributions, while playing the teammate role.",
-      "font": "font",
-      "level": "p",
-      "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-3-3",
-      "size": 20
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-dontmindme-3",
-      "h": {
-        "anchor": "start",
-        "offset": 80,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 500,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 340,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "Verbal communication is effective, but solutions need to be written down as documentation, especially on long projects.",
-      "font": "font",
-      "level": "p",
-      "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-3-4",
-      "size": 20
-    },
-    {
-      "id": "panel-dontmindme-3-5",
-      "type": "image",
-      "name": "Quote panel",
-      "parent": "section-dontmindme-3",
-      "h": {
-        "anchor": "start",
-        "offset": 640,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 460,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 110,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 300,
-        "sizeUnit": "px"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "file": "",
-      "alt": "",
-      "fit": "contain",
-      "hoverOnly": false,
-      "thumbnail": "",
-      "button": false,
-      "link": {
-        "kind": "none",
-        "url": "",
-        "section": "",
-        "page": "",
-        "newTab": false
-      },
-      "fx": {
-        "shake": false,
-        "shakeMs": 600,
-        "shakeAmount": 100,
-        "flash": false,
-        "flashMs": 300,
-        "flashColour": 0,
-        "flashStrength": 95,
-        "shine": false,
-        "shineDelayMs": 0,
-        "shineMs": 700,
-        "shineWidth": 70,
-        "shineColour": 4,
-        "shineSlant": 18,
-        "clickFlash": false
-      },
-      "emptyColour": 5
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-dontmindme-3",
-      "h": {
-        "anchor": "start",
-        "offset": 676,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 388,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 150,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "\"Very good work on the project. Despite initial doubts, you handled the situation very well.\"",
-      "font": "font",
-      "level": "h3",
-      "align": "left",
-      "color": "2",
-      "id": "text-dontmindme-3-6",
+      "color": "1",
+      "id": "text-dontmindme-4-2",
       "size": 28
     },
     {
       "type": "text",
       "name": "",
       "parent": "section-dontmindme-4",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 540,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 240,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "I designed the gameplay of a genre I hadn't worked in before, and tied it to the mimic. I also worked on the UI and UX.",
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": "1",
+      "id": "text-dontmindme-4-3",
+      "size": 20
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-4",
+      "h": {
+        "anchor": "start",
+        "offset": 680,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 440,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 160,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "How we worked",
+      "font": "font-5",
+      "level": "h3",
+      "align": "left",
+      "color": "1",
+      "id": "text-dontmindme-4-4",
+      "size": 24
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-4",
+      "h": {
+        "anchor": "start",
+        "offset": 680,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 440,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 210,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Verbal discussion is effective, but the solutions have to be written down as documentation, especially on a long project.",
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": "1",
+      "id": "text-dontmindme-4-5",
+      "size": 20
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-5",
       "h": {
         "anchor": "start",
         "offset": 80,
@@ -920,14 +1044,14 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "1",
-      "id": "text-dontmindme-4-1",
+      "color": "2",
+      "id": "text-dontmindme-5-1",
       "size": 44
     },
     {
       "type": "text",
       "name": "",
-      "parent": "section-dontmindme-4",
+      "parent": "section-dontmindme-5",
       "h": {
         "anchor": "start",
         "offset": 80,
@@ -957,8 +1081,8 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
-      "id": "text-dontmindme-4-2",
+      "color": "2",
+      "id": "text-dontmindme-5-2",
       "size": 20
     }
   ],
@@ -979,10 +1103,10 @@
     {
       "id": "section-dontmindme-1",
       "kind": "band",
-      "name": "Every run",
+      "name": "The problem",
       "anchor": "top",
       "start": 976,
-      "height": 412,
+      "height": 422,
       "background": 2,
       "overlay": {
         "colour": 1,
@@ -992,10 +1116,10 @@
     {
       "id": "section-dontmindme-2",
       "kind": "band",
-      "name": "The Mimic",
+      "name": "The tongue",
       "anchor": "top",
-      "start": 1388,
-      "height": 776,
+      "start": 1398,
+      "height": 1016,
       "background": 5,
       "overlay": {
         "colour": 1,
@@ -1005,10 +1129,10 @@
     {
       "id": "section-dontmindme-3",
       "kind": "band",
-      "name": "My role",
+      "name": "The fantasy",
       "anchor": "top",
-      "start": 2164,
-      "height": 496,
+      "start": 2414,
+      "height": 796,
       "background": 2,
       "overlay": {
         "colour": 1,
@@ -1018,11 +1142,24 @@
     {
       "id": "section-dontmindme-4",
       "kind": "band",
+      "name": "My role",
+      "anchor": "top",
+      "start": 3210,
+      "height": 398,
+      "background": 4,
+      "overlay": {
+        "colour": 1,
+        "opacity": 0
+      }
+    },
+    {
+      "id": "section-dontmindme-5",
+      "kind": "band",
       "name": "Play",
       "anchor": "top",
-      "start": 2660,
+      "start": 3608,
       "height": 300,
-      "background": 4,
+      "background": 5,
       "overlay": {
         "colour": 1,
         "opacity": 0

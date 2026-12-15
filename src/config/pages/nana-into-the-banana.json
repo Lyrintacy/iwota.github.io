@@ -5,7 +5,7 @@
   "showInBar": false,
   "keepWhenOpened": false,
   "canvas": {
-    "height": 3455,
+    "height": 3433,
     "designWidth": 1200,
     "designHeight": 800
   },
@@ -1036,104 +1036,6 @@
       "size": 20
     },
     {
-      "id": "panel-nana-into-the-banana-4-4",
-      "type": "image",
-      "name": "Quote panel",
-      "parent": "section-nana-into-the-banana-4",
-      "h": {
-        "anchor": "start",
-        "offset": 680,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 440,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 160,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 280,
-        "sizeUnit": "px"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "file": "",
-      "alt": "",
-      "fit": "contain",
-      "hoverOnly": false,
-      "thumbnail": "",
-      "button": false,
-      "link": {
-        "kind": "none",
-        "url": "",
-        "section": "",
-        "page": "",
-        "newTab": false
-      },
-      "fx": {
-        "shake": false,
-        "shakeMs": 600,
-        "shakeAmount": 100,
-        "flash": false,
-        "flashMs": 300,
-        "flashColour": 0,
-        "flashStrength": 95,
-        "shine": false,
-        "shineDelayMs": 0,
-        "shineMs": 700,
-        "shineWidth": 70,
-        "shineColour": 4,
-        "shineSlant": 18,
-        "clickFlash": false
-      },
-      "emptyColour": 4
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-nana-into-the-banana-4",
-      "h": {
-        "anchor": "start",
-        "offset": 716,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 368,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 200,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "\"I've heard praise about the quality of your work and overall contribution to the project.\"",
-      "font": "font",
-      "level": "h3",
-      "align": "left",
-      "color": "1",
-      "id": "text-nana-into-the-banana-4-5",
-      "size": 28
-    },
-    {
       "type": "text",
       "name": "",
       "parent": "section-nana-into-the-banana-5",
@@ -1267,7 +1169,7 @@
       "name": "My role",
       "anchor": "top",
       "start": 2655,
-      "height": 500,
+      "height": 478,
       "background": 3,
       "overlay": {
         "colour": 1,
@@ -1279,7 +1181,7 @@
       "kind": "band",
       "name": "Play",
       "anchor": "top",
-      "start": 3155,
+      "start": 3133,
       "height": 300,
       "background": 5,
       "overlay": {

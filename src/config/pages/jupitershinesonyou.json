@@ -5,7 +5,7 @@
   "showInBar": false,
   "keepWhenOpened": false,
   "canvas": {
-    "height": 3517,
+    "height": 3423,
     "designWidth": 1200,
     "designHeight": 800
   },
@@ -777,9 +777,8 @@
       "size": 20
     },
     {
-      "id": "panel-jupitershinesonyou-4-4",
-      "type": "image",
-      "name": "Quote panel",
+      "type": "text",
+      "name": "",
       "parent": "section-jupitershinesonyou-4",
       "h": {
         "anchor": "start",
@@ -794,8 +793,8 @@
         "offset": 160,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 300,
-        "sizeUnit": "px"
+        "size": 0,
+        "sizeUnit": "auto"
       },
       "pivot": [
         50,
@@ -806,36 +805,13 @@
         "on": false,
         "axis": "x"
       },
-      "file": "",
-      "alt": "",
-      "fit": "contain",
-      "hoverOnly": false,
-      "thumbnail": "",
-      "button": false,
-      "link": {
-        "kind": "none",
-        "url": "",
-        "section": "",
-        "page": "",
-        "newTab": false
-      },
-      "fx": {
-        "shake": false,
-        "shakeMs": 600,
-        "shakeAmount": 100,
-        "flash": false,
-        "flashMs": 300,
-        "flashColour": 0,
-        "flashStrength": 95,
-        "shine": false,
-        "shineDelayMs": 0,
-        "shineMs": 700,
-        "shineWidth": 70,
-        "shineColour": 4,
-        "shineSlant": 18,
-        "clickFlash": false
-      },
-      "emptyColour": 3
+      "text": "My contribution",
+      "font": "font-5",
+      "level": "h3",
+      "align": "left",
+      "color": "3",
+      "id": "text-jupitershinesonyou-4-4",
+      "size": 24
     },
     {
       "type": "text",
@@ -843,15 +819,15 @@
       "parent": "section-jupitershinesonyou-4",
       "h": {
         "anchor": "start",
-        "offset": 716,
+        "offset": 680,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 368,
+        "size": 440,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 200,
+        "offset": 210,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -866,13 +842,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "\"Joining a project that already has an established idea and expanding upon it is a real skill, and is highly valuable on the job market.\"",
+      "text": "I worked on the UI, on feedback and on tuning.",
       "font": "font",
-      "level": "h3",
+      "level": "p",
       "align": "left",
-      "color": "5",
+      "color": "3",
       "id": "text-jupitershinesonyou-4-5",
-      "size": 28
+      "size": 20
     },
     {
       "type": "text",
@@ -1008,7 +984,7 @@
       "name": "My role",
       "anchor": "top",
       "start": 2677,
-      "height": 540,
+      "height": 446,
       "background": 1,
       "overlay": {
         "colour": 1,
@@ -1020,7 +996,7 @@
       "kind": "band",
       "name": "Play",
       "anchor": "top",
-      "start": 3217,
+      "start": 3123,
       "height": 300,
       "background": 5,
       "overlay": {
