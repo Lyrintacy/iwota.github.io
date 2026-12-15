@@ -5,7 +5,7 @@
   "showInBar": false,
   "keepWhenOpened": false,
   "canvas": {
-    "height": 3790,
+    "height": 3455,
     "designWidth": 1200,
     "designHeight": 800
   },
@@ -19,12 +19,12 @@
         "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 560,
+        "size": 1040,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 90,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -45,7 +45,7 @@
       "align": "left",
       "color": "5",
       "id": "text-nana-into-the-banana-0-1",
-      "size": 60
+      "size": 96
     },
     {
       "type": "text",
@@ -56,7 +56,7 @@
         "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 640,
         "sizeUnit": "px"
       },
       "v": {
@@ -76,13 +76,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "A fast survivors-like. Defeat enemies for XP, find the cursed radio, and survive in its area to evolve.",
+      "text": "A fast-paced survivors-like. Survive the island, dodge monkeys, and listen to a cursed radio to ascend and evolve into a banana.",
       "font": "font",
       "level": "h3",
       "align": "left",
       "color": "5",
       "id": "text-nana-into-the-banana-0-2",
-      "size": 26
+      "size": 28
     },
     {
       "type": "text",
@@ -93,12 +93,12 @@
         "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 500,
+        "size": 1040,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 350,
+        "offset": 380,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -113,40 +113,954 @@
         "on": false,
         "axis": "x"
       },
-      "text": "**Windows · macOS · Android · HTML5**",
+      "text": "Future Games GP2 · 1st place · 4 weeks · Team of 10 · Unity · GitHub",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "5",
       "id": "text-nana-into-the-banana-0-3",
-      "size": 18
+      "size": 16
     },
     {
-      "id": "panel-nana-into-the-banana-0-4",
-      "type": "image",
-      "name": "Teal panel",
+      "id": "video-nana-into-the-banana-0-4",
+      "type": "video",
+      "name": "Video placeholder: gameplay: the cursed radio and the evolution",
       "parent": "section-nana-into-the-banana-0",
       "h": {
         "anchor": "start",
-        "offset": 680,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 430,
+        "size": 1040,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 110,
+        "offset": 440,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 600,
+        "size": 440,
         "sizeUnit": "px"
       },
       "pivot": [
         50,
         50
       ],
-      "rotate": -3,
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "poster": "",
+      "controls": true,
+      "loop": false,
+      "autoplay": false,
+      "caption": "Video placeholder: gameplay: the cursed radio and the evolution. Swap in an MP4 later.",
+      "captionPosition": "below",
+      "captionColour": "5",
+      "captionSize": 14,
+      "phoneOnly": false,
+      "radius": 25,
+      "mute": false,
+      "link": {
+        "kind": "page",
+        "url": "",
+        "section": "",
+        "page": "polar-protocol",
+        "newTab": false
+      }
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-1",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 1040,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 90,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "The pitch",
+      "font": "font-5",
+      "level": "h2",
+      "align": "left",
+      "color": "5",
+      "id": "text-nana-into-the-banana-1-1",
+      "size": 44
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-1",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 540,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 160,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "We were asked for a mobile game on the theme of evolution. I proposed a female protagonist who evolves into a banana: she starts in ordinary clothes, changes into banana clothes and ends up as a banana. It's chaotic and absurd on purpose.",
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": "5",
+      "id": "text-nana-into-the-banana-1-2",
+      "size": 20
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-1",
+      "h": {
+        "anchor": "start",
+        "offset": 680,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 440,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 160,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "We settled on a survivors-like. The character starts slow and weak, then builds toward a stronger banana form that is more mobile, reaches new places and escapes danger more effectively.",
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": "5",
+      "id": "text-nana-into-the-banana-1-3",
+      "size": 20
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-2",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 1040,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 90,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "From two ideas to one kit",
+      "font": "font-5",
+      "level": "h2",
+      "align": "left",
+      "color": "1",
+      "id": "text-nana-into-the-banana-2-1",
+      "size": 44
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-2",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 540,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 160,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "We were torn between a boomerang and a bomb. The boomerang is a simple ranged weapon that helps when movement is limited. The bomb uses the core of the game, movement, by forcing the player to jump over enemies to destroy them.",
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": "1",
+      "id": "text-nana-into-the-banana-2-2",
+      "size": 20
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-2",
+      "h": {
+        "anchor": "start",
+        "offset": 680,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 440,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 160,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "For scope, we skipped the long list of weapons a typical survivors-like gives you. We kept both ideas as one starting kit that upgrades and evolves through a skill tree, with a path for each weapon.",
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": "1",
+      "id": "text-nana-into-the-banana-2-3",
+      "size": 20
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-2",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 320,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 380,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Boomerang",
+      "font": "font-5",
+      "level": "h3",
+      "align": "left",
+      "color": "1",
+      "id": "text-nana-into-the-banana-2-4",
+      "size": 24
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-2",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 320,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 425,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "A passive tool: ranged, for when you can't move freely.",
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": "1",
+      "id": "text-nana-into-the-banana-2-5",
+      "size": 20
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-2",
+      "h": {
+        "anchor": "start",
+        "offset": 440,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 320,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 380,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Bomb",
+      "font": "font-5",
+      "level": "h3",
+      "align": "left",
+      "color": "1",
+      "id": "text-nana-into-the-banana-2-6",
+      "size": 24
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-2",
+      "h": {
+        "anchor": "start",
+        "offset": 440,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 320,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 425,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "An active tool: dropped on enemies, rewarding movement.",
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": "1",
+      "id": "text-nana-into-the-banana-2-7",
+      "size": 20
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-2",
+      "h": {
+        "anchor": "start",
+        "offset": 800,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 320,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 380,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Splats",
+      "font": "font-5",
+      "level": "h3",
+      "align": "left",
+      "color": "1",
+      "id": "text-nana-into-the-banana-2-8",
+      "size": 24
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-2",
+      "h": {
+        "anchor": "start",
+        "offset": 800,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 320,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 425,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Left on the ground behind the player as they move.",
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": "1",
+      "id": "text-nana-into-the-banana-2-9",
+      "size": 20
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-3",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 1040,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 90,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "What I built",
+      "font": "font-5",
+      "level": "h2",
+      "align": "left",
+      "color": "2",
+      "id": "text-nana-into-the-banana-3-1",
+      "size": 44
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-3",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 480,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 170,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Character controller",
+      "font": "font-5",
+      "level": "h3",
+      "align": "left",
+      "color": "2",
+      "id": "text-nana-into-the-banana-3-2",
+      "size": 24
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-3",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 480,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 215,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "I designed the character controller and its progression, so the banana grows more mobile as it evolves.",
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": "2",
+      "id": "text-nana-into-the-banana-3-3",
+      "size": 20
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-3",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 480,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 340,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Enemy waves",
+      "font": "font-5",
+      "level": "h3",
+      "align": "left",
+      "color": "2",
+      "id": "text-nana-into-the-banana-3-4",
+      "size": 24
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-3",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 480,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 385,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "I built a timed wave system that controls how many enemies appear, which types, and when, over the course of a run.",
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": "2",
+      "id": "text-nana-into-the-banana-3-5",
+      "size": 20
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-3",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 480,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 510,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "All the VFX",
+      "font": "font-5",
+      "level": "h3",
+      "align": "left",
+      "color": "2",
+      "id": "text-nana-into-the-banana-3-6",
+      "size": 24
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-3",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 480,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 555,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "I made all the visual effects in the game.",
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": "2",
+      "id": "text-nana-into-the-banana-3-7",
+      "size": 20
+    },
+    {
+      "id": "video-nana-into-the-banana-3-8",
+      "type": "video",
+      "name": "Video placeholder: a wave of enemies and the boomerang",
+      "parent": "section-nana-into-the-banana-3",
+      "h": {
+        "anchor": "start",
+        "offset": 620,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 500,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 170,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 420,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "poster": "",
+      "controls": true,
+      "loop": false,
+      "autoplay": false,
+      "caption": "Video placeholder: a wave of enemies and the boomerang. Swap in an MP4 later.",
+      "captionPosition": "below",
+      "captionColour": "2",
+      "captionSize": 14,
+      "phoneOnly": false,
+      "radius": 25,
+      "mute": false,
+      "link": {
+        "kind": "page",
+        "url": "",
+        "section": "",
+        "page": "polar-protocol",
+        "newTab": false
+      }
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-4",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 1040,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 90,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "My role",
+      "font": "font-5",
+      "level": "h2",
+      "align": "left",
+      "color": "5",
+      "id": "text-nana-into-the-banana-4-1",
+      "size": 44
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-4",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 540,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 160,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Product Owner and Lead Designer, with VFX.",
+      "font": "font",
+      "level": "h3",
+      "align": "left",
+      "color": "5",
+      "id": "text-nana-into-the-banana-4-2",
+      "size": 28
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-4",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 540,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 290,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "I proposed the pitch and shaped the survivors-like direction and the weapon kit. Then I took on the controller, the progression, the wave timing and all the VFX.",
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": "5",
+      "id": "text-nana-into-the-banana-4-3",
+      "size": 20
+    },
+    {
+      "id": "panel-nana-into-the-banana-4-4",
+      "type": "image",
+      "name": "Quote panel",
+      "parent": "section-nana-into-the-banana-4",
+      "h": {
+        "anchor": "start",
+        "offset": 680,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 440,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 160,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 280,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -183,786 +1097,20 @@
       "emptyColour": 4
     },
     {
-      "id": "video-nana-into-the-banana-0-5",
-      "type": "video",
-      "name": "Video placeholder: the cursed radio and the evolution",
-      "parent": "section-nana-into-the-banana-0",
-      "h": {
-        "anchor": "start",
-        "offset": 715,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 360,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 150,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 460,
-        "sizeUnit": "px"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": -3,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "file": "",
-      "poster": "",
-      "controls": true,
-      "loop": false,
-      "autoplay": false,
-      "caption": "Video placeholder: the cursed radio and the evolution. Swap in an MP4 later.",
-      "captionPosition": "below",
-      "captionColour": "1",
-      "captionSize": 14,
-      "phoneOnly": false,
-      "radius": 25,
-      "mute": false,
-      "link": {
-        "kind": "page",
-        "url": "",
-        "section": "",
-        "page": "polar-protocol",
-        "newTab": false
-      }
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-nana-into-the-banana-1",
-      "h": {
-        "anchor": "start",
-        "offset": 80,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 1040,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 70,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "A run",
-      "font": "font-5",
-      "level": "h2",
-      "align": "left",
-      "color": "3",
-      "id": "text-nana-into-the-banana-1-1",
-      "size": 36
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-nana-into-the-banana-1",
-      "h": {
-        "anchor": "start",
-        "offset": 80,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 380,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 160,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "1  Defeat",
-      "font": "font-5",
-      "level": "h3",
-      "align": "left",
-      "color": "3",
-      "id": "text-nana-into-the-banana-1-2",
-      "size": 24
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-nana-into-the-banana-1",
-      "h": {
-        "anchor": "start",
-        "offset": 80,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 380,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 205,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "Defeat enemies to gain XP.",
-      "font": "font",
-      "level": "p",
-      "align": "left",
-      "color": "3",
-      "id": "text-nana-into-the-banana-1-3",
-      "size": 18
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-nana-into-the-banana-1",
-      "h": {
-        "anchor": "start",
-        "offset": 520,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 380,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 280,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "2  Find",
-      "font": "font-5",
-      "level": "h3",
-      "align": "left",
-      "color": "3",
-      "id": "text-nana-into-the-banana-1-4",
-      "size": 24
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-nana-into-the-banana-1",
-      "h": {
-        "anchor": "start",
-        "offset": 520,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 380,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 325,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "Find the cursed radio.",
-      "font": "font",
-      "level": "p",
-      "align": "left",
-      "color": "3",
-      "id": "text-nana-into-the-banana-1-5",
-      "size": 18
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-nana-into-the-banana-1",
-      "h": {
-        "anchor": "start",
-        "offset": 80,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 380,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 400,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "3  Survive",
-      "font": "font-5",
-      "level": "h3",
-      "align": "left",
-      "color": "3",
-      "id": "text-nana-into-the-banana-1-6",
-      "size": 24
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-nana-into-the-banana-1",
-      "h": {
-        "anchor": "start",
-        "offset": 80,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 380,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 445,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "Survive 15 seconds in its area.",
-      "font": "font",
-      "level": "p",
-      "align": "left",
-      "color": "3",
-      "id": "text-nana-into-the-banana-1-7",
-      "size": 18
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-nana-into-the-banana-1",
-      "h": {
-        "anchor": "start",
-        "offset": 520,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 380,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 520,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "4  Evolve",
-      "font": "font-5",
-      "level": "h3",
-      "align": "left",
-      "color": "3",
-      "id": "text-nana-into-the-banana-1-8",
-      "size": 24
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-nana-into-the-banana-1",
-      "h": {
-        "anchor": "start",
-        "offset": 520,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 380,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 565,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "Evolve into the Full Banana State.",
-      "font": "font",
-      "level": "p",
-      "align": "left",
-      "color": "3",
-      "id": "text-nana-into-the-banana-1-9",
-      "size": 18
-    },
-    {
-      "id": "video-nana-into-the-banana-2-1",
-      "type": "video",
-      "name": "Video placeholder: the cursed radio and the 15 seconds",
-      "parent": "section-nana-into-the-banana-2",
-      "h": {
-        "anchor": "start",
-        "offset": 80,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 560,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 80,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 420,
-        "sizeUnit": "px"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "file": "",
-      "poster": "",
-      "controls": true,
-      "loop": false,
-      "autoplay": false,
-      "caption": "Video placeholder: the cursed radio and the 15 seconds. Swap in an MP4 later.",
-      "captionPosition": "below",
-      "captionColour": "2",
-      "captionSize": 14,
-      "phoneOnly": false,
-      "radius": 25,
-      "mute": false,
-      "link": {
-        "kind": "page",
-        "url": "",
-        "section": "",
-        "page": "polar-protocol",
-        "newTab": false
-      }
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-nana-into-the-banana-2",
-      "h": {
-        "anchor": "start",
-        "offset": 700,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 420,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 90,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "The cursed radio",
-      "font": "font-5",
-      "level": "h2",
-      "align": "left",
-      "color": "2",
-      "id": "text-nana-into-the-banana-2-2",
-      "size": 36
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-nana-into-the-banana-2",
-      "h": {
-        "anchor": "start",
-        "offset": 700,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 420,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 160,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "Its area is where a run turns. Stay inside it for 15 seconds, and Nana evolves.",
-      "font": "font",
-      "level": "p",
-      "align": "left",
-      "color": "2",
-      "id": "text-nana-into-the-banana-2-3",
-      "size": 18
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-nana-into-the-banana-3",
-      "h": {
-        "anchor": "start",
-        "offset": 80,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 560,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 80,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "Full Banana State",
-      "font": "font-5",
-      "level": "h2",
-      "align": "left",
-      "color": "1",
-      "id": "text-nana-into-the-banana-3-1",
-      "size": 36
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-nana-into-the-banana-3",
-      "h": {
-        "anchor": "start",
-        "offset": 80,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 540,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 150,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "The final form. Reach it by surviving the radio's 15 seconds.",
-      "font": "font",
-      "level": "p",
-      "align": "left",
-      "color": "1",
-      "id": "text-nana-into-the-banana-3-2",
-      "size": 18
-    },
-    {
-      "id": "video-nana-into-the-banana-3-3",
-      "type": "video",
-      "name": "Video placeholder: the Full Banana State",
-      "parent": "section-nana-into-the-banana-3",
-      "h": {
-        "anchor": "start",
-        "offset": 680,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 440,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 60,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 420,
-        "sizeUnit": "px"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "file": "",
-      "poster": "",
-      "controls": true,
-      "loop": false,
-      "autoplay": false,
-      "caption": "Video placeholder: the Full Banana State. Swap in an MP4 later.",
-      "captionPosition": "below",
-      "captionColour": "1",
-      "captionSize": 14,
-      "phoneOnly": false,
-      "radius": 25,
-      "mute": false,
-      "link": {
-        "kind": "page",
-        "url": "",
-        "section": "",
-        "page": "polar-protocol",
-        "newTab": false
-      }
-    },
-    {
       "type": "text",
       "name": "",
       "parent": "section-nana-into-the-banana-4",
       "h": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 716,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 560,
+        "size": 368,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "My role",
-      "font": "font-5",
-      "level": "h2",
-      "align": "left",
-      "color": "4",
-      "id": "text-nana-into-the-banana-4-1",
-      "size": 36
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-nana-into-the-banana-4",
-      "h": {
-        "anchor": "start",
-        "offset": 80,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 560,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 150,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "Product Owner and Lead Designer, with VFX.",
-      "font": "font",
-      "level": "h3",
-      "align": "left",
-      "color": "4",
-      "id": "text-nana-into-the-banana-4-2",
-      "size": 26
-    },
-    {
-      "id": "panel-nana-into-the-banana-4-3",
-      "type": "image",
-      "name": "Quote panel",
-      "parent": "section-nana-into-the-banana-4",
-      "h": {
-        "anchor": "start",
-        "offset": 640,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 460,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 110,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 300,
-        "sizeUnit": "px"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "file": "",
-      "alt": "",
-      "fit": "contain",
-      "hoverOnly": false,
-      "thumbnail": "",
-      "button": false,
-      "link": {
-        "kind": "none",
-        "url": "",
-        "section": "",
-        "page": "",
-        "newTab": false
-      },
-      "fx": {
-        "shake": false,
-        "shakeMs": 600,
-        "shakeAmount": 100,
-        "flash": false,
-        "flashMs": 300,
-        "flashColour": 0,
-        "flashStrength": 95,
-        "shine": false,
-        "shineDelayMs": 0,
-        "shineMs": 700,
-        "shineWidth": 70,
-        "shineColour": 4,
-        "shineSlant": 18,
-        "clickFlash": false
-      },
-      "emptyColour": 1
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-nana-into-the-banana-4",
-      "h": {
-        "anchor": "start",
-        "offset": 680,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 380,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 150,
+        "offset": 200,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -981,9 +1129,9 @@
       "font": "font",
       "level": "h3",
       "align": "left",
-      "color": "3",
-      "id": "text-nana-into-the-banana-4-4",
-      "size": 26
+      "color": "1",
+      "id": "text-nana-into-the-banana-4-5",
+      "size": 28
     },
     {
       "type": "text",
@@ -999,7 +1147,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 70,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1018,9 +1166,9 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "3",
+      "color": "2",
       "id": "text-nana-into-the-banana-5-1",
-      "size": 36
+      "size": 44
     },
     {
       "type": "text",
@@ -1036,7 +1184,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 130,
+        "offset": 140,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1055,9 +1203,9 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "3",
+      "color": "2",
       "id": "text-nana-into-the-banana-5-2",
-      "size": 18
+      "size": 20
     }
   ],
   "sections": [
@@ -1067,7 +1215,7 @@
       "name": "Hero",
       "anchor": "top",
       "start": 0,
-      "height": 860,
+      "height": 976,
       "background": 3,
       "overlay": {
         "colour": 1,
@@ -1077,11 +1225,11 @@
     {
       "id": "section-nana-into-the-banana-1",
       "kind": "band",
-      "name": "A run",
+      "name": "The pitch",
       "anchor": "top",
-      "start": 860,
-      "height": 760,
-      "background": 1,
+      "start": 976,
+      "height": 412,
+      "background": 3,
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -1090,11 +1238,11 @@
     {
       "id": "section-nana-into-the-banana-2",
       "kind": "band",
-      "name": "The radio",
+      "name": "Weapons",
       "anchor": "top",
-      "start": 1620,
-      "height": 820,
-      "background": 5,
+      "start": 1388,
+      "height": 581,
+      "background": 4,
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -1103,11 +1251,11 @@
     {
       "id": "section-nana-into-the-banana-3",
       "kind": "band",
-      "name": "Full Banana State",
+      "name": "My work",
       "anchor": "top",
-      "start": 2440,
-      "height": 640,
-      "background": 4,
+      "start": 1969,
+      "height": 686,
+      "background": 5,
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -1118,9 +1266,9 @@
       "kind": "band",
       "name": "My role",
       "anchor": "top",
-      "start": 3080,
-      "height": 470,
-      "background": 2,
+      "start": 2655,
+      "height": 500,
+      "background": 3,
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -1131,9 +1279,9 @@
       "kind": "band",
       "name": "Play",
       "anchor": "top",
-      "start": 3550,
-      "height": 240,
-      "background": 1,
+      "start": 3155,
+      "height": 300,
+      "background": 5,
       "overlay": {
         "colour": 1,
         "opacity": 0

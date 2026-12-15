@@ -5,7 +5,7 @@
   "showInBar": false,
   "keepWhenOpened": false,
   "canvas": {
-    "height": 3139,
+    "height": 3517,
     "designWidth": 1200,
     "designHeight": 800
   },
@@ -24,7 +24,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 100,
+        "offset": 90,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -43,9 +43,9 @@
       "font": "font-5",
       "level": "h1",
       "align": "left",
-      "color": "2",
+      "color": "4",
       "id": "text-jupitershinesonyou-0-1",
-      "size": 60
+      "size": 96
     },
     {
       "type": "text",
@@ -56,12 +56,12 @@
         "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 760,
+        "size": 640,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 210,
+        "offset": 230,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -80,9 +80,9 @@
       "font": "font",
       "level": "h3",
       "align": "left",
-      "color": "2",
+      "color": "4",
       "id": "text-jupitershinesonyou-0-2",
-      "size": 26
+      "size": 28
     },
     {
       "type": "text",
@@ -93,12 +93,12 @@
         "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 760,
+        "size": 1040,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 340,
+        "offset": 380,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -113,13 +113,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "**Windows · Prototype · Unreal · Rail shooter and bullet hell**",
+      "text": "Prototype · Windows · Unreal · Fikou, Start Wearing Purple, MrMarvel",
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "2",
+      "color": "4",
       "id": "text-jupitershinesonyou-0-3",
-      "size": 18
+      "size": 16
     },
     {
       "id": "video-jupitershinesonyou-0-4",
@@ -136,10 +136,10 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 400,
+        "offset": 440,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 360,
+        "size": 440,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -158,7 +158,7 @@
       "autoplay": false,
       "caption": "Video placeholder: gameplay: grazing and parrying. Swap in an MP4 later.",
       "captionPosition": "below",
-      "captionColour": "2",
+      "captionColour": "4",
       "captionSize": 14,
       "phoneOnly": false,
       "radius": 25,
@@ -185,7 +185,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 70,
+        "offset": 90,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -200,13 +200,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Graze, parry, absorb",
+      "text": "The idea",
       "font": "font-5",
       "level": "h2",
       "align": "left",
       "color": "3",
       "id": "text-jupitershinesonyou-1-1",
-      "size": 36
+      "size": 44
     },
     {
       "type": "text",
@@ -217,7 +217,7 @@
         "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 300,
+        "size": 600,
         "sizeUnit": "px"
       },
       "v": {
@@ -237,13 +237,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Graze",
-      "font": "font-5",
-      "level": "h3",
+      "text": "You fly along a set route while the sky fills with enemy fire. The rail shooter sets the path, and the bullet hell makes every moment dangerous.",
+      "font": "font",
+      "level": "p",
       "align": "left",
       "color": "3",
       "id": "text-jupitershinesonyou-1-2",
-      "size": 24
+      "size": 20
     },
     {
       "type": "text",
@@ -254,12 +254,123 @@
         "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 300,
+        "size": 600,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 205,
+        "offset": 290,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "The influences are Sin & Punishment and Touhou. When you graze and parry, enemy fire turns into feather bombs and laser blasts.",
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": "3",
+      "id": "text-jupitershinesonyou-1-3",
+      "size": 20
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-jupitershinesonyou-2",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 1040,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 90,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Graze, parry, absorb",
+      "font": "font-5",
+      "level": "h2",
+      "align": "left",
+      "color": "2",
+      "id": "text-jupitershinesonyou-2-1",
+      "size": 44
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-jupitershinesonyou-2",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 320,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 190,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Graze",
+      "font": "font-5",
+      "level": "h3",
+      "align": "left",
+      "color": "2",
+      "id": "text-jupitershinesonyou-2-2",
+      "size": 24
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-jupitershinesonyou-2",
+      "h": {
+        "anchor": "start",
+        "offset": 80,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 320,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 235,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -278,20 +389,20 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "3",
-      "id": "text-jupitershinesonyou-1-3",
-      "size": 18
+      "color": "2",
+      "id": "text-jupitershinesonyou-2-3",
+      "size": 20
     },
     {
       "type": "text",
       "name": "",
-      "parent": "section-jupitershinesonyou-1",
+      "parent": "section-jupitershinesonyou-2",
       "h": {
         "anchor": "start",
-        "offset": 460,
+        "offset": 440,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 300,
+        "size": 320,
         "sizeUnit": "px"
       },
       "v": {
@@ -315,20 +426,20 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "3",
-      "id": "text-jupitershinesonyou-1-4",
+      "color": "2",
+      "id": "text-jupitershinesonyou-2-4",
       "size": 24
     },
     {
       "type": "text",
       "name": "",
-      "parent": "section-jupitershinesonyou-1",
+      "parent": "section-jupitershinesonyou-2",
       "h": {
         "anchor": "start",
-        "offset": 460,
+        "offset": 440,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 300,
+        "size": 320,
         "sizeUnit": "px"
       },
       "v": {
@@ -352,25 +463,25 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "3",
-      "id": "text-jupitershinesonyou-1-5",
-      "size": 18
+      "color": "2",
+      "id": "text-jupitershinesonyou-2-5",
+      "size": 20
     },
     {
       "type": "text",
       "name": "",
-      "parent": "section-jupitershinesonyou-1",
+      "parent": "section-jupitershinesonyou-2",
       "h": {
         "anchor": "start",
-        "offset": 840,
+        "offset": 800,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 300,
+        "size": 320,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 360,
+        "offset": 330,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -389,25 +500,25 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "3",
-      "id": "text-jupitershinesonyou-1-6",
+      "color": "2",
+      "id": "text-jupitershinesonyou-2-6",
       "size": 24
     },
     {
       "type": "text",
       "name": "",
-      "parent": "section-jupitershinesonyou-1",
+      "parent": "section-jupitershinesonyou-2",
       "h": {
         "anchor": "start",
-        "offset": 840,
+        "offset": 800,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 300,
+        "size": 320,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 405,
+        "offset": 375,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -426,70 +537,20 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "3",
-      "id": "text-jupitershinesonyou-1-7",
-      "size": 18
-    },
-    {
-      "id": "video-jupitershinesonyou-2-1",
-      "type": "video",
-      "name": "Video placeholder: the Juno boss fight",
-      "parent": "section-jupitershinesonyou-2",
-      "h": {
-        "anchor": "start",
-        "offset": 80,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 560,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 80,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 420,
-        "sizeUnit": "px"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "file": "",
-      "poster": "",
-      "controls": true,
-      "loop": false,
-      "autoplay": false,
-      "caption": "Video placeholder: the Juno boss fight. Swap in an MP4 later.",
-      "captionPosition": "below",
-      "captionColour": "4",
-      "captionSize": 14,
-      "phoneOnly": false,
-      "radius": 25,
-      "mute": false,
-      "link": {
-        "kind": "page",
-        "url": "",
-        "section": "",
-        "page": "polar-protocol",
-        "newTab": false
-      }
+      "color": "2",
+      "id": "text-jupitershinesonyou-2-7",
+      "size": 20
     },
     {
       "type": "text",
       "name": "",
-      "parent": "section-jupitershinesonyou-2",
+      "parent": "section-jupitershinesonyou-3",
       "h": {
         "anchor": "start",
-        "offset": 700,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 420,
+        "size": 1040,
         "sizeUnit": "px"
       },
       "v": {
@@ -513,20 +574,20 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "4",
-      "id": "text-jupitershinesonyou-2-2",
-      "size": 36
+      "color": "3",
+      "id": "text-jupitershinesonyou-3-1",
+      "size": 44
     },
     {
       "type": "text",
       "name": "",
-      "parent": "section-jupitershinesonyou-2",
+      "parent": "section-jupitershinesonyou-3",
       "h": {
         "anchor": "start",
-        "offset": 700,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 420,
+        "size": 540,
         "sizeUnit": "px"
       },
       "v": {
@@ -546,181 +607,34 @@
         "on": false,
         "axis": "x"
       },
-      "text": "One full level and the Juno boss. It shows the graze and parry loop from start to finish.",
+      "text": "One full level and the Juno boss. It's the quickest way to feel the graze and parry loop.",
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "4",
-      "id": "text-jupitershinesonyou-2-3",
-      "size": 18
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-jupitershinesonyou-2",
-      "h": {
-        "anchor": "start",
-        "offset": 700,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 420,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 260,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "Influences",
-      "font": "font-5",
-      "level": "h3",
-      "align": "left",
-      "color": "4",
-      "id": "text-jupitershinesonyou-2-4",
-      "size": 24
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-jupitershinesonyou-2",
-      "h": {
-        "anchor": "start",
-        "offset": 700,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 420,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 305,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "Sin & Punishment and Touhou.",
-      "font": "font",
-      "level": "p",
-      "align": "left",
-      "color": "4",
-      "id": "text-jupitershinesonyou-2-5",
-      "size": 18
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-jupitershinesonyou-3",
-      "h": {
-        "anchor": "start",
-        "offset": 80,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 1040,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 80,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "Rail shooter",
-      "font": "font-5",
-      "level": "h1",
-      "align": "left",
-      "color": "1",
-      "id": "text-jupitershinesonyou-3-1",
-      "size": 64
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-jupitershinesonyou-3",
-      "h": {
-        "anchor": "start",
-        "offset": 260,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 1040,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 170,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "Bullet hell",
-      "font": "font-5",
-      "level": "h1",
-      "align": "left",
-      "color": "1",
+      "color": "3",
       "id": "text-jupitershinesonyou-3-2",
-      "size": 64
+      "size": 20
     },
     {
-      "type": "text",
-      "name": "",
+      "id": "video-jupitershinesonyou-3-3",
+      "type": "video",
+      "name": "Video placeholder: the Juno boss fight",
       "parent": "section-jupitershinesonyou-3",
       "h": {
         "anchor": "start",
         "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 700,
+        "size": 1040,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 290,
+        "offset": 240,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
+        "size": 420,
+        "sizeUnit": "px"
       },
       "pivot": [
         50,
@@ -731,13 +645,25 @@
         "on": false,
         "axis": "x"
       },
-      "text": "A rail shooter moves you along a set route. Bullet hell fills the screen with enemy fire.",
-      "font": "font",
-      "level": "h3",
-      "align": "left",
-      "color": "1",
-      "id": "text-jupitershinesonyou-3-3",
-      "size": 26
+      "file": "",
+      "poster": "",
+      "controls": true,
+      "loop": false,
+      "autoplay": false,
+      "caption": "Video placeholder: the Juno boss fight. Swap in an MP4 later.",
+      "captionPosition": "below",
+      "captionColour": "3",
+      "captionSize": 14,
+      "phoneOnly": false,
+      "radius": 25,
+      "mute": false,
+      "link": {
+        "kind": "page",
+        "url": "",
+        "section": "",
+        "page": "polar-protocol",
+        "newTab": false
+      }
     },
     {
       "type": "text",
@@ -748,12 +674,12 @@
         "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 560,
+        "size": 1040,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 90,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -774,7 +700,7 @@
       "align": "left",
       "color": "3",
       "id": "text-jupitershinesonyou-4-1",
-      "size": 36
+      "size": 44
     },
     {
       "type": "text",
@@ -790,7 +716,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 150,
+        "offset": 160,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -811,7 +737,7 @@
       "align": "left",
       "color": "3",
       "id": "text-jupitershinesonyou-4-2",
-      "size": 18
+      "size": 20
     },
     {
       "type": "text",
@@ -827,7 +753,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 270,
+        "offset": 290,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -848,7 +774,7 @@
       "align": "left",
       "color": "3",
       "id": "text-jupitershinesonyou-4-3",
-      "size": 18
+      "size": 20
     },
     {
       "id": "panel-jupitershinesonyou-4-4",
@@ -857,18 +783,18 @@
       "parent": "section-jupitershinesonyou-4",
       "h": {
         "anchor": "start",
-        "offset": 640,
+        "offset": 680,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 460,
+        "size": 440,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 110,
+        "offset": 160,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 330,
+        "size": 300,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -917,15 +843,15 @@
       "parent": "section-jupitershinesonyou-4",
       "h": {
         "anchor": "start",
-        "offset": 680,
+        "offset": 716,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 380,
+        "size": 368,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 150,
+        "offset": 200,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -946,7 +872,7 @@
       "align": "left",
       "color": "5",
       "id": "text-jupitershinesonyou-4-5",
-      "size": 26
+      "size": 28
     },
     {
       "type": "text",
@@ -962,7 +888,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 70,
+        "offset": 80,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -981,9 +907,9 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "3",
+      "color": "2",
       "id": "text-jupitershinesonyou-5-1",
-      "size": 36
+      "size": 44
     },
     {
       "type": "text",
@@ -999,7 +925,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 130,
+        "offset": 140,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1018,9 +944,9 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "3",
+      "color": "2",
       "id": "text-jupitershinesonyou-5-2",
-      "size": 18
+      "size": 20
     }
   ],
   "sections": [
@@ -1030,8 +956,8 @@
       "name": "Hero",
       "anchor": "top",
       "start": 0,
-      "height": 860,
-      "background": 5,
+      "height": 976,
+      "background": 2,
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -1040,10 +966,10 @@
     {
       "id": "section-jupitershinesonyou-1",
       "kind": "band",
-      "name": "Graze, parry, absorb",
+      "name": "The idea",
       "anchor": "top",
-      "start": 860,
-      "height": 521,
+      "start": 976,
+      "height": 446,
       "background": 1,
       "overlay": {
         "colour": 1,
@@ -1053,11 +979,11 @@
     {
       "id": "section-jupitershinesonyou-2",
       "kind": "band",
-      "name": "Demo",
+      "name": "Graze, parry, absorb",
       "anchor": "top",
-      "start": 1381,
-      "height": 596,
-      "background": 2,
+      "start": 1422,
+      "height": 499,
+      "background": 5,
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -1066,11 +992,11 @@
     {
       "id": "section-jupitershinesonyou-3",
       "kind": "band",
-      "name": "Genre",
+      "name": "The demo",
       "anchor": "top",
-      "start": 1977,
-      "height": 422,
-      "background": 4,
+      "start": 1921,
+      "height": 756,
+      "background": 1,
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -1081,8 +1007,8 @@
       "kind": "band",
       "name": "My role",
       "anchor": "top",
-      "start": 2399,
-      "height": 500,
+      "start": 2677,
+      "height": 540,
       "background": 1,
       "overlay": {
         "colour": 1,
@@ -1094,9 +1020,9 @@
       "kind": "band",
       "name": "Play",
       "anchor": "top",
-      "start": 2899,
-      "height": 240,
-      "background": 1,
+      "start": 3217,
+      "height": 300,
+      "background": 5,
       "overlay": {
         "colour": 1,
         "opacity": 0
