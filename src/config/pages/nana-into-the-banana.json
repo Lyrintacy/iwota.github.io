@@ -5,12 +5,570 @@
   "showInBar": false,
   "keepWhenOpened": false,
   "canvas": {
-    "height": 1200,
+    "height": 1820,
     "designWidth": 1200,
     "designHeight": 800
   },
-  "items": [],
-  "sections": [],
+  "items": [
+    {
+      "id": "h1-nana-into-the-banana-0-0",
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-0",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 40,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Nana Into the Banana",
+      "font": "",
+      "level": "h1",
+      "align": "left",
+      "color": "3"
+    },
+    {
+      "id": "p-nana-into-the-banana-0-1",
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-0",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 132,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "A fast survivors-like. Defeat enemies for XP, find the cursed radio, and survive 15 seconds in its area to evolve.",
+      "font": "",
+      "level": "p",
+      "align": "left",
+      "color": "3"
+    },
+    {
+      "id": "p-nana-into-the-banana-0-2",
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-0",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 184,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "**Windows · macOS · Android · HTML5 · Released**",
+      "font": "",
+      "level": "p",
+      "align": "left",
+      "color": "3"
+    },
+    {
+      "id": "video-nana-into-the-banana-0-3",
+      "type": "video",
+      "name": "Video placeholder: the cursed radio and the evolution",
+      "parent": "section-nana-into-the-banana-0",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 236,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 360,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "poster": "",
+      "controls": true,
+      "loop": false,
+      "autoplay": false
+    },
+    {
+      "id": "caption-nana-into-the-banana-0-3",
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-0",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 612,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "{box1-3:Video placeholder: the cursed radio and the evolution. Swap in an MP4 later.}",
+      "font": "",
+      "level": "p",
+      "align": "left",
+      "color": "3"
+    },
+    {
+      "id": "h2-nana-into-the-banana-1-0",
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-1",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 40,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Survive and evolve",
+      "font": "",
+      "level": "h2",
+      "align": "left",
+      "color": "4"
+    },
+    {
+      "id": "p-nana-into-the-banana-1-1",
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-1",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 112,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Each defeat gives XP. The cursed radio is the key to the run: stay in its area for 15 seconds and Nana evolves, all the way to the **Full Banana State**.",
+      "font": "",
+      "level": "p",
+      "align": "left",
+      "color": "4"
+    },
+    {
+      "id": "video-nana-into-the-banana-1-2",
+      "type": "video",
+      "name": "Video placeholder: the Full Banana State",
+      "parent": "section-nana-into-the-banana-1",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 188,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 360,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "poster": "",
+      "controls": true,
+      "loop": false,
+      "autoplay": false
+    },
+    {
+      "id": "caption-nana-into-the-banana-1-2",
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-1",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 564,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "{box2-4:Video placeholder: the Full Banana State. Swap in an MP4 later.}",
+      "font": "",
+      "level": "p",
+      "align": "left",
+      "color": "4"
+    },
+    {
+      "id": "h2-nana-into-the-banana-2-0",
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-2",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 40,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "My role",
+      "font": "",
+      "level": "h2",
+      "align": "left",
+      "color": "5"
+    },
+    {
+      "id": "p-nana-into-the-banana-2-1",
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-2",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 112,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "I was **Product Owner and Lead Designer**, and worked on **VFX**.",
+      "font": "",
+      "level": "p",
+      "align": "left",
+      "color": "5"
+    },
+    {
+      "id": "p-nana-into-the-banana-2-2",
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-2",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 164,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "[Play it on itch.io](https://futuregames.itch.io/nanaintothebanana)",
+      "font": "",
+      "level": "p",
+      "align": "left",
+      "color": "5"
+    },
+    {
+      "id": "h2-nana-into-the-banana-3-0",
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-3",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 40,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Feedback",
+      "font": "",
+      "level": "h2",
+      "align": "left",
+      "color": "1"
+    },
+    {
+      "id": "p-nana-into-the-banana-3-1",
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-3",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 112,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "\"I've heard praise about the quality of your work and overall contribution to the project.\"",
+      "font": "",
+      "level": "p",
+      "align": "left",
+      "color": "1"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-nana-into-the-banana-0",
+      "kind": "band",
+      "name": "Hero",
+      "anchor": "top",
+      "start": 0,
+      "height": 704,
+      "background": 1,
+      "overlay": {
+        "colour": 1,
+        "opacity": 0
+      }
+    },
+    {
+      "id": "section-nana-into-the-banana-1",
+      "kind": "band",
+      "name": "Gameplay",
+      "anchor": "top",
+      "start": 704,
+      "height": 656,
+      "background": 2,
+      "overlay": {
+        "colour": 1,
+        "opacity": 0
+      }
+    },
+    {
+      "id": "section-nana-into-the-banana-2",
+      "kind": "band",
+      "name": "Role",
+      "anchor": "top",
+      "start": 1360,
+      "height": 256,
+      "background": 3,
+      "overlay": {
+        "colour": 1,
+        "opacity": 0
+      }
+    },
+    {
+      "id": "section-nana-into-the-banana-3",
+      "kind": "band",
+      "name": "Feedback",
+      "anchor": "top",
+      "start": 1616,
+      "height": 204,
+      "background": 4,
+      "overlay": {
+        "colour": 1,
+        "opacity": 0
+      }
+    }
+  ],
   "settings": {
     "palette": [
       "#fff8ea",

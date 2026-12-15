@@ -5,12 +5,642 @@
   "showInBar": false,
   "keepWhenOpened": false,
   "canvas": {
-    "height": 1200,
+    "height": 2020,
     "designWidth": 1200,
     "designHeight": 800
   },
-  "items": [],
-  "sections": [],
+  "items": [
+    {
+      "id": "h1-jupitershinesonyou-0-0",
+      "type": "text",
+      "name": "",
+      "parent": "section-jupitershinesonyou-0",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 40,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Jupiter Shines On You",
+      "font": "",
+      "level": "h1",
+      "align": "left",
+      "color": "3"
+    },
+    {
+      "id": "p-jupitershinesonyou-0-1",
+      "type": "text",
+      "name": "",
+      "parent": "section-jupitershinesonyou-0",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 132,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "A rail shooter fused with bullet hell. Play as an avatar of Jupiter, graze and parry the enemy fire, and absorb the souls of eleven avatars.",
+      "font": "",
+      "level": "p",
+      "align": "left",
+      "color": "3"
+    },
+    {
+      "id": "p-jupitershinesonyou-0-2",
+      "type": "text",
+      "name": "",
+      "parent": "section-jupitershinesonyou-0",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 208,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "**Windows · Prototype · Unreal · Rail shooter and bullet hell**",
+      "font": "",
+      "level": "p",
+      "align": "left",
+      "color": "3"
+    },
+    {
+      "id": "video-jupitershinesonyou-0-3",
+      "type": "video",
+      "name": "Video placeholder: gameplay: grazing and parrying",
+      "parent": "section-jupitershinesonyou-0",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 260,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 360,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "poster": "",
+      "controls": true,
+      "loop": false,
+      "autoplay": false
+    },
+    {
+      "id": "caption-jupitershinesonyou-0-3",
+      "type": "text",
+      "name": "",
+      "parent": "section-jupitershinesonyou-0",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 636,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "{box1-3:Video placeholder: gameplay: grazing and parrying. Swap in an MP4 later.}",
+      "font": "",
+      "level": "p",
+      "align": "left",
+      "color": "3"
+    },
+    {
+      "id": "h2-jupitershinesonyou-1-0",
+      "type": "text",
+      "name": "",
+      "parent": "section-jupitershinesonyou-1",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 40,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Graze, parry, absorb",
+      "font": "",
+      "level": "h2",
+      "align": "left",
+      "color": "4"
+    },
+    {
+      "id": "p-jupitershinesonyou-1-1",
+      "type": "text",
+      "name": "",
+      "parent": "section-jupitershinesonyou-1",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 112,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Enemy fire becomes feather bombs and laser blasts. Use the Lightningbolt Wings to dodge close, and parry or graze to turn danger into power.",
+      "font": "",
+      "level": "p",
+      "align": "left",
+      "color": "4"
+    },
+    {
+      "id": "p-jupitershinesonyou-1-2",
+      "type": "text",
+      "name": "",
+      "parent": "section-jupitershinesonyou-1",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 188,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Inspired by Sin & Punishment and Touhou. The demo has one level and the Juno boss.",
+      "font": "",
+      "level": "p",
+      "align": "left",
+      "color": "4"
+    },
+    {
+      "id": "video-jupitershinesonyou-1-3",
+      "type": "video",
+      "name": "Video placeholder: the Juno boss fight",
+      "parent": "section-jupitershinesonyou-1",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 240,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 360,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "poster": "",
+      "controls": true,
+      "loop": false,
+      "autoplay": false
+    },
+    {
+      "id": "caption-jupitershinesonyou-1-3",
+      "type": "text",
+      "name": "",
+      "parent": "section-jupitershinesonyou-1",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 616,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "{box2-4:Video placeholder: the Juno boss fight. Swap in an MP4 later.}",
+      "font": "",
+      "level": "p",
+      "align": "left",
+      "color": "4"
+    },
+    {
+      "id": "h2-jupitershinesonyou-2-0",
+      "type": "text",
+      "name": "",
+      "parent": "section-jupitershinesonyou-2",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 40,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "My role",
+      "font": "",
+      "level": "h2",
+      "align": "left",
+      "color": "5"
+    },
+    {
+      "id": "p-jupitershinesonyou-2-1",
+      "type": "text",
+      "name": "",
+      "parent": "section-jupitershinesonyou-2",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 112,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "I joined a project that already had an established idea and expanded it with design contributions, while playing the teammate role.",
+      "font": "",
+      "level": "p",
+      "align": "left",
+      "color": "5"
+    },
+    {
+      "id": "p-jupitershinesonyou-2-2",
+      "type": "text",
+      "name": "",
+      "parent": "section-jupitershinesonyou-2",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 188,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Verbal communication is fast, but solutions must be written down as documentation. That matters more the longer a project runs.",
+      "font": "",
+      "level": "p",
+      "align": "left",
+      "color": "5"
+    },
+    {
+      "id": "p-jupitershinesonyou-2-3",
+      "type": "text",
+      "name": "",
+      "parent": "section-jupitershinesonyou-2",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 264,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "[Play it on itch.io](https://fikou.itch.io/jupiter-shines-on-you)",
+      "font": "",
+      "level": "p",
+      "align": "left",
+      "color": "5"
+    },
+    {
+      "id": "h2-jupitershinesonyou-3-0",
+      "type": "text",
+      "name": "",
+      "parent": "section-jupitershinesonyou-3",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 40,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Feedback",
+      "font": "",
+      "level": "h2",
+      "align": "left",
+      "color": "1"
+    },
+    {
+      "id": "p-jupitershinesonyou-3-1",
+      "type": "text",
+      "name": "",
+      "parent": "section-jupitershinesonyou-3",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 112,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "\"Joining a project that already has an established idea and expanding upon it is a real skill, and is highly valuable on the job market.\"",
+      "font": "",
+      "level": "p",
+      "align": "left",
+      "color": "1"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-jupitershinesonyou-0",
+      "kind": "band",
+      "name": "Hero",
+      "anchor": "top",
+      "start": 0,
+      "height": 728,
+      "background": 1,
+      "overlay": {
+        "colour": 1,
+        "opacity": 0
+      }
+    },
+    {
+      "id": "section-jupitershinesonyou-1",
+      "kind": "band",
+      "name": "Gameplay",
+      "anchor": "top",
+      "start": 728,
+      "height": 708,
+      "background": 2,
+      "overlay": {
+        "colour": 1,
+        "opacity": 0
+      }
+    },
+    {
+      "id": "section-jupitershinesonyou-2",
+      "kind": "band",
+      "name": "Role",
+      "anchor": "top",
+      "start": 1436,
+      "height": 356,
+      "background": 3,
+      "overlay": {
+        "colour": 1,
+        "opacity": 0
+      }
+    },
+    {
+      "id": "section-jupitershinesonyou-3",
+      "kind": "band",
+      "name": "Feedback",
+      "anchor": "top",
+      "start": 1792,
+      "height": 228,
+      "background": 4,
+      "overlay": {
+        "colour": 1,
+        "opacity": 0
+      }
+    }
+  ],
   "settings": {
     "palette": [
       "#f7d9fd",

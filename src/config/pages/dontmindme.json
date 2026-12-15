@@ -5,12 +5,606 @@
   "showInBar": false,
   "keepWhenOpened": false,
   "canvas": {
-    "height": 1200,
+    "height": 1872,
     "designWidth": 1200,
     "designHeight": 800
   },
-  "items": [],
-  "sections": [],
+  "items": [
+    {
+      "id": "h1-dontmindme-0-0",
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-0",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 40,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Don't Mind Me",
+      "font": "",
+      "level": "h1",
+      "align": "left",
+      "color": "3"
+    },
+    {
+      "id": "p-dontmindme-0-1",
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-0",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 132,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "A 3D stealth-action game. Every run builds a random dungeon and a party of four, drawn from 12 classes and 4 races.",
+      "font": "",
+      "level": "p",
+      "align": "left",
+      "color": "3"
+    },
+    {
+      "id": "p-dontmindme-0-2",
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-0",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 184,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "**Windows · 3D stealth action · Influences: Hotline Miami, Katana Zero, Carrion**",
+      "font": "",
+      "level": "p",
+      "align": "left",
+      "color": "3"
+    },
+    {
+      "id": "video-dontmindme-0-3",
+      "type": "video",
+      "name": "Video placeholder: stealth and combat in a random dungeon",
+      "parent": "section-dontmindme-0",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 236,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 360,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "poster": "",
+      "controls": true,
+      "loop": false,
+      "autoplay": false
+    },
+    {
+      "id": "caption-dontmindme-0-3",
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-0",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 612,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "{box1-3:Video placeholder: stealth and combat in a random dungeon. Swap in an MP4 later.}",
+      "font": "",
+      "level": "p",
+      "align": "left",
+      "color": "3"
+    },
+    {
+      "id": "h2-dontmindme-1-0",
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-1",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 40,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "The Mimic",
+      "font": "",
+      "level": "h2",
+      "align": "left",
+      "color": "4"
+    },
+    {
+      "id": "p-dontmindme-1-1",
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-1",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 112,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "The Mimic uses its tongue to grab, sling and attack enemies. It can also hide as a chest and wait for a sneak attack.",
+      "font": "",
+      "level": "p",
+      "align": "left",
+      "color": "4"
+    },
+    {
+      "id": "video-dontmindme-1-2",
+      "type": "video",
+      "name": "Video placeholder: the Mimic grabbing and slinging an enemy",
+      "parent": "section-dontmindme-1",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 164,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 360,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "poster": "",
+      "controls": true,
+      "loop": false,
+      "autoplay": false
+    },
+    {
+      "id": "caption-dontmindme-1-2",
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-1",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 540,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "{box2-4:Video placeholder: the Mimic grabbing and slinging an enemy. Swap in an MP4 later.}",
+      "font": "",
+      "level": "p",
+      "align": "left",
+      "color": "4"
+    },
+    {
+      "id": "h2-dontmindme-2-0",
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-2",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 40,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "My role",
+      "font": "",
+      "level": "h2",
+      "align": "left",
+      "color": "5"
+    },
+    {
+      "id": "p-dontmindme-2-1",
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-2",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 112,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "I worked as **Game Designer** and on **UI/UX**. I joined a project with an established idea and expanded it with design contributions.",
+      "font": "",
+      "level": "p",
+      "align": "left",
+      "color": "5"
+    },
+    {
+      "id": "p-dontmindme-2-2",
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-2",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 188,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Verbal communication is effective, but solutions need to be written down as documentation, especially on long projects.",
+      "font": "",
+      "level": "p",
+      "align": "left",
+      "color": "5"
+    },
+    {
+      "id": "p-dontmindme-2-3",
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-2",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 240,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "[Play it on itch.io](https://futuregames.itch.io/dontmindme)",
+      "font": "",
+      "level": "p",
+      "align": "left",
+      "color": "5"
+    },
+    {
+      "id": "h2-dontmindme-3-0",
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-3",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 40,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "Feedback",
+      "font": "",
+      "level": "h2",
+      "align": "left",
+      "color": "1"
+    },
+    {
+      "id": "p-dontmindme-3-1",
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-3",
+      "h": {
+        "anchor": "stretch",
+        "offset": 56,
+        "offsetEnd": 56,
+        "unit": "px",
+        "size": 100,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 112,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "\"Very good work on the project. Despite initial doubts, you handled the situation very well.\"",
+      "font": "",
+      "level": "p",
+      "align": "left",
+      "color": "1"
+    }
+  ],
+  "sections": [
+    {
+      "id": "section-dontmindme-0",
+      "kind": "band",
+      "name": "Hero",
+      "anchor": "top",
+      "start": 0,
+      "height": 704,
+      "background": 1,
+      "overlay": {
+        "colour": 1,
+        "opacity": 0
+      }
+    },
+    {
+      "id": "section-dontmindme-1",
+      "kind": "band",
+      "name": "Mimic",
+      "anchor": "top",
+      "start": 704,
+      "height": 632,
+      "background": 2,
+      "overlay": {
+        "colour": 1,
+        "opacity": 0
+      }
+    },
+    {
+      "id": "section-dontmindme-2",
+      "kind": "band",
+      "name": "Role",
+      "anchor": "top",
+      "start": 1336,
+      "height": 332,
+      "background": 3,
+      "overlay": {
+        "colour": 1,
+        "opacity": 0
+      }
+    },
+    {
+      "id": "section-dontmindme-3",
+      "kind": "band",
+      "name": "Feedback",
+      "anchor": "top",
+      "start": 1668,
+      "height": 204,
+      "background": 4,
+      "overlay": {
+        "colour": 1,
+        "opacity": 0
+      }
+    }
+  ],
   "settings": {
     "palette": [
       "#eeeeee",
