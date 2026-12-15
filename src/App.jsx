@@ -520,8 +520,9 @@ export default function App() {
   for (const [key, px] of Object.entries(sizes))
     vars[`--size-${key}`] = String(px); // unitless: scaled by --u in CSS
   for (const f of general.fonts || []) vars[`--font-${f.id}`] = fontFamily(f);
-  // The tab bar's look: palette colours and a font from the site settings.
-  const rootHex = (n) => (n ? site.palette[n - 1] : undefined);
+  // The tab bar, workshop button, toggle, hint and loading screen use the palette and
+  // fonts of the open tab (its own settings, or the site's).
+  const rootHex = (n) => (n ? general.palette[n - 1] : undefined);
 
   // Loading screen: shown whenever a file the main page needs is not in the browser's
   // cache yet (checked on each visit), while the files load. The page's fixed overlays
@@ -592,7 +593,7 @@ export default function App() {
     skipBox: rootHex(LOADING.skip.boxColour) || rootHex(LOADING.barColour) || "#fff",
   };
   const rootFont = (id) => {
-    const f = (site.fonts || []).find((x) => x.id === id);
+    const f = (general.fonts || []).find((x) => x.id === id);
     return f ? fontFamily(f) : undefined;
   };
   const toggleVars = {};

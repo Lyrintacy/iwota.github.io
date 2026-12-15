@@ -2,7 +2,7 @@ import React, { useEffect, useLayoutEffect, useRef, useState } from "react";
 import images from "virtual:images";
 import { ANCHORS, COLORS, DEFAULT_DESIGN, DEFAULT_UI, DEFAULT_LINK, DEFAULT_MOBILE, DEFAULT_SPEED, DEFAULT_TEXT, ROLES, SIZE_UNITS, TYPES, UNITS, formatAt, isBand, isContent, newItem, newSection, opensFullScreen, pageSlug, removeColour, toggleFormat, wrapBox, unwrapBox, parseAspect, uid, DEFAULT_CARD, cardsOf, textStyles, TEXT_TAGS, styleOf, BUILTIN_TEXT_STYLES } from "../lib/model.js";
 import { hasExt, useMedia } from "../lib/media.js";
-import { fontFamily, orderedItems, slideBands } from "../lib/model.js";
+import { fontFamily, mirrorPlacement, orderedItems, slideBands } from "../lib/model.js";
 
 const TYPE_LABEL = {
   button: "Button",
@@ -1560,6 +1560,13 @@ export function Editor({
     });
     setSelectedSectionId(copy.id);
   };
+  // Mirrors the items in the section left to right. On phones it changes the phone placement only.
+  const flipSection = () => {
+    for (const kid of page.items.filter((i) => i.parent === section.id)) {
+      const eff = phone ? { ...kid, ...(page.mobile?.items?.[kid.id] || {}) } : kid;
+      writeItem(kid.id, mirrorPlacement(eff));
+    }
+  };
   const removeSection = () => {
     if (
       !window.confirm(
@@ -1964,6 +1971,13 @@ export function Editor({
                   Duplicate
                 </button>
                 <button
+                  disabled={!page.items.some((i) => i.parent === section.id)}
+                  title="Mirror the items in this section left to right"
+                  onClick={flipSection}
+                >
+                  Flip sides
+                </button>
+                <button
                   className="danger"
                   disabled={phone}
                   onClick={removeSection}
@@ -2095,31 +2109,68 @@ export function Editor({
           )}
 
           <h4>Items</h4>
-          <ul className="items">
-            {listItems.map((it, n) => (!phone && it.phoneOnly ? null : (
-              <li
-                key={it.id}
-                {...itemRow(n).row}
-                className={itemRow(n).dragging ? "dragging" : undefined}
-              >
-                <span className="grip" {...itemRow(n).handle}>
-                  ⋮⋮
-                </span>
-                <button
-                  className={it.id === selectedId ? "on" : ""}
-                  onClick={() => toggleItem(it.id)}
-                >
-                  {n + 1}. {it.name || TYPE_LABEL[it.type]}{" "}
-                  <small>
-                    {it.type}
-                    {it.parent ? " · in section" : ""}
-                    {Object.keys(page.mobile?.items?.[it.id] || {}).length ? " · phone changes" : ""}
-                    {it.phoneOnly ? " · phone only" : ""}
-                  </small>
-                </button>
-              </li>
-            )))}
-          </ul>
+          {(() => {
+            // Items are grouped under their section. Nothing selected: every group is open.
+            // Otherwise only the group of the selected section (or of the selected item) is.
+            const focus = selectedSectionId ?? (item ? item.parent || "" : null);
+            const sectionIds = new Set(sections.map((x) => x.id));
+            const groups = [
+              { key: "", title: "Page" },
+              ...sections.map((x) => ({ key: x.id, title: x.name || "Section" })),
+            ].map((g) => ({
+              ...g,
+              rows: listItems
+                .map((it, n) => ({ it, n }))
+                .filter(({ it }) => (sectionIds.has(it.parent || "") ? it.parent : "") === g.key)
+                .filter(({ it }) => phone || !it.phoneOnly),
+            }));
+            return (
+              <ul className="items">
+                {groups.map((g) => {
+                  const open = focus === null || g.key === focus;
+                  return (
+                    <React.Fragment key={g.key || "page"}>
+                      <li className="item-group">
+                        <button
+                          className={g.key === (focus ?? "") && focus !== null ? "on" : ""}
+                          onClick={() => (g.key ? toggleSection(g.key) : setSelectedSectionId(null))}
+                        >
+                          {g.title}{" "}
+                          <small>
+                            {g.rows.length} {g.rows.length === 1 ? "item" : "items"}
+                            {open ? "" : " · closed"}
+                          </small>
+                        </button>
+                      </li>
+                      {open &&
+                        g.rows.map(({ it, n }) => (
+                          <li
+                            key={it.id}
+                            {...itemRow(n).row}
+                            className={itemRow(n).dragging ? "dragging in-group" : "in-group"}
+                          >
+                            <span className="grip" {...itemRow(n).handle}>
+                              ⋮⋮
+                            </span>
+                            <button
+                              className={it.id === selectedId ? "on" : ""}
+                              onClick={() => toggleItem(it.id)}
+                            >
+                              {n + 1}. {it.name || TYPE_LABEL[it.type]}{" "}
+                              <small>
+                                {it.type}
+                                {Object.keys(page.mobile?.items?.[it.id] || {}).length ? " · phone changes" : ""}
+                                {it.phoneOnly ? " · phone only" : ""}
+                              </small>
+                            </button>
+                          </li>
+                        ))}
+                    </React.Fragment>
+                  );
+                })}
+              </ul>
+            );
+          })()}
           {!item && (
             <p className="hint">
               Select an item on the page or in this list to edit it.

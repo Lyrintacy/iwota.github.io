@@ -654,6 +654,26 @@ export function panShift(offset, pan, speed, period) {
   return `mod(${panPos(offset, pan, speed)}, ${period})`;
 }
 
+/**
+ * An item's placement mirrored left to right. An item at the left keeps its distance
+ * from the left and moves to the right side, and the other way round; a centred item
+ * moves to the other side of the centre; a stretched one swaps its two edges. The pivot
+ * and the rotation are mirrored too, so the item is a true mirror image.
+ */
+export function mirrorPlacement(item) {
+  const h = item.h || {};
+  let next;
+  if (h.anchor === "end") next = { ...h, anchor: "start" };
+  else if (h.anchor === "center") next = { ...h, offset: -(Number(h.offset) || 0) };
+  else if (h.anchor === "stretch")
+    next = { ...h, offset: h.offsetEnd ?? 0, offsetEnd: h.offset ?? 0 };
+  else next = { ...h, anchor: "end" };
+  const out = { h: next };
+  if (item.pivot) out.pivot = [100 - (Number(item.pivot[0]) ?? 50), item.pivot[1]];
+  if (item.rotate) out.rotate = -Number(item.rotate);
+  return out;
+}
+
 /** Top edge of a band in page coordinates. */
 export function bandTop(section, pageH) {
   return section.anchor === "bottom"
