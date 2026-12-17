@@ -5,7 +5,7 @@
   "showInBar": false,
   "keepWhenOpened": false,
   "canvas": {
-    "height": 28571,
+    "height": 18889,
     "designWidth": 1200,
     "designHeight": 800
   },
@@ -310,7 +310,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 100,
+        "offset": 50.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -606,7 +606,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 230,
+        "offset": 300,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -643,7 +643,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 50.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -718,7 +718,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 204,
+        "offset": 178.8,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -781,7 +781,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 54.9,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -893,7 +893,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 504,
+        "offset": 335.8,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -954,7 +954,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 2311.5,
+        "offset": 1651.4,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -992,7 +992,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 2226.5,
+        "offset": 996.2,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -1119,7 +1119,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 54.9,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1194,7 +1194,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 504,
+        "offset": 335.8,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -1255,7 +1255,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 2611.5,
+        "offset": 1651.4,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1293,7 +1293,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 2564,
+        "offset": 996.2,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -1420,7 +1420,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 50.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1457,7 +1457,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 378,
+        "offset": 247.2,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1495,7 +1495,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 718,
+        "offset": 417.8,
         "offsetEnd": 0,
         "unit": "px",
         "size": 475,
@@ -1769,7 +1769,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 2733.5,
+        "offset": 1529.1,
         "offsetEnd": 0,
         "unit": "px",
         "size": 475,
@@ -1831,7 +1831,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 3251.5,
+        "offset": 2612.3,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1868,7 +1868,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 3336.5,
+        "offset": 2701.1,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1906,7 +1906,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 2733.5,
+        "offset": 2070.4,
         "offsetEnd": 0,
         "unit": "px",
         "size": 475,
@@ -1968,7 +1968,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 3336.5,
+        "offset": 3013.6,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2005,7 +2005,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 4981.5,
+        "offset": 3345,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2145,7 +2145,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 474,
+        "offset": 383.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2248,7 +2248,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 54.9,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2323,7 +2323,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 504,
+        "offset": 262.2,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -2450,7 +2450,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 54.9,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2525,7 +2525,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 408,
+        "offset": 335.8,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -2652,7 +2652,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 54.9,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2727,7 +2727,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 408,
+        "offset": 335.8,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -2854,7 +2854,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 50.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2891,7 +2891,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 282,
+        "offset": 247.2,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2928,7 +2928,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 622,
+        "offset": 498.2,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2965,7 +2965,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 707,
+        "offset": 611.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3002,7 +3002,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 622,
+        "offset": 412.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3253,7 +3253,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 10,
+        "offset": -912.2,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3436,7 +3436,15 @@
       "captionPosition": "below",
       "captionColour": "",
       "captionSize": 14,
-      "radius": 30
+      "radius": 30,
+      "boxColour": 3,
+      "boxRotate": true,
+      "boxNoise": true,
+      "boxDetail": 10,
+      "boxPadding": 10,
+      "boxOffsetX": 0,
+      "boxOffsetY": 0,
+      "boxFromAlpha": false
     },
     {
       "id": "image-jupitershinesonyou-12-5",
@@ -3641,7 +3649,7 @@
       "name": "Hero",
       "anchor": "top",
       "start": 0,
-      "height": 666,
+      "height": 658,
       "background": 2,
       "texture": {
         "file": "",
@@ -3665,7 +3673,7 @@
       "name": "Snapshot",
       "anchor": "top",
       "start": 0,
-      "height": 336,
+      "height": 423,
       "background": 3,
       "texture": {
         "file": "",
@@ -3689,7 +3697,7 @@
       "name": "Overview",
       "anchor": "top",
       "start": 0,
-      "height": 1273,
+      "height": 859,
       "background": 3,
       "texture": {
         "file": "",
@@ -3713,7 +3721,7 @@
       "name": "01. Reinterpreting the On-Rails Shooter",
       "anchor": "top",
       "start": 0,
-      "height": 3916,
+      "height": 2424,
       "background": 3,
       "texture": {
         "file": "",
@@ -3737,7 +3745,7 @@
       "name": "02. Designing Projectile Readability",
       "anchor": "top",
       "start": 0,
-      "height": 3541,
+      "height": 2424,
       "background": 3,
       "texture": {
         "file": "",
@@ -3761,7 +3769,7 @@
       "name": "03. Designing the Boss Encounters",
       "anchor": "top",
       "start": 0,
-      "height": 5589,
+      "height": 4120,
       "background": 3,
       "texture": {
         "file": "",
@@ -3785,7 +3793,7 @@
       "name": "04. Projectile Framework and Technical Implementation",
       "anchor": "top",
       "start": 0,
-      "height": 1681,
+      "height": 818,
       "background": 3,
       "texture": {
         "file": "",
@@ -3809,7 +3817,7 @@
       "name": "05. Visual Direction and Presentation",
       "anchor": "top",
       "start": 0,
-      "height": 2044,
+      "height": 1099,
       "background": 3,
       "texture": {
         "file": "",
@@ -3833,7 +3841,7 @@
       "name": "06. Narrative and Boss Identity",
       "anchor": "top",
       "start": 0,
-      "height": 2735,
+      "height": 1528,
       "background": 3,
       "texture": {
         "file": "",
@@ -3857,7 +3865,7 @@
       "name": "07. Playtesting and Iteration",
       "anchor": "top",
       "start": 0,
-      "height": 2735,
+      "height": 1415,
       "background": 3,
       "texture": {
         "file": "",
@@ -3881,7 +3889,7 @@
       "name": "08. My Contribution",
       "anchor": "top",
       "start": 0,
-      "height": 1539,
+      "height": 1262,
       "background": 3,
       "texture": {
         "file": "",
@@ -3905,7 +3913,7 @@
       "name": "09. Reflection",
       "anchor": "top",
       "start": 0,
-      "height": 2164,
+      "height": 1242,
       "background": 3,
       "texture": {
         "file": "",
@@ -3929,7 +3937,7 @@
       "name": "Play",
       "anchor": "top",
       "start": 0,
-      "height": 352,
+      "height": 617,
       "background": 4,
       "texture": {
         "file": "",

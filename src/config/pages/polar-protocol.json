@@ -5,7 +5,7 @@
   "showInBar": false,
   "keepWhenOpened": false,
   "canvas": {
-    "height": 13080,
+    "height": 10193,
     "designWidth": 1200,
     "designHeight": 800
   },
@@ -312,7 +312,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 100,
+        "offset": 50.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -645,7 +645,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 50.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -682,7 +682,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 190,
+        "offset": 173.6,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -956,7 +956,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1568,
+        "offset": 959.2,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -993,7 +993,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1656,
+        "offset": 1039.2,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1031,7 +1031,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 2052,
+        "offset": 1431.9,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -1092,7 +1092,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 2934,
+        "offset": 2087.1,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1129,7 +1129,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 50.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1166,7 +1166,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 360,
+        "offset": 320.8,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1204,7 +1204,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 758,
+        "offset": 491.4,
         "offsetEnd": 0,
         "unit": "px",
         "size": 475,
@@ -1478,7 +1478,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1948,
+        "offset": 1595.6,
         "offsetEnd": 0,
         "unit": "px",
         "size": 475,
@@ -1540,7 +1540,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 2496,
+        "offset": 2485.9,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1577,7 +1577,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 2579,
+        "offset": 2574.7,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1714,7 +1714,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 3630,
+        "offset": 2887.2,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1751,7 +1751,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 50.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1826,7 +1826,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 329,
+        "offset": 326.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -1888,7 +1888,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 50.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1925,7 +1925,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 260,
+        "offset": 247.2,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1962,7 +1962,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 630,
+        "offset": 450.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1999,7 +1999,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 738,
+        "offset": 618.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2036,7 +2036,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 640,
+        "offset": 535.7,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2258,7 +2258,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 362,
+        "offset": 316.4,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2295,7 +2295,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 10,
+        "offset": -175.2,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3022,7 +3022,7 @@
       "name": "Hero",
       "anchor": "top",
       "start": 0,
-      "height": 666,
+      "height": 664,
       "background": 2,
       "texture": {
         "file": "",
@@ -3046,7 +3046,7 @@
       "name": "Snapshot",
       "anchor": "top",
       "start": 0,
-      "height": 336,
+      "height": 358,
       "background": 3,
       "texture": {
         "file": "",
@@ -3070,7 +3070,7 @@
       "name": "Overview",
       "anchor": "top",
       "start": 0,
-      "height": 1008,
+      "height": 751,
       "background": 3,
       "texture": {
         "file": "",
@@ -3094,7 +3094,7 @@
       "name": "Mechanic",
       "anchor": "top",
       "start": 0,
-      "height": 3382,
+      "height": 2597,
       "background": 3,
       "texture": {
         "file": "",
@@ -3118,7 +3118,7 @@
       "name": "Enemies",
       "anchor": "top",
       "start": 0,
-      "height": 4239,
+      "height": 3397,
       "background": 3,
       "texture": {
         "file": "",
@@ -3142,7 +3142,7 @@
       "name": "Theme",
       "anchor": "top",
       "start": 0,
-      "height": 1600,
+      "height": 1199,
       "background": 3,
       "texture": {
         "file": "",
@@ -3166,7 +3166,7 @@
       "name": "Contribution",
       "anchor": "top",
       "start": 0,
-      "height": 1440,
+      "height": 1160,
       "background": 3,
       "texture": {
         "file": "",
@@ -3190,7 +3190,7 @@
       "name": "Collaboration",
       "anchor": "top",
       "start": 0,
-      "height": 1248,
+      "height": 872,
       "background": 3,
       "texture": {
         "file": "",
@@ -3214,7 +3214,7 @@
       "name": "Reflection",
       "anchor": "top",
       "start": 0,
-      "height": 1132,
+      "height": 901,
       "background": 3,
       "texture": {
         "file": "",
@@ -3238,7 +3238,7 @@
       "name": "Play",
       "anchor": "top",
       "start": 0,
-      "height": 352,
+      "height": 617,
       "background": 4,
       "texture": {
         "file": "",

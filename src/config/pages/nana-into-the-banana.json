@@ -5,7 +5,7 @@
   "showInBar": false,
   "keepWhenOpened": false,
   "canvas": {
-    "height": 16989,
+    "height": 11282,
     "designWidth": 1200,
     "designHeight": 800
   },
@@ -311,7 +311,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 100,
+        "offset": 50.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -644,7 +644,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 50.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -719,7 +719,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 204,
+        "offset": 178.8,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -782,7 +782,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 54.9,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -894,7 +894,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 504,
+        "offset": 335.8,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -955,7 +955,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1861.5,
+        "offset": 1651.4,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -993,7 +993,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1776.5,
+        "offset": 996.2,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -1120,7 +1120,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 54.9,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1232,7 +1232,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 504,
+        "offset": 409.4,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -1396,7 +1396,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 378,
+        "offset": 310.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1536,7 +1536,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 474,
+        "offset": 383.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1639,7 +1639,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 50.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1676,7 +1676,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 282,
+        "offset": 247.2,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1713,7 +1713,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 584.5,
+        "offset": 412.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1750,7 +1750,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 669.5,
+        "offset": 641.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1787,7 +1787,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 584.5,
+        "offset": 528.2,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2178,7 +2178,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 10,
+        "offset": -837.2,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2361,7 +2361,15 @@
       "captionPosition": "below",
       "captionColour": "",
       "captionSize": 14,
-      "radius": 30
+      "radius": 30,
+      "boxColour": 3,
+      "boxRotate": true,
+      "boxNoise": true,
+      "boxDetail": 10,
+      "boxPadding": 10,
+      "boxOffsetX": 0,
+      "boxOffsetY": 0,
+      "boxFromAlpha": false
     },
     {
       "id": "image-nana-into-the-banana-10-5",
@@ -2566,7 +2574,7 @@
       "name": "Hero",
       "anchor": "top",
       "start": 0,
-      "height": 666,
+      "height": 664,
       "background": 2,
       "texture": {
         "file": "",
@@ -2590,7 +2598,7 @@
       "name": "Snapshot",
       "anchor": "top",
       "start": 0,
-      "height": 336,
+      "height": 358,
       "background": 3,
       "texture": {
         "file": "",
@@ -2614,7 +2622,7 @@
       "name": "Overview",
       "anchor": "top",
       "start": 0,
-      "height": 1308,
+      "height": 825,
       "background": 3,
       "texture": {
         "file": "",
@@ -2638,7 +2646,7 @@
       "name": "01. Making Evolution a Gameplay Mechanic",
       "anchor": "top",
       "start": 0,
-      "height": 2866,
+      "height": 2124,
       "background": 3,
       "texture": {
         "file": "",
@@ -2662,7 +2670,7 @@
       "name": "02. Designing Combat and Weapon Progression",
       "anchor": "top",
       "start": 0,
-      "height": 3581,
+      "height": 1924,
       "background": 3,
       "texture": {
         "file": "",
@@ -2686,7 +2694,7 @@
       "name": "03. Designing Enemy Wave Progression",
       "anchor": "top",
       "start": 0,
-      "height": 1360,
+      "height": 707,
       "background": 3,
       "texture": {
         "file": "",
@@ -2710,7 +2718,7 @@
       "name": "04. Approaching the Theme and Target Audience",
       "anchor": "top",
       "start": 0,
-      "height": 1419,
+      "height": 856,
       "background": 3,
       "texture": {
         "file": "",
@@ -2734,7 +2742,7 @@
       "name": "05. My Contribution",
       "anchor": "top",
       "start": 0,
-      "height": 1764,
+      "height": 1264,
       "background": 3,
       "texture": {
         "file": "",
@@ -2758,7 +2766,7 @@
       "name": "06. Collaboration and Production",
       "anchor": "top",
       "start": 0,
-      "height": 1398,
+      "height": 851,
       "background": 3,
       "texture": {
         "file": "",
@@ -2782,7 +2790,7 @@
       "name": "07. Reflection",
       "anchor": "top",
       "start": 0,
-      "height": 1939,
+      "height": 1092,
       "background": 3,
       "texture": {
         "file": "",
@@ -2806,7 +2814,7 @@
       "name": "Play",
       "anchor": "top",
       "start": 0,
-      "height": 352,
+      "height": 617,
       "background": 4,
       "texture": {
         "file": "",
