@@ -5,7 +5,7 @@
   "showInBar": false,
   "keepWhenOpened": false,
   "canvas": {
-    "height": 24474,
+    "height": 15544,
     "designWidth": 1200,
     "designHeight": 800
   },
@@ -305,7 +305,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 100,
+        "offset": 50.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -601,7 +601,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 230,
+        "offset": 300,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -638,7 +638,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 50.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -713,7 +713,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 204,
+        "offset": 178.8,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -776,7 +776,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 54.9,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -851,7 +851,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 408,
+        "offset": 335.8,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -978,7 +978,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 54.9,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1090,7 +1090,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 408,
+        "offset": 335.8,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -1217,7 +1217,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 54.9,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1292,7 +1292,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 408,
+        "offset": 335.8,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -1353,7 +1353,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1840.5,
+        "offset": 1651.4,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1391,7 +1391,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1793,
+        "offset": 996.2,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -1518,7 +1518,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 54.9,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1593,7 +1593,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 408,
+        "offset": 335.8,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -1654,7 +1654,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 2365.5,
+        "offset": 1651.4,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1692,7 +1692,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 2280.5,
+        "offset": 996.2,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -1819,7 +1819,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 54.9,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2021,7 +2021,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 54.9,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2096,7 +2096,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 504,
+        "offset": 409.4,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -2223,7 +2223,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 50.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2260,7 +2260,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 282,
+        "offset": 247.2,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2297,7 +2297,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 772,
+        "offset": 610.7,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2334,7 +2334,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 857,
+        "offset": 723.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2371,7 +2371,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 772,
+        "offset": 525.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2762,7 +2762,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 10,
+        "offset": -1100.2,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2945,7 +2945,15 @@
       "captionPosition": "below",
       "captionColour": "",
       "captionSize": 14,
-      "radius": 30
+      "radius": 30,
+      "boxColour": 3,
+      "boxRotate": true,
+      "boxNoise": true,
+      "boxDetail": 10,
+      "boxPadding": 10,
+      "boxOffsetX": 0,
+      "boxOffsetY": 0,
+      "boxFromAlpha": false
     },
     {
       "id": "image-dontmindme-12-5",
@@ -3150,7 +3158,7 @@
       "name": "Hero",
       "anchor": "top",
       "start": 0,
-      "height": 666,
+      "height": 723,
       "background": 2,
       "texture": {
         "file": "",
@@ -3174,7 +3182,7 @@
       "name": "Snapshot",
       "anchor": "top",
       "start": 0,
-      "height": 336,
+      "height": 423,
       "background": 3,
       "texture": {
         "file": "",
@@ -3198,7 +3206,7 @@
       "name": "Overview",
       "anchor": "top",
       "start": 0,
-      "height": 1066,
+      "height": 721,
       "background": 3,
       "texture": {
         "file": "",
@@ -3222,7 +3230,7 @@
       "name": "01. Reimagining the Mimic",
       "anchor": "top",
       "start": 0,
-      "height": 2098,
+      "height": 1040,
       "background": 3,
       "texture": {
         "file": "",
@@ -3246,7 +3254,7 @@
       "name": "02. The Tongue as a Multi-Tool",
       "anchor": "top",
       "start": 0,
-      "height": 3560,
+      "height": 1490,
       "background": 3,
       "texture": {
         "file": "",
@@ -3270,7 +3278,7 @@
       "name": "03. Stealth Through Deception",
       "anchor": "top",
       "start": 0,
-      "height": 3070,
+      "height": 2199,
       "background": 3,
       "texture": {
         "file": "",
@@ -3294,7 +3302,7 @@
       "name": "04. Designing a Reactive D&D Party",
       "anchor": "top",
       "start": 0,
-      "height": 3970,
+      "height": 2949,
       "background": 3,
       "texture": {
         "file": "",
@@ -3318,7 +3326,7 @@
       "name": "05. Procedural Dungeon Generation",
       "anchor": "top",
       "start": 0,
-      "height": 1723,
+      "height": 1078,
       "background": 3,
       "texture": {
         "file": "",
@@ -3342,7 +3350,7 @@
       "name": "06. UI, Tutorialisation and Visual Feedback",
       "anchor": "top",
       "start": 0,
-      "height": 1856,
+      "height": 1061,
       "background": 3,
       "texture": {
         "file": "",
@@ -3366,7 +3374,7 @@
       "name": "07. My Contribution",
       "anchor": "top",
       "start": 0,
-      "height": 1952,
+      "height": 1375,
       "background": 3,
       "texture": {
         "file": "",
@@ -3390,7 +3398,7 @@
       "name": "08. Collaboration and Production",
       "anchor": "top",
       "start": 0,
-      "height": 1698,
+      "height": 851,
       "background": 3,
       "texture": {
         "file": "",
@@ -3414,7 +3422,7 @@
       "name": "09. Reflection",
       "anchor": "top",
       "start": 0,
-      "height": 2127,
+      "height": 1017,
       "background": 3,
       "texture": {
         "file": "",
@@ -3438,7 +3446,7 @@
       "name": "Play",
       "anchor": "top",
       "start": 0,
-      "height": 352,
+      "height": 617,
       "background": 4,
       "texture": {
         "file": "",
