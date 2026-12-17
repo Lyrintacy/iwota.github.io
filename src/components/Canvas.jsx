@@ -339,12 +339,14 @@ function RoughBox({ item, children }) {
   const hull = useAlphaOutline(fromAlpha ? mediaUrl(item) : "", detail);
   let pts = fromAlpha ? hull : roughPoints(detail, seed, !!item.boxNoise);
   if (fromAlpha && pts && item.boxNoise) pts = jitterPoints(pts, seed);
-  const P = `calc(${Number(item.boxPadding) || 0} * var(--u, 1px))`;
-  const OX = `calc(${Number(item.boxOffsetX) || 0} * var(--u, 1px))`;
-  const OY = `calc(${Number(item.boxOffsetY) || 0} * var(--u, 1px))`;
-  // A point at (x, y) % of the picture sits at P + (100% - 2P) * x in the padded shape.
+  // Signed offsets per axis: positive pushes the outline out from the picture, negative pulls it in.
+  const ox = item.boxOffsetX ?? item.boxPadding ?? 0;
+  const oy = item.boxOffsetY ?? item.boxPadding ?? 0;
+  const PX = `calc(${Number(ox) || 0} * var(--u, 1px))`;
+  const PY = `calc(${Number(oy) || 0} * var(--u, 1px))`;
+  // A point at (x, y) % of the picture sits at P + (100% - 2P) * x in the scaled shape.
   const toCss = (x, y) =>
-    `calc(${P} + (100% - 2 * ${P}) * ${(x / 100).toFixed(4)}) calc(${P} + (100% - 2 * ${P}) * ${(y / 100).toFixed(4)})`;
+    `calc(${PX} + (100% - 2 * ${PX}) * ${(x / 100).toFixed(4)}) calc(${PY} + (100% - 2 * ${PY}) * ${(y / 100).toFixed(4)})`;
   const clip = pts ? `polygon(${pts.map(([x, y]) => toCss(x, y)).join(", ")})` : undefined;
   return (
     <>
@@ -354,10 +356,10 @@ function RoughBox({ item, children }) {
           className={item.boxRotate ? name : undefined}
           style={{
             position: "absolute",
-            top: `calc(-1 * ${P} + ${OY})`,
-            bottom: `calc(-1 * ${P} - ${OY})`,
-            left: `calc(-1 * ${P} + ${OX})`,
-            right: `calc(-1 * ${P} - ${OX})`,
+            top: `calc(-1 * ${PY})`,
+            bottom: `calc(-1 * ${PY})`,
+            left: `calc(-1 * ${PX})`,
+            right: `calc(-1 * ${PX})`,
             zIndex: -1,
             background: `var(--color-${Number(item.boxColour)})`,
             clipPath: clip,

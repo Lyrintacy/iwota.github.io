@@ -2717,13 +2717,6 @@ export function Editor({
                     options={[["0", "No box"], ...paletteOptions(site)]}
                     onChange={(n) => patch({ boxColour: Number(n) })}
                   />
-                  {Number(itemView.boxColour) > 0 && (
-                    <NumberField
-                      label="Offset from the picture (px)"
-                      value={itemView.boxPadding ?? 0}
-                      onChange={(boxPadding) => patch({ boxPadding: Math.max(0, boxPadding) })}
-                    />
-                  )}
                   {Number(itemView.boxColour) > 0 && (item.type === "image" || item.type === "gif") && (
                     <>
                       <NumberField
@@ -2732,13 +2725,13 @@ export function Editor({
                         onChange={(boxDetail) => patch({ boxDetail: Math.min(40, Math.max(4, Math.round(boxDetail))) })}
                       />
                       <NumberField
-                        label="Offset left / right (px, moves the outline)"
-                        value={itemView.boxOffsetX ?? 0}
+                        label="Width offset (px: + bigger than the picture, - smaller)"
+                        value={itemView.boxOffsetX ?? itemView.boxPadding ?? 0}
                         onChange={(boxOffsetX) => patch({ boxOffsetX })}
                       />
                       <NumberField
-                        label="Offset up / down (px, moves the outline)"
-                        value={itemView.boxOffsetY ?? 0}
+                        label="Height offset (px: + taller than the picture, - shorter)"
+                        value={itemView.boxOffsetY ?? itemView.boxPadding ?? 0}
                         onChange={(boxOffsetY) => patch({ boxOffsetY })}
                       />
                       <Check
