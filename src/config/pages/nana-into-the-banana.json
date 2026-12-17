@@ -160,7 +160,7 @@
       "color": 1,
       "id": "text-nana-into-the-banana-0-3",
       "size": 25,
-      "text": "{box2-4:**Futuregames GP2 — 1st Place**}"
+      "text": "{box2-4:**Futuregames GP2 - 1st Place**}"
     },
     {
       "id": "image-nana-into-the-banana-0-4",
@@ -628,7 +628,7 @@
       "color": 2,
       "id": "text-nana-into-the-banana-1-10",
       "size": 20,
-      "text": "{box4-5:My role: Product Owner & Lead Designer}"
+      "text": "{box4-5:My role: Product Owner / Lead Designer}"
     },
     {
       "type": "text",
@@ -702,7 +702,7 @@
       "color": "5",
       "id": "text-nana-into-the-banana-2-2",
       "size": 23,
-      "text": "***Nana: Into the Banana* is a fast-paced survivors-like game set on a tropical island inhabited by hostile monkeys.** Players defeat enemies, collect experience and gradually evolve their character, progressing from an ordinary girl towards her ultimate form: a banana.\n\nThe project was developed as part of an assignment to create a mobile game around the theme of Evolution.\n\n**I proposed a deliberately absurd concept centred around a female protagonist gradually transforming into a banana.** Rather than treating evolution as a purely visual transformation, I wanted it to influence the way players interact with the game, particularly through movement, combat and character progression.\n\nWe ultimately decided on a survivors-like structure, where players start relatively weak and develop into a more capable character, unlocking new possibilities for traversing the environment and dealing with increasingly demanding enemy encounters."
+      "text": "*Nana: Into the Banana* is a fast-paced mobile survivors-like game set on an island inhabited by hostile monkeys. Players survive enemy waves, collect experience and listen to a cursed radio to evolve, moving towards the character's ultimate form: a banana.\n\nWe were asked to make a game about Evolution. I proposed an intentionally absurd idea about a girl gradually transforming into a banana. The challenge was making that transformation affect more than the character's appearance. We wanted **progression** to change how the player moves, fights and approaches the island."
     },
     {
       "id": "image-nana-into-the-banana-2-3",
@@ -803,7 +803,7 @@
       "color": "5",
       "id": "text-nana-into-the-banana-3-1",
       "size": 64,
-      "text": "01. \nMaking Evolution a Gameplay Mechanic"
+      "text": "01.  \nMaking Evolution a Gameplay System"
     },
     {
       "type": "text",
@@ -840,7 +840,7 @@
       "color": "5",
       "id": "text-nana-into-the-banana-3-2",
       "size": 25,
-      "text": "From physical transformation to changing player capabilities"
+      "text": "Connecting physical transformation with player progression"
     },
     {
       "type": "text",
@@ -877,7 +877,7 @@
       "color": "5",
       "id": "text-nana-into-the-banana-3-3",
       "size": 25,
-      "text": "One of my main responsibilities was designing the character controller and its progression.\n\n**Our approach was to make evolution affect more than the character's appearance or numerical strength.** Each transformation was intended to make the player more capable of navigating the environment, introducing greater mobility and additional means of traversal.\n\nThe player starts relatively slow and vulnerable, gradually developing into a more mobile character that can navigate the island and evade threats more effectively.\n\n**This creates a direct connection between the protagonist's physical evolution and the gameplay experience.** As the character transforms, the player's relationship with the environment changes alongside it.\n\nRather than simply becoming stronger against enemies, the character gains more opportunities to control encounters through movement and positioning."
+      "text": "I designed the **character controller** and its progression. The starting character is relatively slow and vulnerable. As the player evolves, they become more mobile and gain more ways to traverse the environment, making it easier to reach different areas and avoid danger."
     },
     {
       "id": "image-nana-into-the-banana-3-4",
@@ -950,43 +950,6 @@
         "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 580,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 1776.5,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "font": "font-5",
-      "level": "h3",
-      "align": "left",
-      "color": "5",
-      "id": "text-nana-into-the-banana-3-5",
-      "size": 25,
-      "text": "Making evolution an objective rather than an automatic reward"
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-nana-into-the-banana-3",
-      "h": {
-        "anchor": "center",
-        "offset": -440,
-        "offsetEnd": 0,
-        "unit": "px",
         "size": 560,
         "sizeUnit": "px"
       },
@@ -1013,7 +976,7 @@
       "color": "5",
       "id": "text-nana-into-the-banana-3-6",
       "size": 25,
-      "text": "The game's progression loop also makes the act of evolving an active part of survival.\n\n**Defeating enemies grants experience, but the cursed radio is part of the process through which the protagonist ascends and evolves.** This gives the transformation a connection to the world and to the player's moment-to-moment survival rather than making it solely a numerical level-up.\n\nThe player is encouraged to pursue evolution while continuing to deal with the hostile island and its inhabitants.\n\nThe more capable the player becomes, the more opportunities they gain to navigate dangerous situations and pursue further progression."
+      "text": "This gave evolution a direct gameplay purpose. The character's physical transformation was tied to changes in the player's capabilities, rather than being only a visual reward or a numerical increase in strength.\n\nThe player also has to engage with the cursed radio to ascend and evolve. This makes **progression** part of the run itself, rather than something that happens only in the background while collecting experience."
     },
     {
       "id": "image-nana-into-the-banana-3-7",
@@ -1178,7 +1141,7 @@
       "color": "5",
       "id": "text-nana-into-the-banana-4-1",
       "size": 64,
-      "text": "02. \nDesigning Combat and Weapon Progression"
+      "text": "02.  \nDesigning Combat and Weapon Progression"
     },
     {
       "type": "text",
@@ -1215,7 +1178,7 @@
       "color": "5",
       "id": "text-nana-into-the-banana-4-2",
       "size": 25,
-      "text": "Finding a balance between passive offence and active movement"
+      "text": "Building a focused combat kit"
     },
     {
       "type": "text",
@@ -1252,7 +1215,7 @@
       "color": "5",
       "id": "text-nana-into-the-banana-4-3",
       "size": 25,
-      "text": "**During the initial combat design, we explored several different weapon concepts.** Two of the main candidates were a boomerang and a bomb.\n\nBoth offered interesting but fundamentally different gameplay opportunities.\n\nThe boomerang was a relatively straightforward ranged weapon that suited the survivors-like genre, allowing the character to damage enemies while focusing on movement and avoiding danger.\n\n**The bomb, on the other hand, reinforced the game's emphasis on movement.** Its use encouraged players to approach enemies, time their actions and jump away from danger, turning traversal into an important part of combat.\n\nRather than choosing one concept over the other, I proposed combining both into a more focused combat kit.\n\n**Considering the project's scope, I wanted to avoid introducing a large collection of separate weapons acquired in the traditional survivors-like fashion.** Instead, we could establish a starting kit built around a few complementary tools and develop them through a skill-tree progression system, with separate upgrade paths focusing on each.\n\nThe resulting combat kit consisted of three offensive elements:\n\n**Boomerang — Passive ranged offence**\n\nA passive tool that provides consistent ranged damage while the player focuses on movement and positioning.\n\n**Bomb — Active combat and positioning**\n\nAn active tool that encourages deliberate positioning and timing, reinforcing the importance of movement by requiring players to engage with enemies more directly.\n\n**Splats — Movement-based offence**\n\nA third offensive element based on the splats the character leaves behind while moving, adding another way for the player to interact with pursuing enemies.\n\n**Together, these tools create different relationships between movement and combat.** The boomerang allows players to maintain offensive pressure while navigating the environment, the bomb rewards more deliberate engagements, and splats make the player's movement path another part of their offensive potential.\n\nThe skill-tree approach allowed us to expand these tools through progression without unnecessarily increasing the number of independent weapons."
+      "text": "During early design, we considered several weapon ideas, particularly a boomerang and a bomb. The boomerang offered passive ranged damage while the player focused on movement. The bomb was more active and encouraged players to approach enemies, time their actions and move away from danger.\n\nRather than expanding the game with a large number of separate weapons, I proposed combining these ideas into a focused starting kit and developing them through specialised skill-tree paths. This gave us room to build on a smaller number of tools while keeping the scope manageable.\n\nThe final kit included three offensive tools:\n\n**Boomerang** - A passive ranged tool that attacks while the player focuses on movement and positioning.\n\n**Bomb** - An active tool that rewards timing and deliberate positioning around enemies.\n\n**Splats** - A damaging trail left behind as the player moves, making their movement path part of their offence.\n\nThe three tools approach combat from different angles. The boomerang provides pressure at a distance, the bomb asks for more deliberate engagement, and splats turn traversal into another way to damage enemies."
     },
     {
       "id": "image-nana-into-the-banana-4-4",
@@ -1417,7 +1380,7 @@
       "color": "5",
       "id": "text-nana-into-the-banana-5-1",
       "size": 64,
-      "text": "03. \nDesigning Enemy Wave Progression"
+      "text": "03.  \nEnemy Wave Progression"
     },
     {
       "type": "text",
@@ -1454,7 +1417,7 @@
       "color": "5",
       "id": "text-nana-into-the-banana-5-2",
       "size": 25,
-      "text": "Alongside the character controller and combat systems, I designed the enemy wave progression system.\n\nI created a time-based framework that allowed me to control enemy output and enemy types throughout a run.\n\nThis gave us direct control over how the enemy composition developed over time, allowing us to shape the pressure placed on the player as they progressed.\n\n**The system was particularly important for supporting the game's progression structure.** As the character becomes more capable through evolution, the encounters need to continue challenging the player and encouraging them to use their growing arsenal and mobility.\n\nRather than treating enemy spawning as a single constant stream, the time-based approach provided a way to author how the experience developed throughout a run."
+      "text": "I created a time-based **enemy wave** system that controls enemy output and the types of enemies appearing during a run. This gave us a way to shape how pressure develops over time and support the player's growing capabilities with changing encounters.\n\nThe system was designed to be adjustable, so enemy composition and volume could be tuned across the run rather than relying on one constant stream of enemies."
     },
     {
       "id": "image-nana-into-the-banana-5-3",
@@ -1557,7 +1520,7 @@
       "color": "5",
       "id": "text-nana-into-the-banana-6-1",
       "size": 64,
-      "text": "04. \nApproaching the Theme and Target Audience"
+      "text": "04.  \nTheme and Target Audience"
     },
     {
       "type": "text",
@@ -1594,7 +1557,7 @@
       "color": "5",
       "id": "text-nana-into-the-banana-6-2",
       "size": 25,
-      "text": "Our interpretation of Evolution was deliberately literal and absurd: an anime-inspired female protagonist gradually transforming into what could arguably be considered an inferior lifeform — a banana.\n\n**We wanted to embrace the ridiculousness of the concept rather than approach the theme too seriously.** The contrast between the protagonist's increasingly capable gameplay and her progressively more questionable physical transformation became an important part of the project's identity.\n\n**The target audience also influenced our choice of genre and overall direction.** We decided on a high-mobility survivors-like experience, built around accessible controls, constant movement and increasingly chaotic encounters.\n\nThe humour helped give the project a distinctive identity and contributed to making the overall experience feel light-hearted despite its demanding survival gameplay."
+      "text": "We took a deliberately literal and absurd approach to Evolution: an anime-inspired girl gradually becoming a banana. The humour gave the game a clear identity and helped make the concept memorable.\n\nThe mobile format and target audience also influenced our choice of a high-mobility survivors-like structure, built around accessible controls, constant movement and increasingly chaotic encounters. The joke was in the transformation, but the **progression** still needed to give players meaningful changes to how they played."
     },
     {
       "id": "image-nana-into-the-banana-6-3",
@@ -1697,7 +1660,7 @@
       "color": "5",
       "id": "text-nana-into-the-banana-7-1",
       "size": 64,
-      "text": "05. \nMy Contribution"
+      "text": "05.  \nMy Contribution"
     },
     {
       "type": "text",
@@ -1734,7 +1697,7 @@
       "color": "5",
       "id": "text-nana-into-the-banana-7-2",
       "size": 25,
-      "text": "I was the Lead Designer and Product Owner of the project, working with the other designers and disciplines to establish the gameplay direction and maintain the cohesion of the experience.\nMy individual responsibilities covered gameplay systems, combat progression, technical art and production coordination."
+      "text": "I was the Product Owner and Lead Designer, working with the team to shape the gameplay direction and keep the different features consistent."
     },
     {
       "type": "text",
@@ -1808,7 +1771,7 @@
       "color": "5",
       "id": "text-nana-into-the-banana-7-4",
       "size": 25,
-      "text": "• Designed the character controller and its progression.\n• Developed the combat progression direction, consolidating the boomerang and bomb concepts into a focused starting kit.\n• Designed the weapon progression approach and skill-tree direction.\n• Created the time-based enemy wave progression system, controlling enemy output and types throughout a run.\n• Collaborated with the other designers during the development of the game's core mechanics and features."
+      "text": "- Designed the **character controller** and its progression.\n- Developed the combat progression direction and focused weapon kit.\n- Created the time-based enemy wave progression system."
     },
     {
       "type": "text",
@@ -1882,44 +1845,7 @@
       "color": "5",
       "id": "text-nana-into-the-banana-7-6",
       "size": 25,
-      "text": "• Created all visual effects in the game.\n• Worked on post-processing and materials to maintain visual cohesion.\n• Integrated programming work into the project, merging different GitHub branches and resolving version-control conflicts."
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-nana-into-the-banana-7",
-      "h": {
-        "anchor": "center",
-        "offset": 357,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 325,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 584.5,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": -1,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "font": "font-5",
-      "level": "h3",
-      "align": "left",
-      "color": "5",
-      "id": "text-nana-into-the-banana-7-7",
-      "size": 25,
-      "text": "Leadership and Collaboration"
+      "text": "- Created all **VFX** in the game.\n- Worked on post-processing and materials.\n- Merged programming branches in GitHub and resolved integration conflicts."
     },
     {
       "type": "text",
@@ -1956,7 +1882,7 @@
       "color": "5",
       "id": "text-nana-into-the-banana-7-8",
       "size": 25,
-      "text": "• Took responsibility for maintaining the overall gameplay direction and design cohesion.\n• Worked closely with programmers to communicate design requirements, identify bugs and coordinate fixes.\n• Collaborated with artists to maintain the quality and consistency between the visual direction and its implementation.\n• Discussed and refined design ideas with the other designers during early development, finding compromises and developing the strongest concepts.\n• Distributed and reviewed tasks through individual communication and daily stand-ups."
+      "text": "**Team Collaboration** - Discussed and refined design ideas with the other designers.\n- Worked with programmers on bugs, fixes and implementation details.\n- Collaborated with artists to keep the visual direction consistent with the in-game result.\n- Reviewed progress and priorities through individual discussions and daily stand-ups."
     },
     {
       "id": "image-nana-into-the-banana-7-9",
@@ -2059,7 +1985,7 @@
       "color": "5",
       "id": "text-nana-into-the-banana-8-1",
       "size": 64,
-      "text": "06. \nCollaboration and Production"
+      "text": "06.  \nCollaboration and Production"
     },
     {
       "type": "text",
@@ -2096,7 +2022,7 @@
       "color": "5",
       "id": "text-nana-into-the-banana-8-2",
       "size": 25,
-      "text": "During the early stages of development, the design team worked closely together to explore different ideas, identify weaknesses and improve individual concepts.\n\nRather than immediately committing to the first solution, we regularly discussed alternative approaches and tried to find compromises that would best serve the overall experience.\n\nAs development progressed, communication became more focused on task distribution, individual discussions and reviewing completed work.\n\nI worked particularly closely with programmers, communicating desired changes, pointing out bugs and helping ensure that implemented features remained consistent with the intended design.\n\nI also collaborated with artists to maintain the visual quality and integrity of the project, while taking responsibility for merging programming branches in GitHub and resolving conflicts during integration."
+      "text": "During the early stages, the design team discussed different ideas, challenged their weaker points and worked towards solutions that suited the game. As development moved forward, communication became more focused on task distribution, reviewing work and resolving implementation issues.\n\nI worked closely with programmers to identify bugs and communicate required changes. I also handled GitHub branch merges and conflicts, which made integration part of my day-to-day responsibilities. With the artists, I focused on keeping the visual quality and the in-engine result consistent."
     },
     {
       "id": "image-nana-into-the-banana-8-3",
@@ -2199,7 +2125,7 @@
       "color": "5",
       "id": "text-nana-into-the-banana-9-1",
       "size": 64,
-      "text": "07. \nReflection"
+      "text": "07.  \nReflection"
     },
     {
       "type": "text",
@@ -2236,7 +2162,7 @@
       "color": "5",
       "id": "text-nana-into-the-banana-9-2",
       "size": 25,
-      "text": "Looking back, I am particularly happy with how we interpreted the Evolution theme.\n\n\n\nThe deliberately absurd transformation from an anime-inspired girl into a banana gave the project a distinctive identity, while the survivors-like structure allowed us to translate the theme into meaningful gameplay progression.\n\n\n\n**One of the most valuable aspects of the project was balancing the scope of the combat system.** Rather than introducing numerous independent weapons, we focused on a smaller number of complementary tools that could be developed through progression.\n\n\n\nThis allowed us to create more depth within a limited production timeframe, while maintaining a clear relationship between movement and combat.\n\n\n\nThe project also gave me valuable experience in leading a multidisciplinary team, coordinating technical implementation and maintaining cohesion between gameplay systems, visual effects and the overall direction.\n\n\n\nWe successfully delivered the project and achieved first place in Futuregames GP2.\n\n\n\n"
+      "text": "The strongest design decision was to build combat depth from a small set of complementary tools instead of expanding the weapon list. Within a four-week project, this gave us more room to develop the identity of each tool and connect it to progression without adding too many separate systems.\n\nIt also made the relationship between movement and combat more important. The player could attack while moving, choose when to engage more directly, or use their path to damage enemies.\n\nIf I revisited the project, I would map out the movement and weapon upgrade paths earlier and test how each upgrade changes the decisions players make during a run. That would help keep the different forms of evolution connected to the same core experience.\n\n**PLAY NANA: INTO THE BANANA**\n\n[Futuregames - Nana: Into the Banana on itch.io](https://futuregames.itch.io/nanaintothebanana)"
     },
     {
       "type": "text",
@@ -2310,7 +2236,7 @@
       "color": "5",
       "id": "text-nana-into-the-banana-10-2",
       "size": 30,
-      "text": "[Play NANA: INTO THE BANANA on itch.io](https://futuregames.itch.io/nanaintothebanana)"
+      "text": "[Play Nana: Into the Banana on itch.io](https://futuregames.itch.io/nanaintothebanana)"
     },
     {
       "id": "button-nana-into-the-banana-10-3",

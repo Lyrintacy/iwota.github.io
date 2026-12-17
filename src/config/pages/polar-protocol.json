@@ -117,7 +117,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "{box2-4:Recontextualising a classic arcade mechanic into a multidirectional top-down experience.}",
+      "text": "{box2-4:Recontextualising a classic arcade mechanic for a multidirectional top-down experience.}",
       "font": "font",
       "level": "h3",
       "align": "left",
@@ -154,7 +154,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "{box2-4:**Futuregames GP1 — 3rd Place**}",
+      "text": "{box2-4:**Futuregames GP1 - 3rd Place**}",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -623,7 +623,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "{box4-1:My role: Product Owner & Lead Designer}",
+      "text": "{box4-1:My role: Product Owner / Game Designer}",
       "font": "font",
       "level": "p",
       "align": "right",
@@ -697,7 +697,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "*The Polar Protocol* is a fast-paced top-down arcade shooter in which players freeze enemies into large snowballs before launching them into other enemies, creating chain reactions and maximising their score.\n\n**Across seven handcrafted levels, players face increasingly challenging encounters, requiring them to make effective use of the game's central mechanic.** Special enemies further reinforce this by introducing opponents that can only be defeated through snowball attacks.\n\n**The project was inspired by *Snow Bros.*, particularly its central mechanic of transforming enemies into snowballs and using those snowballs as weapons.** My goal was to recontextualise this familiar mechanic into a top-down environment, expanding its possibilities while preserving the simplicity and immediate appeal of an arcade game.",
+      "text": "*The Polar Protocol* is a top-down arcade shooter inspired by *Snow Bros.* Players freeze enemies into snowballs, then launch them into other enemies to create **chain reactions** and build their score. Across seven handcrafted levels, special enemies also challenge players to make use of the snowball mechanic rather than relying on regular projectiles.\n\nThe main design challenge was adapting a familiar arcade mechanic to a different perspective without losing its simplicity. I wanted the top-down format to offer more freedom while keeping positioning, timing and execution important.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -798,7 +798,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "01. \nRecontextualising the Core Mechanic",
+      "text": "01.  \nRecontextualising the Core Mechanic",
       "font": "font-5",
       "level": "h2",
       "align": "left",
@@ -835,7 +835,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "From restricted directions to multidirectional control",
+      "text": "From two directions to multidirectional control",
       "font": "font-5",
       "level": "h3",
       "align": "left",
@@ -872,7 +872,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "The central design challenge was adapting a mechanic originally built around a limited number of pushing directions into a top-down environment.\n\nIn **Snow Bros**., players have two options when pushing a snowball: left or right. Moving the mechanic into a top-down perspective introduced significantly more possible angles, giving players greater freedom to determine where they launch a snowball and how many enemies they can hit with it.\n\nHowever, this additional freedom introduced a new problem.\n\n**The positioning of an enemy at the moment it became a snowball now had a much greater impact on the player's available opportunities.** Depending on where an enemy was frozen, the resulting snowball could have very little potential for a successful chain reaction.\n\nThis created a dependency on enemy positioning that could make the experience unnecessarily frustrating.\n\nTo address this, I introduced the ability to reposition a formed snowball before launching it.\n\n**Rather than being restricted by the original position of an enemy, players can adjust the snowball and choose a more favourable launch direction.** This preserves the importance of positioning while giving players greater control over how they approach each encounter.\n\nThe result is a mechanic that retains its original simplicity but offers substantially more flexibility and room for mastery.",
+      "text": "In *Snow Bros.*, players push snowballs left or right. Moving the mechanic into a top-down environment opened up more launch angles and gave players greater control over where a snowball could travel.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -971,7 +971,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Rewarding players for maximising their snowballs",
+      "text": "Making each snowball count",
       "font": "font-5",
       "level": "h3",
       "align": "left",
@@ -1008,7 +1008,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "The snowball mechanic was designed around encouraging players to hit as many enemies as possible with a single snowball.\n\nWhen a snowball collides with an enemy, it eliminates them instantly and continues rolling, allowing the player to create increasingly large chain reactions.\n\nEach additional enemy hit by the same snowball increases the score reward exponentially.\n\n**This creates a natural risk-reward opportunity.** Rather than immediately launching a snowball into the nearest target, players are encouraged to consider their surroundings, positioning and possible trajectories before committing.\n\n**A successful launch becomes more than just a way to eliminate enemies.** It becomes an opportunity to maximise a score multiplier through careful positioning and execution.\n\nThis gives a relatively simple mechanic a rewarding skill ceiling, encouraging players to improve their understanding of angles, enemy placement and chain reactions.",
+      "text": "That freedom also made the snowball's starting position more important. An enemy frozen in an awkward spot could leave the player with few useful launch options. To reduce that frustration, we added the ability to reposition a formed snowball before launching it. Players can adjust their setup and choose a better angle without removing positioning from the challenge.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -1087,43 +1087,6 @@
         "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 1060,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 2864,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "Making snowballs essential to progression",
-      "font": "font-5",
-      "level": "h3",
-      "align": "left",
-      "color": 2,
-      "id": "text-polar-protocol-3-10",
-      "size": 25
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-polar-protocol-3",
-      "h": {
-        "anchor": "center",
-        "offset": 0,
-        "offsetEnd": 0,
-        "unit": "px",
         "size": 1000,
         "sizeUnit": "px"
       },
@@ -1144,7 +1107,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "I also introduced special enemy types that are immune to the player's regular projectiles and can only be damaged through contact with large snowballs.\n\nThis makes the central mechanic an essential part of progression rather than an optional way to achieve higher scores.\n\nPlayers must actively create, reposition and utilise snowballs to overcome these encounters, reinforcing the importance of the mechanic throughout the game.",
+      "text": "When a snowball hits an enemy, it absorbs and instantly eliminates them before continuing to roll. Each additional enemy hit by the same snowball increases the score reward exponentially.\n\nThis encourages players to look beyond the nearest target and consider the whole arena before launching. A good setup can turn one snowball into a much larger reward, giving the simple mechanic room for mastery.\n\n**Making the mechanic matter** I introduced special enemies that are immune to regular projectiles and can only be damaged by large snowballs. This makes the central mechanic part of progression, not just an optional way to earn more points. Players need to create and use snowballs to deal with these threats.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -1181,7 +1144,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "02. \nDesigning Encounters Around the Mechanic",
+      "text": "02.  \nDesigning Encounters Around the Mechanic",
       "font": "font-5",
       "level": "h2",
       "align": "left",
@@ -1218,7 +1181,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Alongside the central mechanic, I designed four enemy behaviours intended to introduce different types of pressure and influence how players move around the arena.\n\nRather than simply increasing enemy health or damage, I wanted each archetype to challenge the player's positioning and decision-making in a different way.",
+      "text": "I designed four enemy behaviours to create different kinds of pressure and influence how players move around the arena. Each one challenges positioning in a different way.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -1355,7 +1318,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "A stationary enemy that fires projectiles at the player when they enter its range.\n\n**Its purpose is to create ranged pressure and discourage players from remaining in one position for too long.** While individually predictable, Shooters can become particularly dangerous when combined with other enemies that restrict the player's movement.",
+      "text": "A stationary enemy that fires at the player when they enter its range. It discourages players from staying in one position, especially when other enemies are closing in.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -1492,7 +1455,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "An enemy that continuously chases the player and performs a burst attack whenever the player enters its attack range.\n\nThe attack operates on a cooldown, giving it a recurring rhythm that players can learn and anticipate.\n\nUnlike the stationary Shooter, the Bouncer actively follows the player, making it more difficult to maintain a favourable position or prepare a snowball launch without considering incoming threats.",
+      "text": "A pursuing enemy that chases the player and performs a burst attack when they enter its range. The attack has a cooldown, giving players a rhythm they can learn and anticipate.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -1592,7 +1555,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "King - High-commitment directional attacks",
+      "text": "King - Directional commitment",
       "font": "font-5",
       "level": "h3",
       "align": "left",
@@ -1629,7 +1592,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "A large special enemy that looks towards the player's position before performing a dash, potentially overshooting its target and creating delayed damaging explosions.\n\n**The King demands attention and deliberate movement.** Its attacks require players to commit to escaping in a particular direction in time, or use the surrounding walls to position themselves outside its possible dash trajectory.\n\nAn additional challenge comes from its ability to initiate a dash while the player is outside its vision, making it important to remain aware of the enemy even when it is not directly engaging the player.\n\nRather than simply running away, players are encouraged to understand the enemy's behaviour and use the environment to their advantage.",
+      "text": "A large special enemy that looks towards the player's position before dashing. It can overshoot its target and create delayed damaging explosions. The dash can begin even when the player is outside its vision, so players need to stay aware of its position.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -1714,43 +1677,6 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 2496,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 2,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "Queen - Area denial and spatial pressure",
-      "font": "font-5",
-      "level": "h3",
-      "align": "left",
-      "color": 2,
-      "id": "text-polar-protocol-4-17",
-      "size": 25
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-polar-protocol-4",
-      "h": {
-        "anchor": "center",
-        "offset": 368,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 504,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
         "offset": 2579,
         "offsetEnd": 0,
         "unit": "px",
@@ -1766,49 +1692,12 @@
         "on": false,
         "axis": "x"
       },
-      "text": "**A special enemy that launches projectiles which, after a delay, fall onto randomly selected positions around the player.** Their placement is governed by a Poisson distribution.\n\nThe Queen creates constant pressure over a wider area, restricting the player's available space and sometimes forcing them to take particular routes through the arena.\n\nThis can also make the player more vulnerable to other enemies by limiting their ability to freely reposition.",
+      "text": "The attack asks players to commit to an escape direction or use the walls to get outside its trajectory. The environment becomes part of the response, rather than simply a space to run through.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": 2,
       "id": "text-polar-protocol-4-18",
-      "size": 25
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-polar-protocol-4",
-      "h": {
-        "anchor": "center",
-        "offset": 0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 1060,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 3552,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "Creating complementary enemy pressures",
-      "font": "font-5",
-      "level": "h3",
-      "align": "left",
-      "color": 2,
-      "id": "text-polar-protocol-4-19",
       "size": 25
     },
     {
@@ -1840,7 +1729,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "These enemy archetypes introduce different challenges that become more interesting when combined.\n\nThe Shooter pressures players from a distance, the Bouncer forces them to keep moving, the King demands deliberate reactions to powerful attacks, and the Queen restricts the available space.\n\nTogether, they create encounters in which players must balance dodging, positioning and the deliberate use of snowballs.\n\nThe intention is to make the central mechanic relevant even when the player is dealing with threats that do not directly interact with it.",
+      "text": "**Queen - Area denial** A special enemy that launches projectiles which fall, after a delay, at randomly selected positions around the player. Their placement uses a Poisson distribution.\n\nThe Queen restricts available space and can force players to take particular routes through the arena. This also makes it harder to avoid other enemies, as the player has fewer options for repositioning.\n\n**Combining enemy pressures** The Shooter pressures from a distance, the Bouncer keeps the player moving, the King demands a committed response, and the Queen limits safe space. Together, they make players balance dodging and positioning with creating and using snowballs.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -1877,7 +1766,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "03. \nApproaching the Theme and Target Audience",
+      "text": "03.  \nTheme and Target Audience",
       "font": "font-5",
       "level": "h2",
       "align": "left",
@@ -1914,7 +1803,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Our initial approach was to explore various arcade games and identify a simple, recognisable gameplay loop that could be developed into an enjoyable experience.\n\n**Rather than starting with a literal interpretation of the Saving the World theme, we first established the core gameplay concept and its arcade identity.** Once the mechanic and direction were established, we incorporated the theme into the project.\n\n**We also had a defined target audience of players aged 12 and above.** This influenced our approach to accessibility, particularly the decision to build the experience around a mechanic that is easy to understand and immediately enjoyable, while still offering opportunities for players to improve their execution and maximise their scores.\n\n**When working with the concept artist, I also helped establish the visual direction for the protagonist.** We aimed for a cute, eye-catching character with a distinguishable silhouette, drawing inspiration from *Mega Man* and *Snow Bros.*",
+      "text": "We first explored arcade games and looked for a simple loop that would be easy to understand and enjoyable to repeat. Rather than building the game around a literal interpretation of the Saving the World theme, we established the arcade concept first and incorporated the theme into the setting afterwards.\n\nOur target audience was players aged 12 and above. This supported the decision to keep the central mechanic easy to pick up while leaving room to improve through better positioning and larger **chain reactions**.\n\nI also worked with the concept artist on the protagonist's direction. We aimed for a cute, eye-catching character with a clear silhouette, taking inspiration from *Mega Man* and *Snow Bros.*",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -2014,7 +1903,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "04. \nMy Contribution",
+      "text": "04.  \nMy Contribution",
       "font": "font-5",
       "level": "h2",
       "align": "left",
@@ -2051,7 +1940,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "**I was responsible for establishing the original game concept, core gameplay mechanic and overall gameplay loop.** Following the team's decision to pursue my pitch, I also took on the Product Owner role, helping maintain the project's overall direction and cohesiveness.\nMy contributions covered several areas of development.",
+      "text": "I developed the original pitch, core gameplay mechanic and overall game loop. After the team chose the concept, I took on the Product Owner role and helped keep the project aligned with that direction.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -2125,7 +2014,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "• Developed the original pitch and core gameplay concept.\n• Designed the central snowball mechanic and its gameplay loop.\n• Designed the behaviours of all four enemy types, including their attack patterns and intended interactions with the player.\n• Designed the final level and ending.",
+      "text": "- Developed the original pitch and core gameplay loop.\n- Designed the snowball mechanic and all four enemy behaviours.\n- Designed the final level and ending.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -2162,7 +2051,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Implementation and Quality Assurance",
+      "text": "Implementation and QA",
       "font": "font-5",
       "level": "h3",
       "align": "left",
@@ -2199,49 +2088,12 @@
         "on": false,
         "axis": "x"
       },
-      "text": "• Implemented and refined gameplay VFX.\n• Tuned gameplay parameters, collisions and hitboxes.\n• Performed general quality assurance, reviewing the overall experience and identifying issues that needed attention.\n• Reviewed art, animations and selected UI elements to help maintain consistency with the intended direction.",
+      "text": "- Implemented and refined gameplay **VFX**.\n- Tuned gameplay parameters, collisions and hitboxes.\n- Performed general QA and reviewed art, animations and selected UI elements for consistency.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": 2,
       "id": "text-polar-protocol-6-6",
-      "size": 25
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-polar-protocol-6",
-      "h": {
-        "anchor": "center",
-        "offset": 357.33333333333326,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 325.3333333333333,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 650,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": -1,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "Team Coordination and Product Ownership",
-      "font": "font-5",
-      "level": "h3",
-      "align": "left",
-      "color": 2,
-      "id": "text-polar-protocol-6-7",
       "size": 25
     },
     {
@@ -2273,7 +2125,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "• Distributed and clarified programming tasks, helping keep development aligned with the intended design.\n• Collaborated with artists through the Lead Artist to maintain a coherent visual direction.\n• Debriefed the producers on project progress, communicating what had been completed and what still needed attention.\n• Helped maintain a shared understanding of the game's concept and priorities across disciplines.",
+      "text": "**Coordination** - Helped distribute and clarify programming tasks.\n- Worked with the Lead Artist to communicate the visual direction to the art team.\n- Updated the producers on progress, completed work and remaining needs.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -2310,7 +2162,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "05. \nCollaboration and Production",
+      "text": "05.  \nCollaboration and Production",
       "font": "font-5",
       "level": "h2",
       "align": "left",
@@ -2347,7 +2199,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "**During the initial concept phase, we used Miro to share ideas, establish the pitch and communicate tasks to the artists.** We later transitioned to Jira for task management, although its adoption across the team was limited.\n\n**Discord remained our primary communication channel for discussing ideas, resolving issues and coordinating work.** GitHub was used for version control.\n\n**As Product Owner, I often acted as a point of contact for team members seeking clarification or feedback.** During morning meetings, I helped communicate the overall direction and remind the team of the priorities we needed to maintain.\n\n**Within the design team, we regularly discussed possible solutions and evaluated different approaches before deciding which would best serve the game.** With other disciplines, communication was largely handled through individual discussions, daily meetings and collaboration with the respective leads.",
+      "text": "We used Miro during the early concept phase to share ideas, establish the pitch and communicate tasks to artists. We later moved to Jira, although the team did not use it consistently. Discord remained our main channel for discussion and day-to-day coordination, while GitHub was used for version control.\n\nAs Product Owner, I often helped clarify the game's direction during morning meetings and answered questions from team members. When new ideas came up, we discussed whether they supported the core concept and were realistic for the remaining scope.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -2384,7 +2236,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "06. \nReflection",
+      "text": "06.  \nReflection",
       "font": "font-5",
       "level": "h3",
       "align": "right",
@@ -2421,7 +2273,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Looking back, one of the areas I would improve is our early production planning.\n\nDuring the first weeks, several tasks fell behind schedule, which affected the scope we could comfortably deliver. The final week brought considerably more time pressure as we worked to bring the remaining elements together.\n\nIn a future project, I would put greater emphasis on establishing earlier integration milestones, clearer task ownership and more frequent checks of the overall playable state. This would allow more time for iteration, balancing and polish rather than concentrating so much of the remaining work towards the end of production.\n\nDespite these challenges, we successfully delivered the project and placed third in Futuregames GP1.\n",
+      "text": "Several tasks fell behind during the first weeks, which affected the scope we could deliver. The final week became more pressured as we worked to bring the remaining parts together.\n\nOn a future project, I would establish earlier playable milestones, clarify the must-have features and check progress against the remaining scope more often. That would make delays visible sooner and leave more room to adjust before the final week.\n\n**PLAY THE POLAR PROTOCOL**\n\n[Futuregames - The Polar Protocol on itch.io](https://futuregames.itch.io/thepolarprotocol)",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -2495,7 +2347,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "[Futuregames — The Polar Protocol on itch.io](https://futuregames.itch.io/thepolarprotocol)",
+      "text": "[Play The Polar Protocol on itch.io](https://futuregames.itch.io/thepolarprotocol)",
       "font": "font",
       "level": "p",
       "align": "center",
