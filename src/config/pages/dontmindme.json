@@ -240,7 +240,7 @@
       "v": {
         "anchor": "stretch",
         "offset": 50,
-        "offsetEnd": 50,
+        "offsetEnd": 100,
         "unit": "px",
         "size": 0,
         "sizeUnit": "px"
@@ -3182,7 +3182,7 @@
       "color": "1",
       "id": "text-dontmindme-12-2",
       "size": 30,
-      "text": "[Play on itch.io](https://futuregames.itch.io/dontmindme)"
+      "text": "[Play DON'T MIND ME on itch.io](https://futuregames.itch.io/dontmindme)"
     },
     {
       "id": "button-dontmindme-12-3",
@@ -3247,78 +3247,14 @@
     {
       "id": "image-dontmindme-12-4",
       "type": "image",
-      "name": "Game thumbnail placeholder",
+      "name": "",
       "parent": "section-dontmindme-12",
       "h": {
         "anchor": "center",
-        "offset": 950,
+        "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 200,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 200,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 200,
-        "sizeUnit": "px"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 5,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "file": "",
-      "alt": "",
-      "fit": "contain",
-      "hoverOnly": false,
-      "thumbnail": "",
-      "button": false,
-      "link": {
-        "kind": "none",
-        "url": "",
-        "section": "",
-        "page": "",
-        "newTab": false
-      },
-      "fx": {
-        "shake": true,
-        "shakeMs": 600,
-        "shakeAmount": 100,
-        "flash": true,
-        "flashMs": 300,
-        "flashColour": 0,
-        "flashStrength": 95,
-        "shine": true,
-        "shineDelayMs": 0,
-        "shineMs": 700,
-        "shineWidth": 70,
-        "shineColour": 4,
-        "shineSlant": 18,
-        "clickFlash": true
-      },
-      "caption": "",
-      "captionPosition": "below",
-      "captionColour": "",
-      "captionSize": 14
-    },
-    {
-      "id": "image-dontmindme-12-5",
-      "type": "image",
-      "name": "Rounded picture placeholder",
-      "parent": "section-dontmindme-12",
-      "h": {
-        "anchor": "center",
-        "offset": 675,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 275,
+        "size": 675,
         "sizeUnit": "px"
       },
       "v": {
@@ -3338,7 +3274,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "",
+      "file": "PolarProtocol/PollarProtocolThumbnail.png",
       "alt": "",
       "fit": "cover",
       "hoverOnly": false,
@@ -3371,8 +3307,71 @@
       "captionPosition": "below",
       "captionColour": "",
       "captionSize": 14,
-      "radius": 30,
-      "emptyColour": 4
+      "radius": 30
+    },
+    {
+      "id": "image-dontmindme-12-5",
+      "type": "image",
+      "name": "",
+      "parent": "section-dontmindme-12",
+      "h": {
+        "anchor": "center",
+        "offset": 950,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 200,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 5,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "Me/itchicon.png",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": true,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": true,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": true,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": true
+      },
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14
     },
     {
       "id": "image-rio6k",
