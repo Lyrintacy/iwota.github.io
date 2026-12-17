@@ -1,5 +1,5 @@
 import React, { createContext, useContext, useEffect, useLayoutEffect, useRef, useState } from "react";
-import { BUILTIN_TEXT_STYLES, bandTop, contentLayout, cornerRadius, sectionTop, inlineTokens, isBand, itemStyle, mediaUrl, opensFullScreen, pageHeight, panPos, panShift, styleOf, unitFor } from "../lib/model.js";
+import { BUILTIN_TEXT_STYLES, bandTop, contentLayout, cornerRadius, sectionTop, inlineTokens, hasBox, isBand, itemStyle, mediaUrl, opensFullScreen, pageHeight, panPos, panShift, rotatesInBox, styleOf, unitFor } from "../lib/model.js";
 import { useMedia } from "../lib/media.js";
 import { createPortal } from "react-dom";
 import { NavContext, pageHref } from "../lib/nav.js";
@@ -508,31 +508,57 @@ export function Canvas({ page, editing, selectedId, onSelect, selectedSectionId,
   const bands = sections.filter(isBand);
   const fixed = sections.filter((s) => !isBand(s));
   const itemsIn = (parent) => page.items.filter((i) => (i.parent || "") === parent);
-  const renderItem = (item) => (
-    <div
-      key={item.id}
-      data-item={item.id}
-      className={`item item-${item.type} ${selectedId === item.id ? "selected" : ""} ${item._hiddenOnPhone ? "phone-hidden" : ""}`}
-      style={{ ...itemStyle(item), "--u": unitFor(item, page.canvas) }}
-      onClick={
-        editing
-          ? (e) => {
-              e.stopPropagation();
-              onSelect(item.id);
-            }
-          : undefined
-      }
-    >
-      {item.type === "text" && <Text item={item} />}
-      {item.type === "animated" && <Animated item={item} />}
-      {(item.type === "button" || (item.type === "gif" && item.button)) && (
-        <ButtonItem item={item} editing={editing} />
-      )}
-      <Captioned item={item}>
+  const renderItem = (item) => {
+    const boxed = hasBox(item);
+    const inBox = rotatesInBox(item);
+    const isMedia = item.type === "image" || item.type === "gif" || item.type === "video";
+    const media = inBox ? (
+      <div
+        className="box-rotate"
+        style={{
+          inset: `calc(${Number(item.boxPadding) || 0} * var(--u, 1px))`,
+          transform: `rotate(${Number(item.rotate)}deg)`,
+          transformOrigin: `${(item.pivot || [50, 50])[0]}% ${(item.pivot || [50, 50])[1]}%`,
+        }}
+      >
         <MediaBody item={item} editing={editing} />
-      </Captioned>
-    </div>
-  );
+      </div>
+    ) : (
+      <MediaBody item={item} editing={editing} />
+    );
+    return (
+      <div
+        key={item.id}
+        data-item={item.id}
+        className={`item item-${item.type} ${item.background && isMedia ? "item-behind" : ""} ${boxed ? "boxed" : ""} ${inBox ? "box-straight" : ""} ${selectedId === item.id ? "selected" : ""} ${item._hiddenOnPhone ? "phone-hidden" : ""}`}
+        style={{
+          ...itemStyle(item),
+          "--u": unitFor(item, page.canvas),
+          ...(boxed
+            ? {
+                background: `var(--color-${Number(item.boxColour)})`,
+                padding: `calc(${Number(item.boxPadding) || 0} * var(--u, 1px))`,
+              }
+            : {}),
+        }}
+        onClick={
+          editing
+            ? (e) => {
+                e.stopPropagation();
+                onSelect(item.id);
+              }
+            : undefined
+        }
+      >
+        {item.type === "text" && <Text item={item} />}
+        {item.type === "animated" && <Animated item={item} />}
+        {(item.type === "button" || (item.type === "gif" && item.button)) && (
+          <ButtonItem item={item} editing={editing} />
+        )}
+        <Captioned item={item}>{media}</Captioned>
+      </div>
+    );
+  };
   return (
     <>
       <main className={`canvas ${editing ? "editing" : ""}`} style={{ height: R(P) }}>

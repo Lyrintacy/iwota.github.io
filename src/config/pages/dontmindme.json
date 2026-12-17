@@ -5,7 +5,7 @@
   "showInBar": false,
   "keepWhenOpened": false,
   "canvas": {
-    "height": 17812,
+    "height": 17686,
     "designWidth": 1200,
     "designHeight": 800
   },
@@ -16,7 +16,7 @@
       "parent": "section-dontmindme-0",
       "h": {
         "anchor": "start",
-        "offset": 560,
+        "offset": -50,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -24,7 +24,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 50,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -43,9 +43,9 @@
       "font": "font-5",
       "level": "h1",
       "align": "left",
-      "color": "1",
+      "color": "5",
       "id": "text-dontmindme-0-1",
-      "size": 96
+      "size": 60
     },
     {
       "type": "text",
@@ -53,7 +53,7 @@
       "parent": "section-dontmindme-0",
       "h": {
         "anchor": "start",
-        "offset": 560,
+        "offset": 200,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -61,7 +61,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 308,
+        "offset": 408,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -80,7 +80,7 @@
       "font": "font",
       "level": "h3",
       "align": "left",
-      "color": "1",
+      "color": "5",
       "id": "text-dontmindme-0-2",
       "size": 28
     },
@@ -98,7 +98,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 456,
+        "offset": 556,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -117,21 +117,21 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": "5",
       "id": "text-dontmindme-0-3",
-      "size": 16
+      "size": 20
     },
     {
       "id": "panel-dontmindme-0-4",
       "type": "image",
-      "name": "Media placeholder",
+      "name": "Hero media placeholder: DON'T MIND ME",
       "parent": "section-dontmindme-0",
       "h": {
-        "anchor": "start",
-        "offset": 104,
+        "anchor": "end",
+        "offset": -100,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 352,
+        "size": 652,
         "sizeUnit": "px"
       },
       "v": {
@@ -139,7 +139,68 @@
         "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 352,
+        "size": 652,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 3
+    },
+    {
+      "id": "panel-dontmindme-1-1",
+      "type": "image",
+      "name": "Snapshot strip",
+      "parent": "section-dontmindme-1",
+      "h": {
+        "anchor": "center",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 1500,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "stretch",
+        "offset": 50,
+        "offsetEnd": 50,
+        "unit": "px",
+        "size": 0,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -185,55 +246,18 @@
     {
       "type": "text",
       "name": "",
-      "parent": "section-dontmindme-0",
-      "h": {
-        "anchor": "start",
-        "offset": 104,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 352,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 466,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "Placeholder: hero gameplay clip: the mimic grabs, slings and ambushes",
-      "font": "font",
-      "level": "p",
-      "align": "left",
-      "color": "1",
-      "id": "text-dontmindme-0-5",
-      "size": 16
-    },
-    {
-      "type": "text",
-      "name": "",
       "parent": "section-dontmindme-1",
       "h": {
         "anchor": "center",
-        "offset": -402.0,
+        "offset": -402,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 236.0,
+        "size": 236,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 100,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -252,9 +276,9 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-1-1",
-      "size": 16
+      "color": "1",
+      "id": "text-dontmindme-1-2",
+      "size": 20
     },
     {
       "type": "text",
@@ -262,15 +286,15 @@
       "parent": "section-dontmindme-1",
       "h": {
         "anchor": "center",
-        "offset": -402.0,
+        "offset": -402,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 236.0,
+        "size": 236,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 118.0,
+        "offset": 140,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -289,8 +313,8 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-1-2",
+      "color": "1",
+      "id": "text-dontmindme-1-3",
       "size": 24
     },
     {
@@ -299,15 +323,15 @@
       "parent": "section-dontmindme-1",
       "h": {
         "anchor": "center",
-        "offset": -134.0,
+        "offset": -134,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 236.0,
+        "size": 236,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 100,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -326,9 +350,9 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-1-3",
-      "size": 16
+      "color": "1",
+      "id": "text-dontmindme-1-4",
+      "size": 20
     },
     {
       "type": "text",
@@ -336,15 +360,15 @@
       "parent": "section-dontmindme-1",
       "h": {
         "anchor": "center",
-        "offset": -134.0,
+        "offset": -134,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 236.0,
+        "size": 236,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 118.0,
+        "offset": 140,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -363,8 +387,8 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-1-4",
+      "color": "1",
+      "id": "text-dontmindme-1-5",
       "size": 24
     },
     {
@@ -373,15 +397,15 @@
       "parent": "section-dontmindme-1",
       "h": {
         "anchor": "center",
-        "offset": 134.0,
+        "offset": 134,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 236.0,
+        "size": 236,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 100,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -400,9 +424,9 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-1-5",
-      "size": 16
+      "color": "1",
+      "id": "text-dontmindme-1-6",
+      "size": 20
     },
     {
       "type": "text",
@@ -410,15 +434,15 @@
       "parent": "section-dontmindme-1",
       "h": {
         "anchor": "center",
-        "offset": 134.0,
+        "offset": 134,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 236.0,
+        "size": 236,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 118.0,
+        "offset": 140,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -437,8 +461,8 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-1-6",
+      "color": "1",
+      "id": "text-dontmindme-1-7",
       "size": 24
     },
     {
@@ -447,15 +471,15 @@
       "parent": "section-dontmindme-1",
       "h": {
         "anchor": "center",
-        "offset": 402.0,
+        "offset": 402,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 236.0,
+        "size": 236,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 100,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -474,9 +498,9 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-1-7",
-      "size": 16
+      "color": "1",
+      "id": "text-dontmindme-1-8",
+      "size": 20
     },
     {
       "type": "text",
@@ -484,15 +508,15 @@
       "parent": "section-dontmindme-1",
       "h": {
         "anchor": "center",
-        "offset": 402.0,
+        "offset": 402,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 236.0,
+        "size": 236,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 118.0,
+        "offset": 140,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -511,8 +535,8 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-1-8",
+      "color": "1",
+      "id": "text-dontmindme-1-9",
       "size": 24
     },
     {
@@ -521,7 +545,7 @@
       "parent": "section-dontmindme-1",
       "h": {
         "anchor": "center",
-        "offset": 0.0,
+        "offset": 335,
         "offsetEnd": 0,
         "unit": "px",
         "size": 760,
@@ -529,7 +553,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 206.0,
+        "offset": 230,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -547,9 +571,9 @@
       "text": "My role: ",
       "font": "font",
       "level": "p",
-      "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-1-9",
+      "align": "right",
+      "color": "5",
+      "id": "text-dontmindme-1-10",
       "size": 20
     },
     {
@@ -558,7 +582,7 @@
       "parent": "section-dontmindme-2",
       "h": {
         "anchor": "center",
-        "offset": 240.0,
+        "offset": 240,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -585,7 +609,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "4",
+      "color": "5",
       "id": "text-dontmindme-2-1",
       "size": 44
     },
@@ -595,7 +619,7 @@
       "parent": "section-dontmindme-2",
       "h": {
         "anchor": "center",
-        "offset": 240.0,
+        "offset": 340,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -603,7 +627,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 148.8,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -622,29 +646,29 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "4",
+      "color": "5",
       "id": "text-dontmindme-2-2",
       "size": 20
     },
     {
       "id": "panel-dontmindme-2-3",
       "type": "image",
-      "name": "Media placeholder",
+      "name": "Overview media placeholder",
       "parent": "section-dontmindme-2",
       "h": {
         "anchor": "center",
-        "offset": -320.0,
+        "offset": -385,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 352,
+        "size": 520,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 104,
+        "offset": 204,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 352,
+        "size": 520,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -685,44 +709,7 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 4
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-dontmindme-2",
-      "h": {
-        "anchor": "center",
-        "offset": -320.0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 352,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 466,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "Placeholder: overview clip: a random dungeon and the party",
-      "font": "font",
-      "level": "p",
-      "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-2-4",
-      "size": 16
+      "emptyColour": 2
     },
     {
       "type": "text",
@@ -730,10 +717,10 @@
       "parent": "section-dontmindme-3",
       "h": {
         "anchor": "center",
-        "offset": -240.0,
+        "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 560,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -753,11 +740,11 @@
         "on": false,
         "axis": "x"
       },
-      "text": "01. Reimagining the Mimic",
+      "text": "01.  Reimagining the Mimic",
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "4",
+      "color": "5",
       "id": "text-dontmindme-3-1",
       "size": 44
     },
@@ -767,7 +754,7 @@
       "parent": "section-dontmindme-3",
       "h": {
         "anchor": "center",
-        "offset": -240.0,
+        "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -775,7 +762,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 212,
+        "offset": 148.8,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -794,7 +781,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "4",
+      "color": "5",
       "id": "text-dontmindme-3-2",
       "size": 24
     },
@@ -804,7 +791,7 @@
       "parent": "section-dontmindme-3",
       "h": {
         "anchor": "center",
-        "offset": -240.0,
+        "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -812,7 +799,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 300,
+        "offset": 225.60000000000002,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -831,29 +818,90 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "4",
+      "color": "5",
       "id": "text-dontmindme-3-3",
       "size": 20
     },
     {
       "id": "panel-dontmindme-3-4",
       "type": "image",
-      "name": "Media placeholder",
+      "name": "Turning a stationary trap into a playable characte media placeholder",
       "parent": "section-dontmindme-3",
       "h": {
         "anchor": "center",
-        "offset": 320.0,
+        "offset": 485,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 352,
+        "size": 520,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 104,
+        "offset": 148.8,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 352,
+        "size": 520,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 2
+    },
+    {
+      "id": "panel-dontmindme-3-5",
+      "type": "image",
+      "name": "Divider",
+      "parent": "section-dontmindme-3",
+      "h": {
+        "anchor": "center",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 340,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "end",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 10,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -899,47 +947,10 @@
     {
       "type": "text",
       "name": "",
-      "parent": "section-dontmindme-3",
-      "h": {
-        "anchor": "center",
-        "offset": 320.0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 352,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 466,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "Placeholder: the mimic in its resting form, with the player's silhouette",
-      "font": "font",
-      "level": "p",
-      "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-3-5",
-      "size": 16
-    },
-    {
-      "type": "text",
-      "name": "",
       "parent": "section-dontmindme-4",
       "h": {
         "anchor": "center",
-        "offset": 0.0,
+        "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 760,
@@ -962,11 +973,11 @@
         "on": false,
         "axis": "x"
       },
-      "text": "02. The Tongue as a Multi-Tool",
+      "text": "02.  The Tongue as a Multi-Tool",
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "4",
+      "color": "5",
       "id": "text-dontmindme-4-1",
       "size": 44
     },
@@ -976,15 +987,15 @@
       "parent": "section-dontmindme-4",
       "h": {
         "anchor": "center",
-        "offset": 0.0,
+        "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 760,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 148.8,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1003,7 +1014,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "4",
+      "color": "5",
       "id": "text-dontmindme-4-2",
       "size": 24
     },
@@ -1013,15 +1024,15 @@
       "parent": "section-dontmindme-4",
       "h": {
         "anchor": "center",
-        "offset": 0.0,
+        "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 760,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 218,
+        "offset": 225.60000000000002,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1040,29 +1051,29 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "4",
+      "color": "5",
       "id": "text-dontmindme-4-3",
       "size": 20
     },
     {
       "id": "panel-dontmindme-4-4",
       "type": "image",
-      "name": "Media placeholder",
+      "name": "Connecting traversal, interaction and combat media placeholder",
       "parent": "section-dontmindme-4",
       "h": {
         "anchor": "center",
-        "offset": -268.0,
+        "offset": 485,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 456.0,
+        "size": 520,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1966,
+        "offset": 148.8,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 456.0,
+        "size": 520,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -1103,64 +1114,27 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 4
+      "emptyColour": 2
     },
     {
-      "type": "text",
-      "name": "",
-      "parent": "section-dontmindme-4",
-      "h": {
-        "anchor": "center",
-        "offset": -268.0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 456.0,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 2432.0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "Placeholder: tongue traversal clip: pulled toward a wall",
-      "font": "font",
-      "level": "p",
-      "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-4-5",
-      "size": 16
-    },
-    {
-      "id": "panel-dontmindme-4-6",
+      "id": "panel-dontmindme-4-5",
       "type": "image",
-      "name": "Media placeholder",
+      "name": "Divider",
       "parent": "section-dontmindme-4",
       "h": {
         "anchor": "center",
-        "offset": 268.0,
+        "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 456.0,
+        "size": 340,
         "sizeUnit": "px"
       },
       "v": {
-        "anchor": "start",
-        "offset": 1966,
+        "anchor": "end",
+        "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 456.0,
+        "size": 10,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -1202,43 +1176,6 @@
         "clickFlash": false
       },
       "emptyColour": 4
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-dontmindme-4",
-      "h": {
-        "anchor": "center",
-        "offset": 268.0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 456.0,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 2432.0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "Placeholder: bones and traps: the tongue hitting enemies",
-      "font": "font",
-      "level": "p",
-      "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-4-7",
-      "size": 16
     },
     {
       "type": "text",
@@ -1246,10 +1183,10 @@
       "parent": "section-dontmindme-5",
       "h": {
         "anchor": "center",
-        "offset": -240.0,
+        "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 560,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -1269,11 +1206,11 @@
         "on": false,
         "axis": "x"
       },
-      "text": "03. Stealth Through Deception",
+      "text": "03.  Stealth Through Deception",
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "4",
+      "color": "5",
       "id": "text-dontmindme-5-1",
       "size": 44
     },
@@ -1283,7 +1220,7 @@
       "parent": "section-dontmindme-5",
       "h": {
         "anchor": "center",
-        "offset": -240.0,
+        "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -1291,7 +1228,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 212,
+        "offset": 148.8,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1310,7 +1247,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "4",
+      "color": "5",
       "id": "text-dontmindme-5-2",
       "size": 24
     },
@@ -1320,7 +1257,7 @@
       "parent": "section-dontmindme-5",
       "h": {
         "anchor": "center",
-        "offset": -240.0,
+        "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -1328,7 +1265,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 300,
+        "offset": 225.60000000000002,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1347,29 +1284,29 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "4",
+      "color": "5",
       "id": "text-dontmindme-5-3",
       "size": 20
     },
     {
       "id": "panel-dontmindme-5-4",
       "type": "image",
-      "name": "Media placeholder",
+      "name": "Turning the mimic's stationary nature into an adva media placeholder",
       "parent": "section-dontmindme-5",
       "h": {
         "anchor": "center",
-        "offset": 320.0,
+        "offset": 485,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 352,
+        "size": 520,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 104,
+        "offset": 148.8,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 352,
+        "size": 520,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -1410,7 +1347,7 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 4
+      "emptyColour": 2
     },
     {
       "type": "text",
@@ -1418,52 +1355,15 @@
       "parent": "section-dontmindme-5",
       "h": {
         "anchor": "center",
-        "offset": 320.0,
+        "offset": 440,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 352,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 466,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "Placeholder: chest disguise: the mimic waits, then the tongue slash",
-      "font": "font",
-      "level": "p",
-      "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-5-5",
-      "size": 16
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-dontmindme-5",
-      "h": {
-        "anchor": "center",
-        "offset": 0.0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 760,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 1284,
+        "offset": 1212.3999999999999,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1482,8 +1382,8 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-5-6",
+      "color": "5",
+      "id": "text-dontmindme-5-5",
       "size": 24
     },
     {
@@ -1492,15 +1392,15 @@
       "parent": "section-dontmindme-5",
       "h": {
         "anchor": "center",
-        "offset": 0.0,
+        "offset": 440,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 760,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1342,
+        "offset": 1259.1999999999998,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1519,9 +1419,131 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-5-7",
+      "color": "5",
+      "id": "text-dontmindme-5-6",
       "size": 20
+    },
+    {
+      "id": "panel-dontmindme-5-7",
+      "type": "image",
+      "name": "Designing encounters around preparation media placeholder",
+      "parent": "section-dontmindme-5",
+      "h": {
+        "anchor": "center",
+        "offset": -485,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 520,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 1212.3999999999999,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 520,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 2
+    },
+    {
+      "id": "panel-dontmindme-5-8",
+      "type": "image",
+      "name": "Divider",
+      "parent": "section-dontmindme-5",
+      "h": {
+        "anchor": "center",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 340,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "end",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 10,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 4
     },
     {
       "type": "text",
@@ -1529,10 +1551,10 @@
       "parent": "section-dontmindme-6",
       "h": {
         "anchor": "center",
-        "offset": 240.0,
+        "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 560,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -1552,11 +1574,11 @@
         "on": false,
         "axis": "x"
       },
-      "text": "04. Designing a Reactive D&D Party",
+      "text": "04.  Designing a Reactive D&D Party",
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "4",
+      "color": "5",
       "id": "text-dontmindme-6-1",
       "size": 44
     },
@@ -1566,7 +1588,7 @@
       "parent": "section-dontmindme-6",
       "h": {
         "anchor": "center",
-        "offset": 240.0,
+        "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -1574,7 +1596,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 212,
+        "offset": 200.8,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1593,7 +1615,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "4",
+      "color": "5",
       "id": "text-dontmindme-6-2",
       "size": 24
     },
@@ -1603,7 +1625,7 @@
       "parent": "section-dontmindme-6",
       "h": {
         "anchor": "center",
-        "offset": 240.0,
+        "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -1611,7 +1633,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 300,
+        "offset": 277.6,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1630,29 +1652,29 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "4",
+      "color": "5",
       "id": "text-dontmindme-6-3",
       "size": 20
     },
     {
       "id": "panel-dontmindme-6-4",
       "type": "image",
-      "name": "Media placeholder",
+      "name": "Making enemies predictable through their archetype media placeholder",
       "parent": "section-dontmindme-6",
       "h": {
         "anchor": "center",
-        "offset": -320.0,
+        "offset": 485,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 352,
+        "size": 520,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 104,
+        "offset": 200.8,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 352,
+        "size": 520,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -1693,7 +1715,7 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 4
+      "emptyColour": 2
     },
     {
       "type": "text",
@@ -1701,44 +1723,7 @@
       "parent": "section-dontmindme-6",
       "h": {
         "anchor": "center",
-        "offset": -320.0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 352,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 466,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "Placeholder: party archetypes and the rooms where their loot is found",
-      "font": "font",
-      "level": "p",
-      "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-6-5",
-      "size": 16
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-dontmindme-6",
-      "h": {
-        "anchor": "center",
-        "offset": -240.0,
+        "offset": 440,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -1746,7 +1731,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1636,
+        "offset": 1616.3999999999999,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1765,8 +1750,8 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-6-6",
+      "color": "5",
+      "id": "text-dontmindme-6-5",
       "size": 24
     },
     {
@@ -1775,7 +1760,7 @@
       "parent": "section-dontmindme-6",
       "h": {
         "anchor": "center",
-        "offset": -240.0,
+        "offset": 440,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -1783,7 +1768,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1694,
+        "offset": 1663.1999999999998,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1802,29 +1787,90 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-6-7",
+      "color": "5",
+      "id": "text-dontmindme-6-6",
       "size": 20
     },
     {
-      "id": "panel-dontmindme-6-8",
+      "id": "panel-dontmindme-6-7",
       "type": "image",
-      "name": "Media placeholder",
+      "name": "Escalating tension through enemy reactions media placeholder",
       "parent": "section-dontmindme-6",
       "h": {
         "anchor": "center",
-        "offset": 320.0,
+        "offset": -485,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 352,
+        "size": 520,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1660,
+        "offset": 1616.3999999999999,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 352,
+        "size": 520,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 2
+    },
+    {
+      "id": "panel-dontmindme-6-8",
+      "type": "image",
+      "name": "Divider",
+      "parent": "section-dontmindme-6",
+      "h": {
+        "anchor": "center",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 340,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "end",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 10,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -1870,50 +1916,13 @@
     {
       "type": "text",
       "name": "",
-      "parent": "section-dontmindme-6",
-      "h": {
-        "anchor": "center",
-        "offset": 320.0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 352,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 2022,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "Placeholder: enemies react to a fallen party member",
-      "font": "font",
-      "level": "p",
-      "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-6-9",
-      "size": 16
-    },
-    {
-      "type": "text",
-      "name": "",
       "parent": "section-dontmindme-7",
       "h": {
         "anchor": "center",
-        "offset": -240.0,
+        "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 560,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
@@ -1933,11 +1942,11 @@
         "on": false,
         "axis": "x"
       },
-      "text": "05. Procedural Dungeon Generation",
+      "text": "05.  Procedural Dungeon Generation",
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "4",
+      "color": "5",
       "id": "text-dontmindme-7-1",
       "size": 44
     },
@@ -1947,7 +1956,7 @@
       "parent": "section-dontmindme-7",
       "h": {
         "anchor": "center",
-        "offset": -240.0,
+        "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -1955,7 +1964,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 212,
+        "offset": 200.8,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1974,7 +1983,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "4",
+      "color": "5",
       "id": "text-dontmindme-7-2",
       "size": 24
     },
@@ -1984,7 +1993,7 @@
       "parent": "section-dontmindme-7",
       "h": {
         "anchor": "center",
-        "offset": -240.0,
+        "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -1992,7 +2001,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 300,
+        "offset": 277.6,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2011,29 +2020,90 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "4",
+      "color": "5",
       "id": "text-dontmindme-7-3",
       "size": 20
     },
     {
       "id": "panel-dontmindme-7-4",
       "type": "image",
-      "name": "Media placeholder",
+      "name": "Supporting replayability through procedural system media placeholder",
       "parent": "section-dontmindme-7",
       "h": {
         "anchor": "center",
-        "offset": 320.0,
+        "offset": 485,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 352,
+        "size": 520,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 104,
+        "offset": 200.8,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 352,
+        "size": 520,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 2
+    },
+    {
+      "id": "panel-dontmindme-7-5",
+      "type": "image",
+      "name": "Divider",
+      "parent": "section-dontmindme-7",
+      "h": {
+        "anchor": "center",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 340,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "end",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 10,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -2079,47 +2149,10 @@
     {
       "type": "text",
       "name": "",
-      "parent": "section-dontmindme-7",
-      "h": {
-        "anchor": "center",
-        "offset": 320.0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 352,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 466,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "Placeholder: a generated dungeon layout",
-      "font": "font",
-      "level": "p",
-      "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-7-5",
-      "size": 16
-    },
-    {
-      "type": "text",
-      "name": "",
       "parent": "section-dontmindme-8",
       "h": {
         "anchor": "center",
-        "offset": 0.0,
+        "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 760,
@@ -2142,11 +2175,11 @@
         "on": false,
         "axis": "x"
       },
-      "text": "06. UI, Tutorialisation and Visual Feedback",
+      "text": "06.  UI, Tutorialisation and Visual Feedback",
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "4",
+      "color": "5",
       "id": "text-dontmindme-8-1",
       "size": 44
     },
@@ -2156,15 +2189,15 @@
       "parent": "section-dontmindme-8",
       "h": {
         "anchor": "center",
-        "offset": 0.0,
+        "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 760,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 212,
+        "offset": 200.8,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2183,7 +2216,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "4",
+      "color": "5",
       "id": "text-dontmindme-8-2",
       "size": 24
     },
@@ -2193,15 +2226,15 @@
       "parent": "section-dontmindme-8",
       "h": {
         "anchor": "center",
-        "offset": 0.0,
+        "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 760,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 270,
+        "offset": 247.60000000000002,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2220,29 +2253,29 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "4",
+      "color": "5",
       "id": "text-dontmindme-8-3",
       "size": 20
     },
     {
       "id": "panel-dontmindme-8-4",
       "type": "image",
-      "name": "Media placeholder",
+      "name": "Making gameplay understandable and readable media placeholder",
       "parent": "section-dontmindme-8",
       "h": {
         "anchor": "center",
-        "offset": -268.0,
+        "offset": 485,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 456.0,
+        "size": 520,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 930,
+        "offset": 200.8,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 456.0,
+        "size": 520,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -2283,64 +2316,27 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 4
+      "emptyColour": 2
     },
     {
-      "type": "text",
-      "name": "",
-      "parent": "section-dontmindme-8",
-      "h": {
-        "anchor": "center",
-        "offset": -268.0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 456.0,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 1396.0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "Placeholder: in-game UI and indicators",
-      "font": "font",
-      "level": "p",
-      "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-8-5",
-      "size": 16
-    },
-    {
-      "id": "panel-dontmindme-8-6",
+      "id": "panel-dontmindme-8-5",
       "type": "image",
-      "name": "Media placeholder",
+      "name": "Divider",
       "parent": "section-dontmindme-8",
       "h": {
         "anchor": "center",
-        "offset": 268.0,
+        "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 456.0,
+        "size": 340,
         "sizeUnit": "px"
       },
       "v": {
-        "anchor": "start",
-        "offset": 930,
+        "anchor": "end",
+        "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 456.0,
+        "size": 10,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -2382,43 +2378,6 @@
         "clickFlash": false
       },
       "emptyColour": 4
-    },
-    {
-      "type": "text",
-      "name": "",
-      "parent": "section-dontmindme-8",
-      "h": {
-        "anchor": "center",
-        "offset": 268.0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 456.0,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 1396.0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "Placeholder: tongue slash VFX",
-      "font": "font",
-      "level": "p",
-      "align": "left",
-      "color": "4",
-      "id": "text-dontmindme-8-7",
-      "size": 16
     },
     {
       "type": "text",
@@ -2426,7 +2385,7 @@
       "parent": "section-dontmindme-9",
       "h": {
         "anchor": "center",
-        "offset": 0.0,
+        "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 760,
@@ -2449,11 +2408,11 @@
         "on": false,
         "axis": "x"
       },
-      "text": "07. My Contribution",
+      "text": "07.  My Contribution",
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "4",
+      "color": "5",
       "id": "text-dontmindme-9-1",
       "size": 44
     },
@@ -2463,7 +2422,7 @@
       "parent": "section-dontmindme-9",
       "h": {
         "anchor": "center",
-        "offset": 0.0,
+        "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 760,
@@ -2471,7 +2430,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 148.8,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2490,7 +2449,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "4",
+      "color": "5",
       "id": "text-dontmindme-9-2",
       "size": 20
     },
@@ -2500,15 +2459,15 @@
       "parent": "section-dontmindme-9",
       "h": {
         "anchor": "center",
-        "offset": -357.33333333333337,
+        "offset": -357,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 325.3333333333333,
+        "size": 325,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 508,
+        "offset": 525.6,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2527,7 +2486,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "4",
+      "color": "5",
       "id": "text-dontmindme-9-3",
       "size": 24
     },
@@ -2537,15 +2496,15 @@
       "parent": "section-dontmindme-9",
       "h": {
         "anchor": "center",
-        "offset": -357.33333333333337,
+        "offset": -357,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 325.3333333333333,
+        "size": 325,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 596,
+        "offset": 602.4,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2564,7 +2523,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "4",
+      "color": "5",
       "id": "text-dontmindme-9-4",
       "size": 20
     },
@@ -2574,15 +2533,15 @@
       "parent": "section-dontmindme-9",
       "h": {
         "anchor": "center",
-        "offset": 0.0,
+        "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 325.3333333333333,
+        "size": 325,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 508,
+        "offset": 525.6,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2601,7 +2560,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "4",
+      "color": "5",
       "id": "text-dontmindme-9-5",
       "size": 24
     },
@@ -2611,15 +2570,15 @@
       "parent": "section-dontmindme-9",
       "h": {
         "anchor": "center",
-        "offset": 0.0,
+        "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 325.3333333333333,
+        "size": 325,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 596,
+        "offset": 602.4,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2638,7 +2597,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "4",
+      "color": "5",
       "id": "text-dontmindme-9-6",
       "size": 20
     },
@@ -2648,15 +2607,15 @@
       "parent": "section-dontmindme-9",
       "h": {
         "anchor": "center",
-        "offset": 357.33333333333326,
+        "offset": 357,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 325.3333333333333,
+        "size": 325,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 508,
+        "offset": 525.6,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2675,7 +2634,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "4",
+      "color": "5",
       "id": "text-dontmindme-9-7",
       "size": 24
     },
@@ -2685,15 +2644,15 @@
       "parent": "section-dontmindme-9",
       "h": {
         "anchor": "center",
-        "offset": 357.33333333333326,
+        "offset": 357,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 325.3333333333333,
+        "size": 325,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 596,
+        "offset": 602.4,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2712,9 +2671,70 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "4",
+      "color": "5",
       "id": "text-dontmindme-9-8",
       "size": 20
+    },
+    {
+      "id": "panel-dontmindme-9-9",
+      "type": "image",
+      "name": "Divider",
+      "parent": "section-dontmindme-9",
+      "h": {
+        "anchor": "center",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 340,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "end",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 10,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 4
     },
     {
       "type": "text",
@@ -2722,7 +2742,7 @@
       "parent": "section-dontmindme-10",
       "h": {
         "anchor": "center",
-        "offset": 0.0,
+        "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 760,
@@ -2745,11 +2765,11 @@
         "on": false,
         "axis": "x"
       },
-      "text": "08. Collaboration and Production",
+      "text": "08.  Collaboration and Production",
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "4",
+      "color": "5",
       "id": "text-dontmindme-10-1",
       "size": 44
     },
@@ -2759,7 +2779,7 @@
       "parent": "section-dontmindme-10",
       "h": {
         "anchor": "center",
-        "offset": 0.0,
+        "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 760,
@@ -2767,7 +2787,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 212,
+        "offset": 200.8,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2786,9 +2806,70 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "4",
+      "color": "5",
       "id": "text-dontmindme-10-2",
       "size": 20
+    },
+    {
+      "id": "panel-dontmindme-10-3",
+      "type": "image",
+      "name": "Divider",
+      "parent": "section-dontmindme-10",
+      "h": {
+        "anchor": "center",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 340,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "end",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 10,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 4
     },
     {
       "type": "text",
@@ -2796,7 +2877,7 @@
       "parent": "section-dontmindme-11",
       "h": {
         "anchor": "center",
-        "offset": 0.0,
+        "offset": 250,
         "offsetEnd": 0,
         "unit": "px",
         "size": 760,
@@ -2819,11 +2900,11 @@
         "on": false,
         "axis": "x"
       },
-      "text": "09. Reflection",
+      "text": "09.  Reflection",
       "font": "font-5",
       "level": "h3",
-      "align": "left",
-      "color": "4",
+      "align": "right",
+      "color": "5",
       "id": "text-dontmindme-11-1",
       "size": 24
     },
@@ -2833,7 +2914,7 @@
       "parent": "section-dontmindme-11",
       "h": {
         "anchor": "center",
-        "offset": 0.0,
+        "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 760,
@@ -2841,7 +2922,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 138,
+        "offset": 126.8,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2856,13 +2937,74 @@
         "on": false,
         "axis": "x"
       },
-      "text": "One of the most valuable aspects of this project was the opportunity to join an established concept and develop it further rather than starting from an entirely new idea.\n\nIt required me to look beyond the original pitch, identify opportunities to improve the gameplay and find ways to make different systems reinforce the same player fantasy.\n\nI also learned a lot about the importance of proactive communication and identifying potential blockers before they become larger problems.\n\nLooking back, I believe we could have improved our documentation. Although informal discussions and individual consultations were often very effective, relying on verbal explanations sometimes left room for misunderstandings.\n\nFor longer projects, I would put greater emphasis on documenting decisions and solutions as they emerge, supported by concrete examples. This would make it easier for everyone to access the same information without repeatedly relying on individual explanations.\n\nOverall, the project strengthened my understanding of how to expand an existing design, coordinate across disciplines and develop interconnected gameplay systems while maintaining a cohesive player experience.\n\n**PLAY DON'T MIND ME**\n\n[Futuregames — Don't Mind Me on itch.io](https://futuregames.itch.io/dontmindme)",
+      "text": "One of the most valuable aspects of this project was the opportunity to join an established concept and develop it further rather than starting from an entirely new idea.\n\nIt required me to look beyond the original pitch, identify opportunities to improve the gameplay and find ways to make different systems reinforce the same player fantasy.\n\nI also learned a lot about the importance of proactive communication and identifying potential blockers before they become larger problems.\n\n**Looking back, I believe we could have improved our documentation.** Although informal discussions and individual consultations were often very effective, relying on verbal explanations sometimes left room for misunderstandings.\n\n**For longer projects, I would put greater emphasis on documenting decisions and solutions as they emerge, supported by concrete examples.** This would make it easier for everyone to access the same information without repeatedly relying on individual explanations.\n\nOverall, the project strengthened my understanding of how to expand an existing design, coordinate across disciplines and develop interconnected gameplay systems while maintaining a cohesive player experience.\n\n**PLAY DON'T MIND ME**\n\n[Futuregames — Don't Mind Me on itch.io](https://futuregames.itch.io/dontmindme)",
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "4",
+      "color": "5",
       "id": "text-dontmindme-11-2",
-      "size": 16
+      "size": 20
+    },
+    {
+      "id": "panel-dontmindme-11-3",
+      "type": "image",
+      "name": "Divider",
+      "parent": "section-dontmindme-11",
+      "h": {
+        "anchor": "center",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 340,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "end",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 10,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 4
     },
     {
       "type": "text",
@@ -2870,7 +3012,7 @@
       "parent": "section-dontmindme-12",
       "h": {
         "anchor": "center",
-        "offset": 0.0,
+        "offset": -200,
         "offsetEnd": 0,
         "unit": "px",
         "size": 760,
@@ -2878,7 +3020,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 80,
+        "offset": 60,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2897,7 +3039,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "2",
+      "color": "1",
       "id": "text-dontmindme-12-1",
       "size": 44
     },
@@ -2907,7 +3049,7 @@
       "parent": "section-dontmindme-12",
       "h": {
         "anchor": "center",
-        "offset": 0.0,
+        "offset": -200,
         "offsetEnd": 0,
         "unit": "px",
         "size": 760,
@@ -2915,7 +3057,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 160,
+        "offset": 128.8,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2930,13 +3072,74 @@
         "on": false,
         "axis": "x"
       },
-      "text": "[Futuregames — Don't Mind Me on itch.io](https://futuregames.itch.io/dontmindme)",
+      "text": "[Play on itch.io](https://futuregames.itch.io/dontmindme)",
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "2",
+      "color": "1",
       "id": "text-dontmindme-12-2",
       "size": 20
+    },
+    {
+      "id": "panel-dontmindme-12-3",
+      "type": "image",
+      "name": "Game thumbnail placeholder",
+      "parent": "section-dontmindme-12",
+      "h": {
+        "anchor": "center",
+        "offset": 300,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 400,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 40,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 260,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 2
     }
   ],
   "sections": [
@@ -2946,8 +3149,8 @@
       "name": "Hero",
       "anchor": "top",
       "start": 0,
-      "height": 642,
-      "background": 4,
+      "height": 816,
+      "background": 2,
       "texture": {
         "file": "",
         "size": 200,
@@ -2969,9 +3172,9 @@
       "kind": "band",
       "name": "Snapshot",
       "anchor": "top",
-      "start": 642,
-      "height": 366,
-      "background": 2,
+      "start": 816,
+      "height": 396,
+      "background": 3,
       "texture": {
         "file": "",
         "size": 200,
@@ -2993,9 +3196,9 @@
       "kind": "band",
       "name": "Overview",
       "anchor": "top",
-      "start": 1008,
-      "height": 924,
-      "background": 2,
+      "start": 1212,
+      "height": 833,
+      "background": 3,
       "texture": {
         "file": "",
         "size": 200,
@@ -3015,11 +3218,11 @@
     {
       "id": "section-dontmindme-3",
       "kind": "band",
-      "name": "Reimagining",
+      "name": "01. Reimagining the Mimic",
       "anchor": "top",
-      "start": 1932,
-      "height": 1544,
-      "background": 2,
+      "start": 2045,
+      "height": 1472,
+      "background": 3,
       "texture": {
         "file": "",
         "size": 200,
@@ -3039,11 +3242,11 @@
     {
       "id": "section-dontmindme-4",
       "kind": "band",
-      "name": "Tongue",
+      "name": "02. The Tongue as a Multi-Tool",
       "anchor": "top",
-      "start": 3476,
-      "height": 2608,
-      "background": 2,
+      "start": 3517,
+      "height": 2432,
+      "background": 3,
       "texture": {
         "file": "",
         "size": 200,
@@ -3063,11 +3266,11 @@
     {
       "id": "section-dontmindme-5",
       "kind": "band",
-      "name": "Stealth",
+      "name": "03. Stealth Through Deception",
       "anchor": "top",
-      "start": 6084,
-      "height": 2110,
-      "background": 2,
+      "start": 5949,
+      "height": 2186,
+      "background": 3,
       "texture": {
         "file": "",
         "size": 200,
@@ -3087,11 +3290,11 @@
     {
       "id": "section-dontmindme-6",
       "kind": "band",
-      "name": "Party",
+      "name": "04. Designing a Reactive D&D Party",
       "anchor": "top",
-      "start": 8194,
-      "height": 2906,
-      "background": 2,
+      "start": 8135,
+      "height": 2878,
+      "background": 3,
       "texture": {
         "file": "",
         "size": 200,
@@ -3111,11 +3314,11 @@
     {
       "id": "section-dontmindme-7",
       "kind": "band",
-      "name": "Procedural",
+      "name": "05. Procedural Dungeon Generation",
       "anchor": "top",
-      "start": 11100,
-      "height": 1256,
-      "background": 2,
+      "start": 11013,
+      "height": 1236,
+      "background": 3,
       "texture": {
         "file": "",
         "size": 200,
@@ -3135,11 +3338,11 @@
     {
       "id": "section-dontmindme-8",
       "kind": "band",
-      "name": "UI",
+      "name": "06. UI, Tutorialisation and Visual Feedback",
       "anchor": "top",
-      "start": 12356,
-      "height": 1548,
-      "background": 2,
+      "start": 12249,
+      "height": 1206,
+      "background": 3,
       "texture": {
         "file": "",
         "size": 200,
@@ -3159,11 +3362,11 @@
     {
       "id": "section-dontmindme-9",
       "kind": "band",
-      "name": "Contribution",
+      "name": "07. My Contribution",
       "anchor": "top",
-      "start": 13904,
-      "height": 1396,
-      "background": 2,
+      "start": 13455,
+      "height": 1391,
+      "background": 3,
       "texture": {
         "file": "",
         "size": 200,
@@ -3183,11 +3386,11 @@
     {
       "id": "section-dontmindme-10",
       "kind": "band",
-      "name": "Collaboration",
+      "name": "08. Collaboration and Production",
       "anchor": "top",
-      "start": 15300,
-      "height": 1236,
-      "background": 2,
+      "start": 14846,
+      "height": 1213,
+      "background": 3,
       "texture": {
         "file": "",
         "size": 200,
@@ -3207,11 +3410,11 @@
     {
       "id": "section-dontmindme-11",
       "kind": "band",
-      "name": "Reflection",
+      "name": "09. Reflection",
       "anchor": "top",
-      "start": 16536,
-      "height": 924,
-      "background": 2,
+      "start": 16059,
+      "height": 1267,
+      "background": 3,
       "texture": {
         "file": "",
         "size": 200,
@@ -3233,9 +3436,9 @@
       "kind": "band",
       "name": "Play",
       "anchor": "top",
-      "start": 17460,
-      "height": 352,
-      "background": 5,
+      "start": 17326,
+      "height": 360,
+      "background": 4,
       "texture": {
         "file": "",
         "size": 200,

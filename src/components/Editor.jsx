@@ -2711,6 +2711,33 @@ export function Editor({
                     value={itemView.rotate}
                     onChange={(rotate) => patch({ rotate })}
                   />
+                  <Select
+                    label="Box behind the item (palette colour)"
+                    value={String(itemView.boxColour || 0)}
+                    options={[["0", "No box"], ...paletteOptions(site)]}
+                    onChange={(n) => patch({ boxColour: Number(n) })}
+                  />
+                  {Number(itemView.boxColour) > 0 && (
+                    <NumberField
+                      label="Box padding (px)"
+                      value={itemView.boxPadding ?? 0}
+                      onChange={(boxPadding) => patch({ boxPadding: Math.max(0, boxPadding) })}
+                    />
+                  )}
+                  {Number(itemView.boxColour) > 0 && itemView.rotate ? (
+                    <Check
+                      label="Rotate only the picture inside its box (the box stays straight)"
+                      checked={!!itemView.rotateInFrame}
+                      onChange={(rotateInFrame) => patch({ rotateInFrame })}
+                    />
+                  ) : null}
+                  {(item.type === "image" || item.type === "gif") && (
+                    <Check
+                      label="Render behind other elements"
+                      checked={!!itemView.background}
+                      onChange={(background) => patch({ background })}
+                    />
+                  )}
                 </fieldset>
               </details>
             </div>
