@@ -124,7 +124,7 @@
     {
       "id": "image-dontmindme-0-4",
       "type": "image",
-      "name": "Media placeholder",
+      "name": "Hero image placeholder: DON'T MIND ME",
       "parent": "section-dontmindme-0",
       "h": {
         "anchor": "end",
@@ -213,12 +213,12 @@
         "on": false,
         "axis": "x"
       },
-      "file": "",
+      "file": "PolarProtocol/TrailerThe Polar Protocol",
       "poster": "",
       "controls": false,
       "loop": true,
       "autoplay": true,
-      "caption": "Hero clip placeholder: swap in an MP4 later.",
+      "caption": "",
       "captionPosition": "below",
       "captionColour": "",
       "captionSize": 14,
