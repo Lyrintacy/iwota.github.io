@@ -582,6 +582,7 @@ export function Canvas({ page, editing, selectedId, onSelect, selectedSectionId,
   const renderItem = (item) => {
     const boxed = hasBox(item);
     const isMedia = item.type === "image" || item.type === "gif" || item.type === "video";
+    const media = <MediaBody item={item} editing={editing} />;
     const boxedMedia = boxed && isMedia ? <RoughBox item={item}>{media}</RoughBox> : media;
     return (
       <div
