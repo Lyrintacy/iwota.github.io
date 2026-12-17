@@ -3004,13 +3004,13 @@
       "captionColour": "",
       "captionSize": 14,
       "radius": 30,
-      "boxColour": 3,
+      "boxColour": 5,
       "boxRotate": true,
-      "boxNoise": true,
-      "boxDetail": 10,
+      "boxNoise": false,
+      "boxDetail": 6,
       "boxPadding": 10,
       "background": false,
-      "boxOffsetX": 0,
+      "boxOffsetX": 4000,
       "boxOffsetY": 0,
       "boxFromAlpha": false
     }
