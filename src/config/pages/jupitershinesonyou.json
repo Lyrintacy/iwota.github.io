@@ -222,7 +222,7 @@
         "clickFlash": false
       },
       "emptyColour": 3,
-      "caption": "Hero image placeholder: JUPITER SHINES ON YOU",
+      "caption": "JUPITER SHINES ON YOU",
       "boxColour": 2,
       "boxRotate": true,
       "boxFromAlpha": true,
@@ -763,7 +763,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Placeholder: JUPITER SHINES ON YOU overview image",
+      "caption": "JUPITER SHINES ON YOU",
       "captionColour": 2,
       "captionPosition": "below"
     },
@@ -938,7 +938,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Placeholder: Combining traditional rail shooters with bullet hell visual"
+      "caption": "Combining traditional rail shooters with bullet hell"
     },
     {
       "type": "text",
@@ -1037,7 +1037,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Placeholder: Modernising the gameplay through danmaku visual"
+      "caption": "Modernising the gameplay through danmaku"
     },
     {
       "id": "image-jupitershinesonyou-3-8",
@@ -1239,7 +1239,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Placeholder: Communicating depth, distance and trajectory visual"
+      "caption": "Communicating depth, distance and trajectory"
     },
     {
       "type": "text",
@@ -1338,7 +1338,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Placeholder: Visual feedback as part of the gameplay visual"
+      "caption": "Visual feedback as part of the gameplay"
     },
     {
       "id": "image-jupitershinesonyou-4-8",
@@ -1540,7 +1540,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Placeholder: Sequential Shooter screenshot",
+      "caption": "Sequential Shooter",
       "captionColour": 2
     },
     {
@@ -1677,7 +1677,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Placeholder: Bullet Storm screenshot",
+      "caption": "Bullet Storm",
       "captionColour": 2
     },
     {
@@ -1814,7 +1814,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Placeholder: Plus & X screenshot",
+      "caption": "Plus & X",
       "captionColour": 2
     },
     {
@@ -1951,7 +1951,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Placeholder: Circle of Death screenshot",
+      "caption": "Circle of Death",
       "captionColour": 2
     },
     {
@@ -2368,7 +2368,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Placeholder: Supporting the anime-inspired identity visual"
+      "caption": "Supporting the anime-inspired identity"
     },
     {
       "id": "image-jupitershinesonyou-7-5",
@@ -2570,7 +2570,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Placeholder: Building a mythology around the encounters visual"
+      "caption": "Building a mythology around the encounters"
     },
     {
       "id": "image-jupitershinesonyou-8-5",
@@ -2772,7 +2772,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Placeholder: Learning how players interpret the experience visual"
+      "caption": "Learning how players interpret the experience"
     },
     {
       "id": "image-jupitershinesonyou-9-5",

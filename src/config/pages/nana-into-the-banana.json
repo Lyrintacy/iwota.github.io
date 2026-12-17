@@ -222,7 +222,7 @@
         "clickFlash": false
       },
       "emptyColour": 3,
-      "caption": "Hero image placeholder: NANA: INTO THE BANANA",
+      "caption": "NANA: INTO THE BANANA",
       "boxColour": 2,
       "boxFromAlpha": true,
       "boxRotate": true,
@@ -764,7 +764,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Placeholder: NANA: INTO THE BANANA overview image",
+      "caption": "NANA: INTO THE BANANA",
       "captionColour": 2,
       "captionPosition": "below"
     },
@@ -939,7 +939,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Placeholder: From physical transformation to changing player capabilities visual"
+      "caption": "From physical transformation to changing player capabilities"
     },
     {
       "type": "text",
@@ -1038,7 +1038,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Placeholder: Making evolution an objective rather than an automatic reward visual"
+      "caption": "Making evolution an objective rather than an automatic reward"
     },
     {
       "id": "image-nana-into-the-banana-3-8",
@@ -1277,7 +1277,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Placeholder: Finding a balance between passive offence and active movement visual"
+      "caption": "Finding a balance between passive offence and active movement"
     },
     {
       "id": "image-nana-into-the-banana-4-5",

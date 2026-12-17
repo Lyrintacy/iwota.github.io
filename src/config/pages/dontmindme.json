@@ -222,7 +222,7 @@
         "clickFlash": false
       },
       "emptyColour": 3,
-      "caption": "Hero image placeholder: DON'T MIND ME"
+      "caption": "DON'T MIND ME"
     },
     {
       "id": "image-dontmindme-1-1",
@@ -758,7 +758,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Placeholder: DON'T MIND ME overview image",
+      "caption": "DON'T MIND ME",
       "captionColour": 2,
       "captionPosition": "below"
     },
@@ -896,7 +896,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Placeholder: Turning a stationary trap into a playable character visual"
+      "caption": "Turning a stationary trap into a playable character"
     },
     {
       "id": "image-dontmindme-3-5",
@@ -1135,7 +1135,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Placeholder: Connecting traversal, interaction and combat visual"
+      "caption": "Connecting traversal, interaction and combat"
     },
     {
       "id": "image-dontmindme-4-5",
@@ -1337,7 +1337,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Placeholder: Turning the mimic's stationary nature into an advantage visual"
+      "caption": "Turning the mimic's stationary nature into an advantage"
     },
     {
       "type": "text",
@@ -1436,7 +1436,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Placeholder: Designing encounters around preparation visual"
+      "caption": "Designing encounters around preparation"
     },
     {
       "id": "image-dontmindme-5-8",
@@ -1638,7 +1638,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Placeholder: Making enemies predictable through their archetypes visual"
+      "caption": "Making enemies predictable through their archetypes"
     },
     {
       "type": "text",
@@ -1737,7 +1737,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Placeholder: Escalating tension through enemy reactions visual"
+      "caption": "Escalating tension through enemy reactions"
     },
     {
       "id": "image-dontmindme-6-8",
@@ -1939,7 +1939,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Placeholder: Supporting replayability through procedural systems visual"
+      "caption": "Supporting replayability through procedural systems"
     },
     {
       "id": "image-dontmindme-7-5",
@@ -2141,7 +2141,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Placeholder: Making gameplay understandable and readable visual"
+      "caption": "Making gameplay understandable and readable"
     },
     {
       "id": "image-dontmindme-8-5",
