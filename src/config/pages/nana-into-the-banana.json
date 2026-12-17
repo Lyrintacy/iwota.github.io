@@ -1990,6 +1990,17 @@
       "start": 0,
       "height": 666,
       "background": 4,
+      "texture": {
+        "file": "",
+        "size": 200,
+        "offsetX": 0,
+        "offsetY": 0,
+        "scrollX": false,
+        "speedX": 0.5,
+        "scrollY": false,
+        "speedY": 0.5,
+        "rotate": 0
+      },
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -2003,6 +2014,17 @@
       "start": 666,
       "height": 336,
       "background": 3,
+      "texture": {
+        "file": "",
+        "size": 200,
+        "offsetX": 0,
+        "offsetY": 0,
+        "scrollX": false,
+        "speedX": 0.5,
+        "scrollY": false,
+        "speedY": 0.5,
+        "rotate": 0
+      },
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -2016,6 +2038,17 @@
       "start": 1002,
       "height": 1116,
       "background": 3,
+      "texture": {
+        "file": "",
+        "size": 200,
+        "offsetX": 0,
+        "offsetY": 0,
+        "scrollX": false,
+        "speedX": 0.5,
+        "scrollY": false,
+        "speedY": 0.5,
+        "rotate": 0
+      },
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -2029,6 +2062,17 @@
       "start": 2118,
       "height": 1852,
       "background": 3,
+      "texture": {
+        "file": "",
+        "size": 200,
+        "offsetX": 0,
+        "offsetY": 0,
+        "scrollX": false,
+        "speedX": 0.5,
+        "scrollY": false,
+        "speedY": 0.5,
+        "rotate": 0
+      },
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -2042,6 +2086,17 @@
       "start": 3970,
       "height": 2600,
       "background": 3,
+      "texture": {
+        "file": "",
+        "size": 200,
+        "offsetX": 0,
+        "offsetY": 0,
+        "scrollX": false,
+        "speedX": 0.5,
+        "scrollY": false,
+        "speedY": 0.5,
+        "rotate": 0
+      },
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -2055,6 +2110,17 @@
       "start": 6570,
       "height": 1136,
       "background": 3,
+      "texture": {
+        "file": "",
+        "size": 200,
+        "offsetX": 0,
+        "offsetY": 0,
+        "scrollX": false,
+        "speedX": 0.5,
+        "scrollY": false,
+        "speedY": 0.5,
+        "rotate": 0
+      },
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -2068,6 +2134,17 @@
       "start": 7706,
       "height": 948,
       "background": 3,
+      "texture": {
+        "file": "",
+        "size": 200,
+        "offsetX": 0,
+        "offsetY": 0,
+        "scrollX": false,
+        "speedX": 0.5,
+        "scrollY": false,
+        "speedY": 0.5,
+        "rotate": 0
+      },
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -2081,6 +2158,17 @@
       "start": 8654,
       "height": 1300,
       "background": 3,
+      "texture": {
+        "file": "",
+        "size": 200,
+        "offsetX": 0,
+        "offsetY": 0,
+        "scrollX": false,
+        "speedX": 0.5,
+        "scrollY": false,
+        "speedY": 0.5,
+        "rotate": 0
+      },
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -2094,6 +2182,17 @@
       "start": 9954,
       "height": 980,
       "background": 3,
+      "texture": {
+        "file": "",
+        "size": 200,
+        "offsetX": 0,
+        "offsetY": 0,
+        "scrollX": false,
+        "speedX": 0.5,
+        "scrollY": false,
+        "speedY": 0.5,
+        "rotate": 0
+      },
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -2107,6 +2206,17 @@
       "start": 10934,
       "height": 876,
       "background": 3,
+      "texture": {
+        "file": "",
+        "size": 200,
+        "offsetX": 0,
+        "offsetY": 0,
+        "scrollX": false,
+        "speedX": 0.5,
+        "scrollY": false,
+        "speedY": 0.5,
+        "rotate": 0
+      },
       "overlay": {
         "colour": 1,
         "opacity": 0
@@ -2120,6 +2230,17 @@
       "start": 11810,
       "height": 352,
       "background": 5,
+      "texture": {
+        "file": "",
+        "size": 200,
+        "offsetX": 0,
+        "offsetY": 0,
+        "scrollX": false,
+        "speedX": 0.5,
+        "scrollY": false,
+        "speedY": 0.5,
+        "rotate": 0
+      },
       "overlay": {
         "colour": 1,
         "opacity": 0
