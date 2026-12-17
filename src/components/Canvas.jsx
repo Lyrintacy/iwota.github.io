@@ -1,9 +1,9 @@
 import React, { createContext, useContext, useEffect, useLayoutEffect, useRef, useState } from "react";
-import { BUILTIN_TEXT_STYLES, bandTop, contentLayout, cornerRadius, sectionTop, inlineTokens, hasBox, isBand, itemStyle, mediaUrl, opensFullScreen, pageHeight, panPos, panShift, rotatesInBox, styleOf, unitFor } from "../lib/model.js";
+import { BUILTIN_TEXT_STYLES, bandTop, contentLayout, cornerRadius, sectionTop, inlineTokens, hasBox, isBand, itemStyle, mediaUrl, opensFullScreen, pageHeight, panPos, panShift, styleOf, unitFor } from "../lib/model.js";
 import { useMedia } from "../lib/media.js";
 import { createPortal } from "react-dom";
 import { NavContext, pageHref } from "../lib/nav.js";
-import { boxCss, hashString } from "../lib/boxes.js";
+import { boxCss, hashString, roughCss, roughPoints } from "../lib/boxes.js";
 
 // Height / width of a picture (1 until it loads). A texture needs it for its tile's height.
 function useImageAspect(url) {
@@ -510,33 +510,35 @@ export function Canvas({ page, editing, selectedId, onSelect, selectedSectionId,
   const itemsIn = (parent) => page.items.filter((i) => (i.parent || "") === parent);
   const renderItem = (item) => {
     const boxed = hasBox(item);
-    const inBox = rotatesInBox(item);
     const isMedia = item.type === "image" || item.type === "gif" || item.type === "video";
     const pad = `calc(${Number(item.boxPadding) || 0} * var(--u, 1px))`;
-    const media = inBox ? (
-      <div
-        className="box-body"
-        style={{
-          transform: `rotate(${Number(item.rotate)}deg)`,
-          transformOrigin: `${(item.pivot || [50, 50])[0]}% ${(item.pivot || [50, 50])[1]}%`,
-        }}
-      >
-        <MediaBody item={item} editing={editing} />
-      </div>
-    ) : (
+    // The rough outline behind a picture: points around it (level of detail), joined, filled
+    // with the box colour. Its offset grows it away from the picture.
+    const roughSeed = hashString(item.id);
+    const roughName = `rough-${item.id.replace(/[^a-zA-Z0-9]/g, "")}`;
+    const rough = boxed && isMedia ? roughPoints(item.boxDetail || 8, roughSeed, !!item.boxNoise) : null;
+    const clip = rough ? `polygon(${rough.map(([x, y]) => `${x}% ${y}%`).join(", ")})` : undefined;
+    const media = (
       <MediaBody item={item} editing={editing} />
     );
-    // The procedural box: the same wobbling outline as the text boxes, behind the picture.
-    const boxName = `ibox-${item.id.replace(/[^a-zA-Z0-9]/g, "")}`;
-    const boxed_ = boxed && isMedia ? (
+    const boxedMedia = rough ? (
       <>
-        <style>{boxCss(boxName, hashString(item.id))}</style>
+        {item.boxRotate && <style>{roughCss(roughName, roughSeed, rough)}</style>}
         <div
-          className={`tbox ibox ${boxName} ${inBox ? "box-straight" : ""}`}
-          style={{ "--box-bg": `var(--color-${Number(item.boxColour)})`, "--pad": pad }}
-        >
-          {media}
-        </div>
+          className={item.boxRotate ? roughName : undefined}
+          style={{
+            position: "absolute",
+            top: `calc(-1 * ${pad})`,
+            left: `calc(-1 * ${pad})`,
+            right: `calc(-1 * ${pad})`,
+            bottom: `calc(-1 * ${pad})`,
+            zIndex: -1,
+            background: `var(--color-${Number(item.boxColour)})`,
+            clipPath: clip,
+            pointerEvents: "none",
+          }}
+        />
+        {media}
       </>
     ) : (
       media
@@ -561,7 +563,7 @@ export function Canvas({ page, editing, selectedId, onSelect, selectedSectionId,
         {(item.type === "button" || (item.type === "gif" && item.button)) && (
           <ButtonItem item={item} editing={editing} />
         )}
-        <Captioned item={item}>{boxed_}</Captioned>
+        <Captioned item={item}>{boxedMedia}</Captioned>
       </div>
     );
   };

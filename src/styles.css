@@ -85,32 +85,9 @@ body {
 .item.item-behind {
   z-index: 0;
 }
-/* A procedural box behind a picture (same wobbling outline as a text box). The padding is the
-   space between the outline and the picture. */
-.tbox.ibox {
-  position: absolute;
-  inset: 0;
-  display: block;
-  padding: var(--pad, 0px);
-  margin: 0;
-  overflow: hidden;
-}
-.tbox.ibox::before {
-  z-index: -1;
-}
-.tbox.ibox > .media,
-.tbox.ibox > .box-body {
-  position: absolute;
-  inset: var(--pad, 0px);
-  width: auto;
-  height: auto;
-}
-.tbox.ibox > .box-body .media {
-  width: 100%;
-  height: 100%;
-}
-.tbox.ibox > .media {
-  z-index: 0;
+/* The rough outline behind a picture is drawn by the canvas (clip-path, behind the picture). */
+.rough-box {
+  pointer-events: none;
 }
 .media {
   display: block;

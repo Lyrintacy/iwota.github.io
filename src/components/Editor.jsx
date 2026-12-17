@@ -2719,18 +2719,30 @@ export function Editor({
                   />
                   {Number(itemView.boxColour) > 0 && (
                     <NumberField
-                      label="Box padding (px)"
+                      label="Offset from the picture (px)"
                       value={itemView.boxPadding ?? 0}
                       onChange={(boxPadding) => patch({ boxPadding: Math.max(0, boxPadding) })}
                     />
                   )}
-                  {Number(itemView.boxColour) > 0 && itemView.rotate ? (
-                    <Check
-                      label="Rotate only the picture inside its box (the box stays straight)"
-                      checked={!!itemView.rotateInFrame}
-                      onChange={(rotateInFrame) => patch({ rotateInFrame })}
-                    />
-                  ) : null}
+                  {Number(itemView.boxColour) > 0 && (item.type === "image" || item.type === "gif") && (
+                    <>
+                      <NumberField
+                        label="Level of detail (points around the outline)"
+                        value={itemView.boxDetail ?? 8}
+                        onChange={(boxDetail) => patch({ boxDetail: Math.min(40, Math.max(4, Math.round(boxDetail))) })}
+                      />
+                      <Check
+                        label="Outline rotates and wiggles (like the text boxes)"
+                        checked={!!itemView.boxRotate}
+                        onChange={(boxRotate) => patch({ boxRotate })}
+                      />
+                      <Check
+                        label="Point noise: each point moves on its own (like the text boxes)"
+                        checked={!!itemView.boxNoise}
+                        onChange={(boxNoise) => patch({ boxNoise })}
+                      />
+                    </>
+                  )}
                   {(item.type === "image" || item.type === "gif") && (
                     <Check
                       label="Render behind other elements"

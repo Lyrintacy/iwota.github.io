@@ -419,8 +419,7 @@ export function itemStyle(item) {
   const y = axis(item.v, "top", "bottom", "height");
   const [px0, py] = item.pivot || [50, 50];
   const transforms = [`translate(${x.shift}, ${y.shift})`];
-  // With a box and "rotate inside the box" on, the picture turns inside the box instead.
-  if (item.rotate && !rotatesInBox(item)) transforms.push(`rotate(${Number(item.rotate)}deg)`);
+  if (item.rotate) transforms.push(`rotate(${Number(item.rotate)}deg)`);
   return {
     position: "absolute",
     ...x.style,
@@ -435,10 +434,6 @@ export function hasBox(item) {
   return Number(item.boxColour) > 0;
 }
 
-/** Whether the item's rotation turns only the picture inside its box (box stays straight). */
-export function rotatesInBox(item) {
-  return !!item.rotateInFrame && hasBox(item) && !!item.rotate;
-}
 
 // --- Media paths ---------------------------------------------------------------
 /**
