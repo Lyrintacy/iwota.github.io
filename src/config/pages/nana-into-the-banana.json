@@ -5,7 +5,7 @@
   "showInBar": false,
   "keepWhenOpened": false,
   "canvas": {
-    "height": 17273,
+    "height": 16989,
     "designWidth": 1200,
     "designHeight": 800
   },
@@ -2701,7 +2701,7 @@
       "name": "Hero",
       "anchor": "top",
       "start": 0,
-      "height": 907,
+      "height": 666,
       "background": 2,
       "texture": {
         "file": "",
@@ -2724,8 +2724,8 @@
       "kind": "content",
       "name": "Snapshot",
       "anchor": "top",
-      "start": 907,
-      "height": 346,
+      "start": 0,
+      "height": 336,
       "background": 3,
       "texture": {
         "file": "",
@@ -2748,7 +2748,7 @@
       "kind": "content",
       "name": "Overview",
       "anchor": "top",
-      "start": 1253,
+      "start": 0,
       "height": 1308,
       "background": 3,
       "texture": {
@@ -2772,7 +2772,7 @@
       "kind": "content",
       "name": "01. Making Evolution a Gameplay Mechanic",
       "anchor": "top",
-      "start": 2561,
+      "start": 0,
       "height": 2866,
       "background": 3,
       "texture": {
@@ -2796,7 +2796,7 @@
       "kind": "content",
       "name": "02. Designing Combat and Weapon Progression",
       "anchor": "top",
-      "start": 5427,
+      "start": 0,
       "height": 3581,
       "background": 3,
       "texture": {
@@ -2820,7 +2820,7 @@
       "kind": "content",
       "name": "03. Designing Enemy Wave Progression",
       "anchor": "top",
-      "start": 9008,
+      "start": 0,
       "height": 1360,
       "background": 3,
       "texture": {
@@ -2844,7 +2844,7 @@
       "kind": "content",
       "name": "04. Approaching the Theme and Target Audience",
       "anchor": "top",
-      "start": 10368,
+      "start": 0,
       "height": 1419,
       "background": 3,
       "texture": {
@@ -2868,7 +2868,7 @@
       "kind": "content",
       "name": "05. My Contribution",
       "anchor": "top",
-      "start": 11787,
+      "start": 0,
       "height": 1764,
       "background": 3,
       "texture": {
@@ -2892,7 +2892,7 @@
       "kind": "content",
       "name": "06. Collaboration and Production",
       "anchor": "top",
-      "start": 13551,
+      "start": 0,
       "height": 1398,
       "background": 3,
       "texture": {
@@ -2916,7 +2916,7 @@
       "kind": "content",
       "name": "07. Reflection",
       "anchor": "top",
-      "start": 14949,
+      "start": 0,
       "height": 1939,
       "background": 3,
       "texture": {
@@ -2940,8 +2940,8 @@
       "kind": "content",
       "name": "Play",
       "anchor": "top",
-      "start": 16888,
-      "height": 385,
+      "start": 0,
+      "height": 352,
       "background": 4,
       "texture": {
         "file": "",

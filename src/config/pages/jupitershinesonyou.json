@@ -5,7 +5,7 @@
   "showInBar": false,
   "keepWhenOpened": false,
   "canvas": {
-    "height": 28855,
+    "height": 28571,
     "designWidth": 1200,
     "designHeight": 800
   },
@@ -4036,7 +4036,7 @@
       "name": "Hero",
       "anchor": "top",
       "start": 0,
-      "height": 907,
+      "height": 666,
       "background": 2,
       "texture": {
         "file": "",
@@ -4059,8 +4059,8 @@
       "kind": "content",
       "name": "Snapshot",
       "anchor": "top",
-      "start": 907,
-      "height": 346,
+      "start": 0,
+      "height": 336,
       "background": 3,
       "texture": {
         "file": "",
@@ -4083,7 +4083,7 @@
       "kind": "content",
       "name": "Overview",
       "anchor": "top",
-      "start": 1253,
+      "start": 0,
       "height": 1273,
       "background": 3,
       "texture": {
@@ -4107,7 +4107,7 @@
       "kind": "content",
       "name": "01. Reinterpreting the On-Rails Shooter",
       "anchor": "top",
-      "start": 2526,
+      "start": 0,
       "height": 3916,
       "background": 3,
       "texture": {
@@ -4131,7 +4131,7 @@
       "kind": "content",
       "name": "02. Designing Projectile Readability",
       "anchor": "top",
-      "start": 6442,
+      "start": 0,
       "height": 3541,
       "background": 3,
       "texture": {
@@ -4155,7 +4155,7 @@
       "kind": "content",
       "name": "03. Designing the Boss Encounters",
       "anchor": "top",
-      "start": 9983,
+      "start": 0,
       "height": 5589,
       "background": 3,
       "texture": {
@@ -4179,7 +4179,7 @@
       "kind": "content",
       "name": "04. Projectile Framework and Technical Implementation",
       "anchor": "top",
-      "start": 15572,
+      "start": 0,
       "height": 1681,
       "background": 3,
       "texture": {
@@ -4203,7 +4203,7 @@
       "kind": "content",
       "name": "05. Visual Direction and Presentation",
       "anchor": "top",
-      "start": 17253,
+      "start": 0,
       "height": 2044,
       "background": 3,
       "texture": {
@@ -4227,7 +4227,7 @@
       "kind": "content",
       "name": "06. Narrative and Boss Identity",
       "anchor": "top",
-      "start": 19297,
+      "start": 0,
       "height": 2735,
       "background": 3,
       "texture": {
@@ -4251,7 +4251,7 @@
       "kind": "content",
       "name": "07. Playtesting and Iteration",
       "anchor": "top",
-      "start": 22032,
+      "start": 0,
       "height": 2735,
       "background": 3,
       "texture": {
@@ -4275,7 +4275,7 @@
       "kind": "content",
       "name": "08. My Contribution",
       "anchor": "top",
-      "start": 24767,
+      "start": 0,
       "height": 1539,
       "background": 3,
       "texture": {
@@ -4299,7 +4299,7 @@
       "kind": "content",
       "name": "09. Reflection",
       "anchor": "top",
-      "start": 26306,
+      "start": 0,
       "height": 2164,
       "background": 3,
       "texture": {
@@ -4323,8 +4323,8 @@
       "kind": "content",
       "name": "Play",
       "anchor": "top",
-      "start": 28470,
-      "height": 385,
+      "start": 0,
+      "height": 352,
       "background": 4,
       "texture": {
         "file": "",

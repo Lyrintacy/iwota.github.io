@@ -5,7 +5,7 @@
   "showInBar": false,
   "keepWhenOpened": false,
   "canvas": {
-    "height": 24667,
+    "height": 24474,
     "designWidth": 1200,
     "designHeight": 800
   },
@@ -3513,7 +3513,7 @@
       "name": "Hero",
       "anchor": "top",
       "start": 0,
-      "height": 816,
+      "height": 666,
       "background": 2,
       "texture": {
         "file": "",
@@ -3536,8 +3536,8 @@
       "kind": "content",
       "name": "Snapshot",
       "anchor": "top",
-      "start": 816,
-      "height": 346,
+      "start": 0,
+      "height": 336,
       "background": 3,
       "texture": {
         "file": "",
@@ -3560,7 +3560,7 @@
       "kind": "content",
       "name": "Overview",
       "anchor": "top",
-      "start": 1162,
+      "start": 0,
       "height": 1066,
       "background": 3,
       "texture": {
@@ -3584,7 +3584,7 @@
       "kind": "content",
       "name": "01. Reimagining the Mimic",
       "anchor": "top",
-      "start": 2228,
+      "start": 0,
       "height": 2098,
       "background": 3,
       "texture": {
@@ -3608,7 +3608,7 @@
       "kind": "content",
       "name": "02. The Tongue as a Multi-Tool",
       "anchor": "top",
-      "start": 4326,
+      "start": 0,
       "height": 3560,
       "background": 3,
       "texture": {
@@ -3632,7 +3632,7 @@
       "kind": "content",
       "name": "03. Stealth Through Deception",
       "anchor": "top",
-      "start": 7886,
+      "start": 0,
       "height": 3070,
       "background": 3,
       "texture": {
@@ -3656,7 +3656,7 @@
       "kind": "content",
       "name": "04. Designing a Reactive D&D Party",
       "anchor": "top",
-      "start": 10956,
+      "start": 0,
       "height": 3970,
       "background": 3,
       "texture": {
@@ -3680,7 +3680,7 @@
       "kind": "content",
       "name": "05. Procedural Dungeon Generation",
       "anchor": "top",
-      "start": 14926,
+      "start": 0,
       "height": 1723,
       "background": 3,
       "texture": {
@@ -3704,7 +3704,7 @@
       "kind": "content",
       "name": "06. UI, Tutorialisation and Visual Feedback",
       "anchor": "top",
-      "start": 16649,
+      "start": 0,
       "height": 1856,
       "background": 3,
       "texture": {
@@ -3728,7 +3728,7 @@
       "kind": "content",
       "name": "07. My Contribution",
       "anchor": "top",
-      "start": 18505,
+      "start": 0,
       "height": 1952,
       "background": 3,
       "texture": {
@@ -3752,7 +3752,7 @@
       "kind": "content",
       "name": "08. Collaboration and Production",
       "anchor": "top",
-      "start": 20457,
+      "start": 0,
       "height": 1698,
       "background": 3,
       "texture": {
@@ -3776,7 +3776,7 @@
       "kind": "content",
       "name": "09. Reflection",
       "anchor": "top",
-      "start": 22155,
+      "start": 0,
       "height": 2127,
       "background": 3,
       "texture": {
@@ -3800,8 +3800,8 @@
       "kind": "content",
       "name": "Play",
       "anchor": "top",
-      "start": 24282,
-      "height": 385,
+      "start": 0,
+      "height": 352,
       "background": 4,
       "texture": {
         "file": "",
