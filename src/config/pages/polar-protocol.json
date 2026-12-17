@@ -2,7 +2,7 @@
   "id": "polar-protocol",
   "title": "Polar Protocol",
   "useDefaults": false,
-  "showInBar": true,
+  "showInBar": false,
   "keepWhenOpened": false,
   "canvas": {
     "height": 13080,
@@ -221,7 +221,15 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 2
+      "emptyColour": 2,
+      "boxColour": 2,
+      "boxNoise": false,
+      "boxRotate": true,
+      "boxDetail": 6,
+      "boxPadding": 0,
+      "boxFromAlpha": true,
+      "boxOffsetX": 40,
+      "boxOffsetY": 40
     },
     {
       "id": "image-e9bu9",
@@ -3143,7 +3151,16 @@
       "captionPosition": "below",
       "captionColour": "",
       "captionSize": 14,
-      "radius": 30
+      "radius": 30,
+      "boxColour": 3,
+      "boxRotate": true,
+      "boxNoise": true,
+      "boxDetail": 10,
+      "boxPadding": 10,
+      "background": false,
+      "boxOffsetX": 0,
+      "boxOffsetY": 0,
+      "boxFromAlpha": false
     }
   ],
   "sections": [

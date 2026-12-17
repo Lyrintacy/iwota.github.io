@@ -222,7 +222,13 @@
         "clickFlash": false
       },
       "emptyColour": 3,
-      "caption": "Hero image placeholder: NANA: INTO THE BANANA"
+      "caption": "Hero image placeholder: NANA: INTO THE BANANA",
+      "boxColour": 2,
+      "boxFromAlpha": true,
+      "boxRotate": true,
+      "boxNoise": false,
+      "boxOffsetX": 40,
+      "boxOffsetY": 40
     },
     {
       "id": "image-nana-into-the-banana-1-1",

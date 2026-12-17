@@ -222,7 +222,12 @@
         "clickFlash": false
       },
       "emptyColour": 3,
-      "caption": "Hero image placeholder: JUPITER SHINES ON YOU"
+      "caption": "Hero image placeholder: JUPITER SHINES ON YOU",
+      "boxColour": 2,
+      "boxRotate": true,
+      "boxFromAlpha": true,
+      "boxOffsetX": 40,
+      "boxOffsetY": 40
     },
     {
       "id": "image-jupitershinesonyou-1-1",
