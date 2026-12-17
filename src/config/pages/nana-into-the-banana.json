@@ -11,6 +11,47 @@
   },
   "items": [
     {
+      "id": "video-nana-into-the-banana-0-5",
+      "type": "video",
+      "name": "Video placeholder",
+      "parent": "section-nana-into-the-banana-0",
+      "h": {
+        "anchor": "stretch",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 300,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": -200,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 200,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "PolarProtocol/TrailerThe Polar Protocol",
+      "poster": "",
+      "controls": false,
+      "loop": true,
+      "autoplay": true,
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "mute": true
+    },
+    {
       "type": "text",
       "name": "",
       "parent": "section-nana-into-the-banana-0",
@@ -19,7 +60,7 @@
         "offset": -50,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 560,
+        "size": 860,
         "sizeUnit": "px"
       },
       "v": {
@@ -45,7 +86,7 @@
       "color": 2,
       "id": "text-nana-into-the-banana-0-1",
       "size": 130,
-      "text": "{box1-5:NANA: INTO THE BANANA}"
+      "text": "{box2-4:NANA: INTO THE BANANA}"
     },
     {
       "type": "text",
@@ -61,7 +102,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 655.0,
+        "offset": 408,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -82,7 +123,7 @@
       "color": 1,
       "id": "text-nana-into-the-banana-0-2",
       "size": 30,
-      "text": "{box1-5:Making evolution playable through movement, combat and progression.}"
+      "text": "{box2-4:Making evolution playable through movement, combat and progression.}"
     },
     {
       "type": "text",
@@ -98,7 +139,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 810.0,
+        "offset": 556,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -119,7 +160,7 @@
       "color": 1,
       "id": "text-nana-into-the-banana-0-3",
       "size": 25,
-      "text": "{box1-5:**Futuregames GP2 — 1st Place**}"
+      "text": "{box2-4:**Futuregames GP2 — 1st Place**}"
     },
     {
       "id": "image-nana-into-the-banana-0-4",
@@ -128,10 +169,10 @@
       "parent": "section-nana-into-the-banana-0",
       "h": {
         "anchor": "end",
-        "offset": -100,
+        "offset": -130,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 652,
+        "size": 852,
         "sizeUnit": "px"
       },
       "v": {
@@ -139,7 +180,7 @@
         "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 652,
+        "size": 852,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -182,47 +223,6 @@
       },
       "emptyColour": 3,
       "caption": "Hero image placeholder: NANA: INTO THE BANANA"
-    },
-    {
-      "id": "video-nana-into-the-banana-0-5",
-      "type": "video",
-      "name": "Video placeholder",
-      "parent": "section-nana-into-the-banana-0",
-      "h": {
-        "anchor": "start",
-        "offset": 0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 300,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": -200,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 200,
-        "sizeUnit": "px"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "file": "PolarProtocol/TrailerThe Polar Protocol",
-      "poster": "",
-      "controls": false,
-      "loop": true,
-      "autoplay": true,
-      "caption": "",
-      "captionPosition": "below",
-      "captionColour": "",
-      "captionSize": 14,
-      "mute": true
     },
     {
       "id": "image-nana-into-the-banana-1-1",
@@ -622,7 +622,7 @@
       "color": 2,
       "id": "text-nana-into-the-banana-1-10",
       "size": 20,
-      "text": "{box4-5:My role: Product Owner / Lead Designer}"
+      "text": "{box4-5:My role: Product Owner & Lead Designer}"
     },
     {
       "type": "text",
@@ -675,7 +675,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 282.0,
+        "offset": 282,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -813,7 +813,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 504.0,
+        "offset": 504,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -850,7 +850,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 589.0,
+        "offset": 589,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -888,7 +888,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 504.0,
+        "offset": 504,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -1188,7 +1188,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 504.0,
+        "offset": 504,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1225,7 +1225,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 589.0,
+        "offset": 589,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1263,7 +1263,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 504.0,
+        "offset": 504,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -1427,7 +1427,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 378.0,
+        "offset": 378,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1567,7 +1567,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 474.0,
+        "offset": 474,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1707,7 +1707,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 282.0,
+        "offset": 282,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2069,7 +2069,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 378.0,
+        "offset": 378,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2209,7 +2209,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 282.0,
+        "offset": 282,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2231,72 +2231,6 @@
       "id": "text-nana-into-the-banana-9-2",
       "size": 25,
       "text": "Looking back, I am particularly happy with how we interpreted the Evolution theme.\n\n\n\nThe deliberately absurd transformation from an anime-inspired girl into a banana gave the project a distinctive identity, while the survivors-like structure allowed us to translate the theme into meaningful gameplay progression.\n\n\n\n**One of the most valuable aspects of the project was balancing the scope of the combat system.** Rather than introducing numerous independent weapons, we focused on a smaller number of complementary tools that could be developed through progression.\n\n\n\nThis allowed us to create more depth within a limited production timeframe, while maintaining a clear relationship between movement and combat.\n\n\n\nThe project also gave me valuable experience in leading a multidisciplinary team, coordinating technical implementation and maintaining cohesion between gameplay systems, visual effects and the overall direction.\n\n\n\nWe successfully delivered the project and achieved first place in Futuregames GP2.\n\n\n\n"
-    },
-    {
-      "id": "image-nana-into-the-banana-9-3",
-      "type": "image",
-      "name": "Divider",
-      "parent": "section-nana-into-the-banana-9",
-      "h": {
-        "anchor": "center",
-        "offset": 0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 340,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "end",
-        "offset": 0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 10,
-        "sizeUnit": "px"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "file": "",
-      "alt": "",
-      "fit": "contain",
-      "hoverOnly": false,
-      "thumbnail": "",
-      "button": false,
-      "link": {
-        "kind": "none",
-        "url": "",
-        "section": "",
-        "page": "",
-        "newTab": false
-      },
-      "fx": {
-        "shake": true,
-        "shakeMs": 600,
-        "shakeAmount": 100,
-        "flash": true,
-        "flashMs": 300,
-        "flashColour": 0,
-        "flashStrength": 95,
-        "shine": true,
-        "shineDelayMs": 0,
-        "shineMs": 700,
-        "shineWidth": 70,
-        "shineColour": 4,
-        "shineSlant": 18,
-        "clickFlash": true
-      },
-      "caption": "",
-      "captionPosition": "below",
-      "captionColour": "",
-      "captionSize": 14,
-      "emptyColour": 4,
-      "radius": 1000
     },
     {
       "type": "text",
@@ -2462,7 +2396,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "PolarProtocol/PollarProtocolThumbnail.png",
+      "file": "NanaIntoBanana/NananIntoTheBananaThumbnail.PNG",
       "alt": "",
       "fit": "cover",
       "hoverOnly": false,

@@ -615,7 +615,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "{box4-1:My role: Product Owner / Game Designer}",
+      "text": "{box4-1:My role: Product Owner & Lead Designer}",
       "font": "font",
       "level": "p",
       "align": "right",

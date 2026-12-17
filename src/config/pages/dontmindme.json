@@ -11,6 +11,47 @@
   },
   "items": [
     {
+      "id": "video-dontmindme-0-5",
+      "type": "video",
+      "name": "Video placeholder",
+      "parent": "section-dontmindme-0",
+      "h": {
+        "anchor": "stretch",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 300,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": -200,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 200,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "PolarProtocol/TrailerThe Polar Protocol",
+      "poster": "",
+      "controls": false,
+      "loop": true,
+      "autoplay": true,
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "mute": true
+    },
+    {
       "type": "text",
       "name": "",
       "parent": "section-dontmindme-0",
@@ -19,7 +60,7 @@
         "offset": -50,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 560,
+        "size": 660,
         "sizeUnit": "px"
       },
       "v": {
@@ -45,7 +86,7 @@
       "color": 2,
       "id": "text-dontmindme-0-1",
       "size": 130,
-      "text": "{box1-4:DON'T MIND ME}"
+      "text": "{box2-4:DON'T MIND ME}"
     },
     {
       "type": "text",
@@ -61,7 +102,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 460.0,
+        "offset": 460,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -82,7 +123,7 @@
       "color": 1,
       "id": "text-dontmindme-0-2",
       "size": 30,
-      "text": "{box1-4:Turning a stationary mimic into a fast-paced stealth-action predator.}"
+      "text": "{box2-4:Turning a stationary mimic into a fast-paced stealth-action predator.}"
     },
     {
       "type": "text",
@@ -98,7 +139,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 615.0,
+        "offset": 615,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -119,7 +160,7 @@
       "color": 1,
       "id": "text-dontmindme-0-3",
       "size": 25,
-      "text": "{box1-4:**Futuregames GP4 — 1st Place**}"
+      "text": "{box2-4:**Futuregames GP4 — 1st Place**}"
     },
     {
       "id": "image-dontmindme-0-4",
@@ -182,47 +223,6 @@
       },
       "emptyColour": 3,
       "caption": "Hero image placeholder: DON'T MIND ME"
-    },
-    {
-      "id": "video-dontmindme-0-5",
-      "type": "video",
-      "name": "Video placeholder",
-      "parent": "section-dontmindme-0",
-      "h": {
-        "anchor": "start",
-        "offset": 0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 300,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": -200,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 200,
-        "sizeUnit": "px"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "file": "PolarProtocol/TrailerThe Polar Protocol",
-      "poster": "",
-      "controls": false,
-      "loop": true,
-      "autoplay": true,
-      "caption": "",
-      "captionPosition": "below",
-      "captionColour": "",
-      "captionSize": 14,
-      "mute": true
     },
     {
       "id": "image-dontmindme-1-1",
@@ -585,7 +585,7 @@
       "color": 1,
       "id": "text-dontmindme-1-9",
       "size": 40,
-      "text": "{box5-3:Diversion / Perforce}"
+      "text": "{box5-3:Diversion}"
     },
     {
       "type": "text",
@@ -622,7 +622,7 @@
       "color": 2,
       "id": "text-dontmindme-1-10",
       "size": 20,
-      "text": "{box4-1:My role: }"
+      "text": "{box4-1:My role: Lead Designer & UI UX Designer} "
     },
     {
       "type": "text",
@@ -675,7 +675,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 282.0,
+        "offset": 282,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -813,7 +813,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 408.0,
+        "offset": 408,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -850,7 +850,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 493.0,
+        "offset": 493,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -888,7 +888,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 408.0,
+        "offset": 408,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -1007,7 +1007,7 @@
       "parent": "section-dontmindme-4",
       "h": {
         "anchor": "center",
-        "offset": -430,
+        "offset": 430,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -1025,7 +1025,7 @@
         50,
         50
       ],
-      "rotate": 1,
+      "rotate": -1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -1044,7 +1044,7 @@
       "parent": "section-dontmindme-4",
       "h": {
         "anchor": "center",
-        "offset": -440,
+        "offset": 440,
         "offsetEnd": 0,
         "unit": "px",
         "size": 580,
@@ -1052,7 +1052,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 408.0,
+        "offset": 408,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1081,7 +1081,7 @@
       "parent": "section-dontmindme-4",
       "h": {
         "anchor": "center",
-        "offset": -440,
+        "offset": 440,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -1089,7 +1089,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 493.0,
+        "offset": 493,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1119,7 +1119,7 @@
       "parent": "section-dontmindme-4",
       "h": {
         "anchor": "center",
-        "offset": 485,
+        "offset": -485,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -1127,7 +1127,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 408.0,
+        "offset": 408,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -1137,7 +1137,7 @@
         50,
         50
       ],
-      "rotate": 1,
+      "rotate": -1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -1291,7 +1291,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 408.0,
+        "offset": 408,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1328,7 +1328,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 493.0,
+        "offset": 493,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1366,7 +1366,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 408.0,
+        "offset": 408,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -1427,7 +1427,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1793.0,
+        "offset": 1793,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1502,7 +1502,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1793.0,
+        "offset": 1793,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -1621,7 +1621,7 @@
       "parent": "section-dontmindme-6",
       "h": {
         "anchor": "center",
-        "offset": -430,
+        "offset": 430,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -1639,7 +1639,7 @@
         50,
         50
       ],
-      "rotate": 1,
+      "rotate": -1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -1658,7 +1658,7 @@
       "parent": "section-dontmindme-6",
       "h": {
         "anchor": "center",
-        "offset": -440,
+        "offset": 440,
         "offsetEnd": 0,
         "unit": "px",
         "size": 580,
@@ -1666,7 +1666,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 408.0,
+        "offset": 408,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1695,7 +1695,7 @@
       "parent": "section-dontmindme-6",
       "h": {
         "anchor": "center",
-        "offset": -440,
+        "offset": 440,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -1703,7 +1703,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 493.0,
+        "offset": 493,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1733,7 +1733,7 @@
       "parent": "section-dontmindme-6",
       "h": {
         "anchor": "center",
-        "offset": 485,
+        "offset": -485,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -1741,7 +1741,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 408.0,
+        "offset": 408,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -1751,7 +1751,7 @@
         50,
         50
       ],
-      "rotate": 1,
+      "rotate": -1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -1794,7 +1794,7 @@
       "parent": "section-dontmindme-6",
       "h": {
         "anchor": "center",
-        "offset": -440,
+        "offset": 440,
         "offsetEnd": 0,
         "unit": "px",
         "size": 580,
@@ -1831,7 +1831,7 @@
       "parent": "section-dontmindme-6",
       "h": {
         "anchor": "center",
-        "offset": -440,
+        "offset": 440,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -1869,7 +1869,7 @@
       "parent": "section-dontmindme-6",
       "h": {
         "anchor": "center",
-        "offset": 485,
+        "offset": -485,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -1887,7 +1887,7 @@
         50,
         50
       ],
-      "rotate": -1,
+      "rotate": 1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -2041,7 +2041,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 408.0,
+        "offset": 408,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2078,7 +2078,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 493.0,
+        "offset": 493,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2116,7 +2116,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 408.0,
+        "offset": 408,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -2235,7 +2235,7 @@
       "parent": "section-dontmindme-8",
       "h": {
         "anchor": "center",
-        "offset": -430,
+        "offset": 430,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -2253,7 +2253,7 @@
         50,
         50
       ],
-      "rotate": 1,
+      "rotate": -1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -2272,7 +2272,7 @@
       "parent": "section-dontmindme-8",
       "h": {
         "anchor": "center",
-        "offset": -440,
+        "offset": 440,
         "offsetEnd": 0,
         "unit": "px",
         "size": 580,
@@ -2280,7 +2280,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 504.0,
+        "offset": 504,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2309,7 +2309,7 @@
       "parent": "section-dontmindme-8",
       "h": {
         "anchor": "center",
-        "offset": -440,
+        "offset": 440,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -2317,7 +2317,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 589.0,
+        "offset": 589,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2347,7 +2347,7 @@
       "parent": "section-dontmindme-8",
       "h": {
         "anchor": "center",
-        "offset": 485,
+        "offset": -485,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -2355,7 +2355,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 504.0,
+        "offset": 504,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -2365,7 +2365,7 @@
         50,
         50
       ],
-      "rotate": 1,
+      "rotate": -1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -2519,7 +2519,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 282.0,
+        "offset": 282,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2556,7 +2556,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 772.0,
+        "offset": 772,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2593,7 +2593,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 857.0,
+        "offset": 857,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2630,7 +2630,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 772.0,
+        "offset": 772,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2667,7 +2667,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 857.0,
+        "offset": 857,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2704,7 +2704,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 772.0,
+        "offset": 772,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2741,7 +2741,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 857.0,
+        "offset": 857,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2881,7 +2881,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 378.0,
+        "offset": 378,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3021,7 +3021,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 282.0,
+        "offset": 282,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3043,72 +3043,6 @@
       "id": "text-dontmindme-11-2",
       "size": 25,
       "text": "One of the most valuable aspects of this project was the opportunity to join an established concept and develop it further rather than starting from an entirely new idea.\n\n\n\nIt required me to look beyond the original pitch, identify opportunities to improve the gameplay and find ways to make different systems reinforce the same player fantasy.\n\n\n\nI also learned a lot about the importance of proactive communication and identifying potential blockers before they become larger problems.\n\n\n\n**Looking back, I believe we could have improved our documentation.** Although informal discussions and individual consultations were often very effective, relying on verbal explanations sometimes left room for misunderstandings.\n\n\n\n**For longer projects, I would put greater emphasis on documenting decisions and solutions as they emerge, supported by concrete examples.** This would make it easier for everyone to access the same information without repeatedly relying on individual explanations.\n\n\n\nOverall, the project strengthened my understanding of how to expand an existing design, coordinate across disciplines and develop interconnected gameplay systems while maintaining a cohesive player experience.\n\n\n\n"
-    },
-    {
-      "id": "image-dontmindme-11-3",
-      "type": "image",
-      "name": "Divider",
-      "parent": "section-dontmindme-11",
-      "h": {
-        "anchor": "center",
-        "offset": 0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 340,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "end",
-        "offset": 0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 10,
-        "sizeUnit": "px"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "file": "",
-      "alt": "",
-      "fit": "contain",
-      "hoverOnly": false,
-      "thumbnail": "",
-      "button": false,
-      "link": {
-        "kind": "none",
-        "url": "",
-        "section": "",
-        "page": "",
-        "newTab": false
-      },
-      "fx": {
-        "shake": true,
-        "shakeMs": 600,
-        "shakeAmount": 100,
-        "flash": true,
-        "flashMs": 300,
-        "flashColour": 0,
-        "flashStrength": 95,
-        "shine": true,
-        "shineDelayMs": 0,
-        "shineMs": 700,
-        "shineWidth": 70,
-        "shineColour": 4,
-        "shineSlant": 18,
-        "clickFlash": true
-      },
-      "caption": "",
-      "captionPosition": "below",
-      "captionColour": "",
-      "captionSize": 14,
-      "emptyColour": 4,
-      "radius": 1000
     },
     {
       "type": "text",
@@ -3274,7 +3208,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "PolarProtocol/PollarProtocolThumbnail.png",
+      "file": "DontMindMe/DontMindMeThumbnail.PNG",
       "alt": "",
       "fit": "cover",
       "hoverOnly": false,

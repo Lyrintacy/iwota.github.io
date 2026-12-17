@@ -11,6 +11,47 @@
   },
   "items": [
     {
+      "id": "video-jupitershinesonyou-0-5",
+      "type": "video",
+      "name": "Video placeholder",
+      "parent": "section-jupitershinesonyou-0",
+      "h": {
+        "anchor": "stretch",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 300,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "center",
+        "offset": -200,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 200,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "PolarProtocol/TrailerThe Polar Protocol",
+      "poster": "",
+      "controls": false,
+      "loop": true,
+      "autoplay": true,
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "mute": true
+    },
+    {
       "type": "text",
       "name": "",
       "parent": "section-jupitershinesonyou-0",
@@ -19,7 +60,7 @@
         "offset": -50,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 560,
+        "size": 1020,
         "sizeUnit": "px"
       },
       "v": {
@@ -45,7 +86,7 @@
       "color": 2,
       "id": "text-jupitershinesonyou-0-1",
       "size": 130,
-      "text": "{box1-4:JUPITER SHINES ON YOU}"
+      "text": "{box2-4:JUPITER SHINES ON YOU}"
     },
     {
       "type": "text",
@@ -61,7 +102,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 655.0,
+        "offset": 408,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -82,7 +123,7 @@
       "color": 1,
       "id": "text-jupitershinesonyou-0-2",
       "size": 30,
-      "text": "{box1-4:Modernising the on-rails shooter through bullet-hell encounters and visual communication.}"
+      "text": "{box2-4:Modernising the on-rails shooter through bullet-hell encounters and visual communication.}"
     },
     {
       "type": "text",
@@ -98,7 +139,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 810.0,
+        "offset": 556,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -131,7 +172,7 @@
         "offset": -100,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 652,
+        "size": 852,
         "sizeUnit": "px"
       },
       "v": {
@@ -139,7 +180,7 @@
         "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 652,
+        "size": 852,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -182,47 +223,6 @@
       },
       "emptyColour": 3,
       "caption": "Hero image placeholder: JUPITER SHINES ON YOU"
-    },
-    {
-      "id": "video-jupitershinesonyou-0-5",
-      "type": "video",
-      "name": "Video placeholder",
-      "parent": "section-jupitershinesonyou-0",
-      "h": {
-        "anchor": "start",
-        "offset": 0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 300,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": -200,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 200,
-        "sizeUnit": "px"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "file": "PolarProtocol/TrailerThe Polar Protocol",
-      "poster": "",
-      "controls": false,
-      "loop": true,
-      "autoplay": true,
-      "caption": "",
-      "captionPosition": "below",
-      "captionColour": "",
-      "captionSize": 14,
-      "mute": true
     },
     {
       "id": "image-jupitershinesonyou-1-1",
@@ -622,7 +622,7 @@
       "color": 2,
       "id": "text-jupitershinesonyou-1-10",
       "size": 20,
-      "text": "{box4-1:My role: }"
+      "text": "{box4-1:My role: Core Gameplay & Visual Developer} "
     },
     {
       "type": "text",
@@ -675,7 +675,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 282.0,
+        "offset": 282,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -813,7 +813,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 504.0,
+        "offset": 504,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -850,7 +850,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 589.0,
+        "offset": 589,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -888,7 +888,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 504.0,
+        "offset": 504,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -1143,7 +1143,7 @@
       "parent": "section-jupitershinesonyou-4",
       "h": {
         "anchor": "center",
-        "offset": -430,
+        "offset": 430,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -1161,7 +1161,7 @@
         50,
         50
       ],
-      "rotate": 1,
+      "rotate": -1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -1180,7 +1180,7 @@
       "parent": "section-jupitershinesonyou-4",
       "h": {
         "anchor": "center",
-        "offset": -440,
+        "offset": 440,
         "offsetEnd": 0,
         "unit": "px",
         "size": 580,
@@ -1188,7 +1188,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 504.0,
+        "offset": 504,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1217,7 +1217,7 @@
       "parent": "section-jupitershinesonyou-4",
       "h": {
         "anchor": "center",
-        "offset": -440,
+        "offset": 440,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -1225,7 +1225,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 589.0,
+        "offset": 589,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1255,7 +1255,7 @@
       "parent": "section-jupitershinesonyou-4",
       "h": {
         "anchor": "center",
-        "offset": 485,
+        "offset": -485,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -1263,7 +1263,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 504.0,
+        "offset": 504,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -1273,7 +1273,7 @@
         50,
         50
       ],
-      "rotate": 1,
+      "rotate": -1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -1316,7 +1316,7 @@
       "parent": "section-jupitershinesonyou-4",
       "h": {
         "anchor": "center",
-        "offset": -440,
+        "offset": 440,
         "offsetEnd": 0,
         "unit": "px",
         "size": 580,
@@ -1324,7 +1324,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 2564.0,
+        "offset": 2564,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1353,7 +1353,7 @@
       "parent": "section-jupitershinesonyou-4",
       "h": {
         "anchor": "center",
-        "offset": -440,
+        "offset": 440,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -1391,7 +1391,7 @@
       "parent": "section-jupitershinesonyou-4",
       "h": {
         "anchor": "center",
-        "offset": 485,
+        "offset": -485,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -1399,7 +1399,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 2564.0,
+        "offset": 2564,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -1409,7 +1409,7 @@
         50,
         50
       ],
-      "rotate": -1,
+      "rotate": 1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -1563,7 +1563,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 378.0,
+        "offset": 378,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1601,7 +1601,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 718.0,
+        "offset": 718,
         "offsetEnd": 0,
         "unit": "px",
         "size": 475,
@@ -1611,7 +1611,7 @@
         50,
         50
       ],
-      "rotate": 2,
+      "rotate": -2,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -1663,7 +1663,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1236.0,
+        "offset": 1236,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1700,7 +1700,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1321.0,
+        "offset": 1321,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1738,7 +1738,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 718.0,
+        "offset": 718,
         "offsetEnd": 0,
         "unit": "px",
         "size": 475,
@@ -1800,7 +1800,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1236.0,
+        "offset": 1236,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1837,7 +1837,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1321.0,
+        "offset": 1321,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2022,7 +2022,7 @@
         50,
         50
       ],
-      "rotate": -2,
+      "rotate": 2,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -2148,7 +2148,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 4934.0,
+        "offset": 4934,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2325,7 +2325,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 474.0,
+        "offset": 474,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2420,7 +2420,7 @@
       "parent": "section-jupitershinesonyou-7",
       "h": {
         "anchor": "center",
-        "offset": -430,
+        "offset": 430,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -2438,7 +2438,7 @@
         50,
         50
       ],
-      "rotate": 1,
+      "rotate": -1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -2457,7 +2457,7 @@
       "parent": "section-jupitershinesonyou-7",
       "h": {
         "anchor": "center",
-        "offset": -440,
+        "offset": 440,
         "offsetEnd": 0,
         "unit": "px",
         "size": 580,
@@ -2465,7 +2465,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 504.0,
+        "offset": 504,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2494,7 +2494,7 @@
       "parent": "section-jupitershinesonyou-7",
       "h": {
         "anchor": "center",
-        "offset": -440,
+        "offset": 440,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -2532,7 +2532,7 @@
       "parent": "section-jupitershinesonyou-7",
       "h": {
         "anchor": "center",
-        "offset": 485,
+        "offset": -485,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -2540,7 +2540,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 504.0,
+        "offset": 504,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -2550,7 +2550,7 @@
         50,
         50
       ],
-      "rotate": 1,
+      "rotate": -1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -2704,7 +2704,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 408.0,
+        "offset": 408,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2741,7 +2741,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 493.0,
+        "offset": 493,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2779,7 +2779,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 408.0,
+        "offset": 408,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -2898,7 +2898,7 @@
       "parent": "section-jupitershinesonyou-9",
       "h": {
         "anchor": "center",
-        "offset": -430,
+        "offset": 430,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -2916,7 +2916,7 @@
         50,
         50
       ],
-      "rotate": 1,
+      "rotate": -1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -2935,7 +2935,7 @@
       "parent": "section-jupitershinesonyou-9",
       "h": {
         "anchor": "center",
-        "offset": -440,
+        "offset": 440,
         "offsetEnd": 0,
         "unit": "px",
         "size": 580,
@@ -2943,7 +2943,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 408.0,
+        "offset": 408,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2972,7 +2972,7 @@
       "parent": "section-jupitershinesonyou-9",
       "h": {
         "anchor": "center",
-        "offset": -440,
+        "offset": 440,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -2980,7 +2980,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 493.0,
+        "offset": 493,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3010,7 +3010,7 @@
       "parent": "section-jupitershinesonyou-9",
       "h": {
         "anchor": "center",
-        "offset": 485,
+        "offset": -485,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -3018,7 +3018,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 408.0,
+        "offset": 408,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -3028,7 +3028,7 @@
         50,
         50
       ],
-      "rotate": 1,
+      "rotate": -1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -3182,7 +3182,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 282.0,
+        "offset": 282,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3219,7 +3219,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 622.0,
+        "offset": 622,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3256,7 +3256,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 707.0,
+        "offset": 707,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3293,7 +3293,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 622.0,
+        "offset": 622,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3330,7 +3330,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 707.0,
+        "offset": 707,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3367,7 +3367,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 622.0,
+        "offset": 622,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3404,7 +3404,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 707.0,
+        "offset": 707,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3499,7 +3499,7 @@
       "parent": "section-jupitershinesonyou-11",
       "h": {
         "anchor": "center",
-        "offset": 250,
+        "offset": -250,
         "offsetEnd": 0,
         "unit": "px",
         "size": 760,
@@ -3517,14 +3517,14 @@
         50,
         50
       ],
-      "rotate": 5,
+      "rotate": -5,
       "shrink": {
         "on": false,
         "axis": "x"
       },
       "font": "font-5",
       "level": "h3",
-      "align": "right",
+      "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-11-1",
       "size": 64,
@@ -3544,7 +3544,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 282.0,
+        "offset": 282,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3566,72 +3566,6 @@
       "id": "text-jupitershinesonyou-11-2",
       "size": 25,
       "text": "One of the most valuable lessons from this project was understanding how much the limitations of a design can contribute to its overall quality.\n\n\n\nRestricting player movement and maintaining a controlled camera helped us create more deliberate encounters while reducing the complexity of communicating projectile trajectories.\n\n\n\n**I also gained a much stronger understanding of the relationship between VFX and gameplay communication.** Visual effects are not simply decorative additions; they can communicate important information, reinforce player actions and make otherwise difficult mechanics easier to understand.\n\n\n\nFrom a technical perspective, building the projectile framework also demonstrated the importance of considering implementation requirements early, especially when designing encounters around large numbers of simultaneous objects.\n\n\n\n**Finally, the project taught me the value of vertical slicing.** Having a single, clearly defined goal — delivering a complete boss encounter — allowed us to make focused decisions about scope and expand the concept without losing sight of what we needed to deliver.\n\n\n\nDespite its short development time, the assignment allowed us to explore an interesting direction for the genre and establish a foundation for a much larger experience.\n\n\n\n"
-    },
-    {
-      "id": "image-jupitershinesonyou-11-3",
-      "type": "image",
-      "name": "Divider",
-      "parent": "section-jupitershinesonyou-11",
-      "h": {
-        "anchor": "center",
-        "offset": 0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 340,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "end",
-        "offset": 0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 10,
-        "sizeUnit": "px"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "file": "",
-      "alt": "",
-      "fit": "contain",
-      "hoverOnly": false,
-      "thumbnail": "",
-      "button": false,
-      "link": {
-        "kind": "none",
-        "url": "",
-        "section": "",
-        "page": "",
-        "newTab": false
-      },
-      "fx": {
-        "shake": true,
-        "shakeMs": 600,
-        "shakeAmount": 100,
-        "flash": true,
-        "flashMs": 300,
-        "flashColour": 0,
-        "flashStrength": 95,
-        "shine": true,
-        "shineDelayMs": 0,
-        "shineMs": 700,
-        "shineWidth": 70,
-        "shineColour": 4,
-        "shineSlant": 18,
-        "clickFlash": true
-      },
-      "caption": "",
-      "captionPosition": "below",
-      "captionColour": "",
-      "captionSize": 14,
-      "emptyColour": 4,
-      "radius": 1000
     },
     {
       "type": "text",
@@ -3797,7 +3731,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "PolarProtocol/PollarProtocolThumbnail.png",
+      "file": "JupiterShinesOnYo/JupiterShinesOnYouThumbnail.PNG",
       "alt": "",
       "fit": "cover",
       "hoverOnly": false,
