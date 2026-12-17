@@ -2731,6 +2731,21 @@ export function Editor({
                         value={itemView.boxDetail ?? 8}
                         onChange={(boxDetail) => patch({ boxDetail: Math.min(40, Math.max(4, Math.round(boxDetail))) })}
                       />
+                      <NumberField
+                        label="Offset left / right (px, moves the outline)"
+                        value={itemView.boxOffsetX ?? 0}
+                        onChange={(boxOffsetX) => patch({ boxOffsetX })}
+                      />
+                      <NumberField
+                        label="Offset up / down (px, moves the outline)"
+                        value={itemView.boxOffsetY ?? 0}
+                        onChange={(boxOffsetY) => patch({ boxOffsetY })}
+                      />
+                      <Check
+                        label="Outline from transparency (convex hull of a transparent PNG)"
+                        checked={!!itemView.boxFromAlpha}
+                        onChange={(boxFromAlpha) => patch({ boxFromAlpha })}
+                      />
                       <Check
                         label="Outline rotates and wiggles (like the text boxes)"
                         checked={!!itemView.boxRotate}

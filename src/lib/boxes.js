@@ -101,7 +101,7 @@ export function roughPoints(n = 8, seed = 1, noise = false) {
  * Keyframes that wiggle the rough outline: it turns a little and shifts, and its points
  * move (the same number of points in every frame, so the shape animates smoothly).
  */
-export function roughCss(name, seed, pts) {
+export function roughCss(name, seed, pts, toCss = (x, y) => `${x.toFixed(1)}% ${y.toFixed(1)}%`) {
   const r = rng(seed ^ 0x9e3779b9);
   const period = Math.round(PERIOD_MS[0] + r() * (PERIOD_MS[1] - PERIOD_MS[0]));
   const frames = 4;
@@ -116,7 +116,7 @@ export function roughCss(name, seed, pts) {
     const frame = pts.map(([x, y]) => {
       const jx = Math.min(100, Math.max(0, x + (r() * 2 - 1) * 2.5));
       const jy = Math.min(100, Math.max(0, y + (r() * 2 - 1) * 2.5));
-      return `${jx.toFixed(1)}% ${jy.toFixed(1)}%`;
+      return toCss(jx, jy);
     });
     shapes.push(`${at.toFixed(1)}% { clip-path: polygon(${frame.join(", ")}); }`);
   }
@@ -125,4 +125,13 @@ export function roughCss(name, seed, pts) {
     `@keyframes ${name}-shape { ${shapes.join(" ")} }`,
     `.${name} { animation: ${name}-move ${period}ms ease-in-out infinite alternate, ${name}-shape ${period}ms ease-in-out infinite alternate; }`,
   ].join("\n");
+}
+
+/** Jitter each point on its own (seeded), as the point noise of the text boxes does. */
+export function jitterPoints(pts, seed) {
+  const r = rng(seed);
+  return pts.map(([x, y]) => [
+    Math.min(100, Math.max(0, x + (r() * 2 - 1) * 4)),
+    Math.min(100, Math.max(0, y + (r() * 2 - 1) * 4)),
+  ]);
 }

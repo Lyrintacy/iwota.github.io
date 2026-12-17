@@ -3,7 +3,8 @@ import { BUILTIN_TEXT_STYLES, bandTop, contentLayout, cornerRadius, sectionTop, 
 import { useMedia } from "../lib/media.js";
 import { createPortal } from "react-dom";
 import { NavContext, pageHref } from "../lib/nav.js";
-import { boxCss, hashString, roughCss, roughPoints } from "../lib/boxes.js";
+import { boxCss, hashString, jitterPoints, roughCss, roughPoints } from "../lib/boxes.js";
+import { alphaOutline, resampleHull } from "../lib/alphaHull.js";
 
 // Height / width of a picture (1 until it loads). A texture needs it for its tile's height.
 function useImageAspect(url) {
@@ -299,6 +300,76 @@ function BandBackground({ section, top, selected }) {
   );
 }
 
+// The rough outline behind a picture. Points are in % of the picture's box; the growth
+// (offset) pushes them out evenly, and the horizontal and vertical offsets shift the whole
+// outline. Outline from transparency: the convex hull of the opaque pixels.
+const hullCache = new Map();
+function useAlphaOutline(url, n) {
+  const [pts, setPts] = useState(null);
+  useEffect(() => {
+    setPts(null);
+    if (!url) return undefined;
+    const key = `${url}|${n}`;
+    if (hullCache.has(key)) {
+      setPts(hullCache.get(key));
+      return undefined;
+    }
+    let live = true;
+    const img = new Image();
+    img.onload = () => {
+      const outline = alphaOutline(img);
+      const out = outline ? resampleHull(outline, n) : null;
+      hullCache.set(key, out);
+      if (live) setPts(out);
+    };
+    img.onerror = () => live && setPts(null);
+    img.src = url;
+    return () => {
+      live = false;
+    };
+  }, [url, n]);
+  return pts;
+}
+
+function RoughBox({ item, children }) {
+  const detail = Math.min(40, Math.max(4, Math.round(Number(item.boxDetail) || 8)));
+  const seed = hashString(item.id);
+  const name = `rough-${item.id.replace(/[^a-zA-Z0-9]/g, "")}`;
+  const fromAlpha = !!item.boxFromAlpha;
+  const hull = useAlphaOutline(fromAlpha ? mediaUrl(item) : "", detail);
+  let pts = fromAlpha ? hull : roughPoints(detail, seed, !!item.boxNoise);
+  if (fromAlpha && pts && item.boxNoise) pts = jitterPoints(pts, seed);
+  const P = `calc(${Number(item.boxPadding) || 0} * var(--u, 1px))`;
+  const OX = `calc(${Number(item.boxOffsetX) || 0} * var(--u, 1px))`;
+  const OY = `calc(${Number(item.boxOffsetY) || 0} * var(--u, 1px))`;
+  // A point at (x, y) % of the picture sits at P + (100% - 2P) * x in the padded shape.
+  const toCss = (x, y) =>
+    `calc(${P} + (100% - 2 * ${P}) * ${(x / 100).toFixed(4)}) calc(${P} + (100% - 2 * ${P}) * ${(y / 100).toFixed(4)})`;
+  const clip = pts ? `polygon(${pts.map(([x, y]) => toCss(x, y)).join(", ")})` : undefined;
+  return (
+    <>
+      {pts && item.boxRotate && <style>{roughCss(name, seed, pts, toCss)}</style>}
+      {pts && (
+        <div
+          className={item.boxRotate ? name : undefined}
+          style={{
+            position: "absolute",
+            top: `calc(-1 * ${P} + ${OY})`,
+            bottom: `calc(-1 * ${P} - ${OY})`,
+            left: `calc(-1 * ${P} + ${OX})`,
+            right: `calc(-1 * ${P} - ${OX})`,
+            zIndex: -1,
+            background: `var(--color-${Number(item.boxColour)})`,
+            clipPath: clip,
+            pointerEvents: "none",
+          }}
+        />
+      )}
+      {children}
+    </>
+  );
+}
+
 // The picture, video or GIF of an item (hover-only and button GIFs are handled apart).
 function MediaBody({ item, editing }) {
   const body = (
@@ -511,38 +582,7 @@ export function Canvas({ page, editing, selectedId, onSelect, selectedSectionId,
   const renderItem = (item) => {
     const boxed = hasBox(item);
     const isMedia = item.type === "image" || item.type === "gif" || item.type === "video";
-    const pad = `calc(${Number(item.boxPadding) || 0} * var(--u, 1px))`;
-    // The rough outline behind a picture: points around it (level of detail), joined, filled
-    // with the box colour. Its offset grows it away from the picture.
-    const roughSeed = hashString(item.id);
-    const roughName = `rough-${item.id.replace(/[^a-zA-Z0-9]/g, "")}`;
-    const rough = boxed && isMedia ? roughPoints(item.boxDetail || 8, roughSeed, !!item.boxNoise) : null;
-    const clip = rough ? `polygon(${rough.map(([x, y]) => `${x}% ${y}%`).join(", ")})` : undefined;
-    const media = (
-      <MediaBody item={item} editing={editing} />
-    );
-    const boxedMedia = rough ? (
-      <>
-        {item.boxRotate && <style>{roughCss(roughName, roughSeed, rough)}</style>}
-        <div
-          className={item.boxRotate ? roughName : undefined}
-          style={{
-            position: "absolute",
-            top: `calc(-1 * ${pad})`,
-            left: `calc(-1 * ${pad})`,
-            right: `calc(-1 * ${pad})`,
-            bottom: `calc(-1 * ${pad})`,
-            zIndex: -1,
-            background: `var(--color-${Number(item.boxColour)})`,
-            clipPath: clip,
-            pointerEvents: "none",
-          }}
-        />
-        {media}
-      </>
-    ) : (
-      media
-    );
+    const boxedMedia = boxed && isMedia ? <RoughBox item={item}>{media}</RoughBox> : media;
     return (
       <div
         key={item.id}
