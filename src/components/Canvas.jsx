@@ -117,7 +117,7 @@ function Media({ item }) {
   const main = useMedia(item.type, item.file);
   const poster = useMedia("image", item.poster);
   // A picture with no file is a plain square of the chosen colour, with the same edges.
-  if ((item.type === "image" || item.type === "gif") && !String(item.file || "").trim())
+  if ((item.type === "image" || item.type === "gif" || item.type === "video") && !String(item.file || "").trim())
     return (
       <div
         className="media plain-square"
@@ -512,11 +512,11 @@ export function Canvas({ page, editing, selectedId, onSelect, selectedSectionId,
     const boxed = hasBox(item);
     const inBox = rotatesInBox(item);
     const isMedia = item.type === "image" || item.type === "gif" || item.type === "video";
+    const pad = `calc(${Number(item.boxPadding) || 0} * var(--u, 1px))`;
     const media = inBox ? (
       <div
-        className="box-rotate"
+        className="box-body"
         style={{
-          inset: `calc(${Number(item.boxPadding) || 0} * var(--u, 1px))`,
           transform: `rotate(${Number(item.rotate)}deg)`,
           transformOrigin: `${(item.pivot || [50, 50])[0]}% ${(item.pivot || [50, 50])[1]}%`,
         }}
@@ -526,21 +526,27 @@ export function Canvas({ page, editing, selectedId, onSelect, selectedSectionId,
     ) : (
       <MediaBody item={item} editing={editing} />
     );
+    // The procedural box: the same wobbling outline as the text boxes, behind the picture.
+    const boxName = `ibox-${item.id.replace(/[^a-zA-Z0-9]/g, "")}`;
+    const boxed_ = boxed && isMedia ? (
+      <>
+        <style>{boxCss(boxName, hashString(item.id))}</style>
+        <div
+          className={`tbox ibox ${boxName} ${inBox ? "box-straight" : ""}`}
+          style={{ "--box-bg": `var(--color-${Number(item.boxColour)})`, "--pad": pad }}
+        >
+          {media}
+        </div>
+      </>
+    ) : (
+      media
+    );
     return (
       <div
         key={item.id}
         data-item={item.id}
-        className={`item item-${item.type} ${item.background && isMedia ? "item-behind" : ""} ${boxed ? "boxed" : ""} ${inBox ? "box-straight" : ""} ${selectedId === item.id ? "selected" : ""} ${item._hiddenOnPhone ? "phone-hidden" : ""}`}
-        style={{
-          ...itemStyle(item),
-          "--u": unitFor(item, page.canvas),
-          ...(boxed
-            ? {
-                background: `var(--color-${Number(item.boxColour)})`,
-                padding: `calc(${Number(item.boxPadding) || 0} * var(--u, 1px))`,
-              }
-            : {}),
-        }}
+        className={`item item-${item.type} ${item.background && isMedia ? "item-behind" : ""} ${selectedId === item.id ? "selected" : ""} ${item._hiddenOnPhone ? "phone-hidden" : ""}`}
+        style={{ ...itemStyle(item), "--u": unitFor(item, page.canvas) }}
         onClick={
           editing
             ? (e) => {
@@ -555,7 +561,7 @@ export function Canvas({ page, editing, selectedId, onSelect, selectedSectionId,
         {(item.type === "button" || (item.type === "gif" && item.button)) && (
           <ButtonItem item={item} editing={editing} />
         )}
-        <Captioned item={item}>{media}</Captioned>
+        <Captioned item={item}>{boxed_}</Captioned>
       </div>
     );
   };

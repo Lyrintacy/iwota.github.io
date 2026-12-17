@@ -5,7 +5,7 @@
   "showInBar": false,
   "keepWhenOpened": false,
   "canvas": {
-    "height": 17686,
+    "height": 24667,
     "designWidth": 1200,
     "designHeight": 800
   },
@@ -34,18 +34,18 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 3,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "DON'T MIND ME",
       "font": "font-5",
       "level": "h1",
       "align": "left",
-      "color": "5",
+      "color": 2,
       "id": "text-dontmindme-0-1",
-      "size": 60
+      "size": 130,
+      "text": "{box1-4:DON'T MIND ME}"
     },
     {
       "type": "text",
@@ -61,7 +61,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 408,
+        "offset": 460.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -71,18 +71,18 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": -2,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "Turning a stationary mimic into a fast-paced stealth-action predator.",
       "font": "font",
       "level": "h3",
       "align": "left",
-      "color": "5",
+      "color": 1,
       "id": "text-dontmindme-0-2",
-      "size": 28
+      "size": 30,
+      "text": "{box1-4:Turning a stationary mimic into a fast-paced stealth-action predator.}"
     },
     {
       "type": "text",
@@ -98,7 +98,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 556,
+        "offset": 615.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -108,23 +108,23 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 1,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "**Futuregames GP4 — 1st Place**",
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "5",
+      "color": 1,
       "id": "text-dontmindme-0-3",
-      "size": 20
+      "size": 25,
+      "text": "{box1-4:**Futuregames GP4 — 1st Place**}"
     },
     {
-      "id": "panel-dontmindme-0-4",
+      "id": "image-dontmindme-0-4",
       "type": "image",
-      "name": "Hero media placeholder: DON'T MIND ME",
+      "name": "Media placeholder",
       "parent": "section-dontmindme-0",
       "h": {
         "anchor": "end",
@@ -146,7 +146,7 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 10,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -180,10 +180,52 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 3
+      "emptyColour": 3,
+      "caption": "Hero image placeholder: DON'T MIND ME"
     },
     {
-      "id": "panel-dontmindme-1-1",
+      "id": "video-dontmindme-0-5",
+      "type": "video",
+      "name": "Video placeholder",
+      "parent": "section-dontmindme-0",
+      "h": {
+        "anchor": "start",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 300,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": -200,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 200,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "poster": "",
+      "controls": false,
+      "loop": true,
+      "autoplay": true,
+      "caption": "Hero clip placeholder: swap in an MP4 later.",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "mute": true
+    },
+    {
+      "id": "image-dontmindme-1-1",
       "type": "image",
       "name": "Snapshot strip",
       "parent": "section-dontmindme-1",
@@ -226,22 +268,28 @@
         "newTab": false
       },
       "fx": {
-        "shake": false,
+        "shake": true,
         "shakeMs": 600,
         "shakeAmount": 100,
-        "flash": false,
+        "flash": true,
         "flashMs": 300,
         "flashColour": 0,
         "flashStrength": 95,
-        "shine": false,
+        "shine": true,
         "shineDelayMs": 0,
         "shineMs": 700,
         "shineWidth": 70,
         "shineColour": 4,
         "shineSlant": 18,
-        "clickFlash": false
+        "clickFlash": true
       },
-      "emptyColour": 4
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "emptyColour": 4,
+      "radius": 100,
+      "fullscreen": false
     },
     {
       "type": "text",
@@ -272,13 +320,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Duration",
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-dontmindme-1-2",
-      "size": 20
+      "size": 20,
+      "text": "{box1-5:Duration}"
     },
     {
       "type": "text",
@@ -309,13 +357,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "3 weeks",
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-dontmindme-1-3",
-      "size": 24
+      "size": 40,
+      "text": "{box1-5:3 weeks}"
     },
     {
       "type": "text",
@@ -346,13 +394,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Team size",
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-dontmindme-1-4",
-      "size": 20
+      "size": 20,
+      "text": "{box2-5:Team size}"
     },
     {
       "type": "text",
@@ -383,13 +431,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "8",
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-dontmindme-1-5",
-      "size": 24
+      "size": 40,
+      "text": "{box2-5:8}"
     },
     {
       "type": "text",
@@ -420,13 +468,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Engine",
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-dontmindme-1-6",
-      "size": 20
+      "size": 20,
+      "text": "{box3-5:Engine}"
     },
     {
       "type": "text",
@@ -457,13 +505,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Unreal Engine",
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-dontmindme-1-7",
-      "size": 24
+      "size": 40,
+      "text": "{box3-5:Unreal Engine}"
     },
     {
       "type": "text",
@@ -494,13 +542,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Version control",
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-dontmindme-1-8",
-      "size": 20
+      "size": 20,
+      "text": "{box5-3:Version control}"
     },
     {
       "type": "text",
@@ -531,13 +579,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Diversion / Perforce",
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-dontmindme-1-9",
-      "size": 24
+      "size": 40,
+      "text": "{box5-3:Diversion / Perforce}"
     },
     {
       "type": "text",
@@ -563,18 +611,18 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": -5,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "My role: ",
       "font": "font",
       "level": "p",
       "align": "right",
-      "color": "5",
+      "color": 2,
       "id": "text-dontmindme-1-10",
-      "size": 20
+      "size": 20,
+      "text": "{box4-1:My role: }"
     },
     {
       "type": "text",
@@ -605,13 +653,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Project Overview",
       "font": "font-5",
       "level": "h2",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-2-1",
-      "size": 44
+      "size": 64,
+      "text": "Project Overview"
     },
     {
       "type": "text",
@@ -627,7 +675,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 148.8,
+        "offset": 282.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -642,25 +690,25 @@
         "on": false,
         "axis": "x"
       },
-      "text": "*Don't Mind Me* is a 3D stealth-action game in which the player takes control of a dungeon mimic defending its treasure from an invading D&D adventuring party.\n\n**Armed with a multi-purpose tongue, the player can manipulate objects, traverse the dungeon, activate environmental traps and ambush unsuspecting adventurers.** Each run features a procedurally generated dungeon and a randomly assembled party, creating different encounters and opportunities for the player.\n\n**The project had already established its theme and genre when I joined.** My challenge was to expand that initial concept into an engaging gameplay experience, particularly by finding ways to make the fantasy of playing as a mimic work within a fast-paced stealth-action game.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-2-2",
-      "size": 20
+      "size": 23,
+      "text": "*Don't Mind Me* is a 3D stealth-action game in which the player takes control of a dungeon mimic defending its treasure from an invading D&D adventuring party.\n\n**Armed with a multi-purpose tongue, the player can manipulate objects, traverse the dungeon, activate environmental traps and ambush unsuspecting adventurers.** Each run features a procedurally generated dungeon and a randomly assembled party, creating different encounters and opportunities for the player.\n\n**The project had already established its theme and genre when I joined.** My challenge was to expand that initial concept into an engaging gameplay experience, particularly by finding ways to make the fantasy of playing as a mimic work within a fast-paced stealth-action game."
     },
     {
-      "id": "panel-dontmindme-2-3",
+      "id": "image-dontmindme-2-3",
       "type": "image",
-      "name": "Overview media placeholder",
+      "name": "Media placeholder",
       "parent": "section-dontmindme-2",
       "h": {
         "anchor": "center",
         "offset": -385,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "v": {
@@ -668,14 +716,14 @@
         "offset": 204,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "pivot": [
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": -1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -709,7 +757,10 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 2
+      "emptyColour": 2,
+      "caption": "Placeholder: DON'T MIND ME overview image",
+      "captionColour": 2,
+      "captionPosition": "below"
     },
     {
       "type": "text",
@@ -717,10 +768,10 @@
       "parent": "section-dontmindme-3",
       "h": {
         "anchor": "center",
-        "offset": 0,
+        "offset": -430,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 760,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -735,18 +786,18 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 1,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "01.  Reimagining the Mimic",
       "font": "font-5",
       "level": "h2",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-3-1",
-      "size": 44
+      "size": 64,
+      "text": "01. \nReimagining the Mimic"
     },
     {
       "type": "text",
@@ -757,12 +808,12 @@
         "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 560,
+        "size": 580,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 148.8,
+        "offset": 408.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -777,13 +828,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Turning a stationary trap into a playable character",
       "font": "font-5",
       "level": "h3",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-3-2",
-      "size": 24
+      "size": 25,
+      "text": "Turning a stationary trap into a playable character"
     },
     {
       "type": "text",
@@ -799,7 +850,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 225.60000000000002,
+        "offset": 493.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -814,40 +865,40 @@
         "on": false,
         "axis": "x"
       },
-      "text": "**A mimic is fundamentally a stationary creature.** Its most recognisable behaviour is disguising itself as an ordinary treasure chest and waiting for unsuspecting adventurers to approach.\n\n**This presented an interesting design challenge.** We wanted to create a stealth-action experience around a character whose defining characteristic was remaining in one place.\n\n**A common approach in stealth games is to give the player superior mobility or a wider range of actions than their opponents.** This often allows players to overcome much stronger enemies through their ability to move, react and exploit opportunities.\n\nRather than following that convention, we wanted to preserve the mimic's unusual nature while giving it enough agency to support engaging gameplay.\n\nOur solution was to build the experience around one of the creature's most recognisable features: its long tongue.\n\nInstead of treating it as a simple attack, we expanded it into a multi-purpose tool connecting traversal, environmental interaction and combat.\n\nThis allowed us to preserve the identity of the mimic while introducing a much more dynamic playstyle.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-3-3",
-      "size": 20
+      "size": 25,
+      "text": "**A mimic is fundamentally a stationary creature.** Its most recognisable behaviour is disguising itself as an ordinary treasure chest and waiting for unsuspecting adventurers to approach.\n\n**This presented an interesting design challenge.** We wanted to create a stealth-action experience around a character whose defining characteristic was remaining in one place.\n\n**A common approach in stealth games is to give the player superior mobility or a wider range of actions than their opponents.** This often allows players to overcome much stronger enemies through their ability to move, react and exploit opportunities.\n\nRather than following that convention, we wanted to preserve the mimic's unusual nature while giving it enough agency to support engaging gameplay.\n\nOur solution was to build the experience around one of the creature's most recognisable features: its long tongue.\n\nInstead of treating it as a simple attack, we expanded it into a multi-purpose tool connecting traversal, environmental interaction and combat.\n\nThis allowed us to preserve the identity of the mimic while introducing a much more dynamic playstyle."
     },
     {
-      "id": "panel-dontmindme-3-4",
+      "id": "image-dontmindme-3-4",
       "type": "image",
-      "name": "Turning a stationary trap into a playable characte media placeholder",
+      "name": "Media placeholder",
       "parent": "section-dontmindme-3",
       "h": {
         "anchor": "center",
         "offset": 485,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 148.8,
+        "offset": 408.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "pivot": [
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -881,10 +932,11 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 2
+      "emptyColour": 2,
+      "caption": "Placeholder: Turning a stationary trap into a playable character visual"
     },
     {
-      "id": "panel-dontmindme-3-5",
+      "id": "image-dontmindme-3-5",
       "type": "image",
       "name": "Divider",
       "parent": "section-dontmindme-3",
@@ -927,22 +979,27 @@
         "newTab": false
       },
       "fx": {
-        "shake": false,
+        "shake": true,
         "shakeMs": 600,
         "shakeAmount": 100,
-        "flash": false,
+        "flash": true,
         "flashMs": 300,
         "flashColour": 0,
         "flashStrength": 95,
-        "shine": false,
+        "shine": true,
         "shineDelayMs": 0,
         "shineMs": 700,
         "shineWidth": 70,
         "shineColour": 4,
         "shineSlant": 18,
-        "clickFlash": false
+        "clickFlash": true
       },
-      "emptyColour": 4
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "emptyColour": 4,
+      "radius": 1000
     },
     {
       "type": "text",
@@ -950,10 +1007,10 @@
       "parent": "section-dontmindme-4",
       "h": {
         "anchor": "center",
-        "offset": 0,
+        "offset": -430,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 760,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -968,18 +1025,18 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 1,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "02.  The Tongue as a Multi-Tool",
       "font": "font-5",
       "level": "h2",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-4-1",
-      "size": 44
+      "size": 64,
+      "text": "02. \nThe Tongue as a Multi-Tool"
     },
     {
       "type": "text",
@@ -990,12 +1047,12 @@
         "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 560,
+        "size": 580,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 148.8,
+        "offset": 408.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1010,13 +1067,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Connecting traversal, interaction and combat",
       "font": "font-5",
       "level": "h3",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-4-2",
-      "size": 24
+      "size": 25,
+      "text": "Connecting traversal, interaction and combat"
     },
     {
       "type": "text",
@@ -1032,7 +1089,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 225.60000000000002,
+        "offset": 493.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1047,40 +1104,40 @@
         "on": false,
         "axis": "x"
       },
-      "text": "The tongue became the central gameplay system, with different applications reinforcing one another rather than functioning as isolated abilities.\n\n**Traversal — Turning the tongue into a grappling hook**\n\nThe tongue can attach to walls and pull the mimic towards them, allowing the player to traverse the dungeon at high speed.\n\nCombined with the contorted level layouts and their numerous edges, this creates opportunities to cut corners and move through the environment much faster than the adventurers.\n\n**This was particularly important for establishing the contrast between the mimic's physical nature and its actual gameplay capabilities.** Despite being a creature normally associated with remaining stationary, the player can rapidly navigate the dungeon and exploit its geometry.\n\n**Environmental interaction — Using the tongue to manipulate the dungeon**\n\nThe player can manually grab objects, wield them and interact with environmental mechanisms.\n\n**We also introduced objects such as bones that could be manipulated using the tongue.** Rather than being restricted to predefined interactions, players could physically swing these objects into enemies with considerable force or launch them as projectiles.\n\nEnvironmental traps added another layer of interaction, allowing the mimic to activate mechanisms and use the dungeon itself against the invading party.\n\nThese features reinforce the fantasy of playing as a creature that uses its surroundings as an extension of its body.\n\n**Combat — Turning the environment into a weapon**\n\nThe tongue's interaction and traversal capabilities naturally extend into combat.\n\nPlayers can manipulate objects, utilise environmental traps and take advantage of the physical interactions provided by the system to deal with enemies.\n\nThis creates a combat experience in which the player's surroundings become an important part of their offensive potential.\n\nRather than relying exclusively on direct attacks, the player is encouraged to look for opportunities to manipulate the environment and use their abilities in combination.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-4-3",
-      "size": 20
+      "size": 25,
+      "text": "The tongue became the central gameplay system, with different applications reinforcing one another rather than functioning as isolated abilities.\n\n**Traversal — Turning the tongue into a grappling hook**\n\nThe tongue can attach to walls and pull the mimic towards them, allowing the player to traverse the dungeon at high speed.\n\nCombined with the contorted level layouts and their numerous edges, this creates opportunities to cut corners and move through the environment much faster than the adventurers.\n\n**This was particularly important for establishing the contrast between the mimic's physical nature and its actual gameplay capabilities.** Despite being a creature normally associated with remaining stationary, the player can rapidly navigate the dungeon and exploit its geometry.\n\n**Environmental interaction — Using the tongue to manipulate the dungeon**\n\nThe player can manually grab objects, wield them and interact with environmental mechanisms.\n\n**We also introduced objects such as bones that could be manipulated using the tongue.** Rather than being restricted to predefined interactions, players could physically swing these objects into enemies with considerable force or launch them as projectiles.\n\nEnvironmental traps added another layer of interaction, allowing the mimic to activate mechanisms and use the dungeon itself against the invading party.\n\nThese features reinforce the fantasy of playing as a creature that uses its surroundings as an extension of its body.\n\n**Combat — Turning the environment into a weapon**\n\nThe tongue's interaction and traversal capabilities naturally extend into combat.\n\nPlayers can manipulate objects, utilise environmental traps and take advantage of the physical interactions provided by the system to deal with enemies.\n\nThis creates a combat experience in which the player's surroundings become an important part of their offensive potential.\n\nRather than relying exclusively on direct attacks, the player is encouraged to look for opportunities to manipulate the environment and use their abilities in combination."
     },
     {
-      "id": "panel-dontmindme-4-4",
+      "id": "image-dontmindme-4-4",
       "type": "image",
-      "name": "Connecting traversal, interaction and combat media placeholder",
+      "name": "Media placeholder",
       "parent": "section-dontmindme-4",
       "h": {
         "anchor": "center",
         "offset": 485,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 148.8,
+        "offset": 408.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "pivot": [
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -1114,10 +1171,11 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 2
+      "emptyColour": 2,
+      "caption": "Placeholder: Connecting traversal, interaction and combat visual"
     },
     {
-      "id": "panel-dontmindme-4-5",
+      "id": "image-dontmindme-4-5",
       "type": "image",
       "name": "Divider",
       "parent": "section-dontmindme-4",
@@ -1160,22 +1218,27 @@
         "newTab": false
       },
       "fx": {
-        "shake": false,
+        "shake": true,
         "shakeMs": 600,
         "shakeAmount": 100,
-        "flash": false,
+        "flash": true,
         "flashMs": 300,
         "flashColour": 0,
         "flashStrength": 95,
-        "shine": false,
+        "shine": true,
         "shineDelayMs": 0,
         "shineMs": 700,
         "shineWidth": 70,
         "shineColour": 4,
         "shineSlant": 18,
-        "clickFlash": false
+        "clickFlash": true
       },
-      "emptyColour": 4
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "emptyColour": 4,
+      "radius": 1000
     },
     {
       "type": "text",
@@ -1183,10 +1246,10 @@
       "parent": "section-dontmindme-5",
       "h": {
         "anchor": "center",
-        "offset": 0,
+        "offset": -430,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 760,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -1201,18 +1264,18 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 1,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "03.  Stealth Through Deception",
       "font": "font-5",
       "level": "h2",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-5-1",
-      "size": 44
+      "size": 64,
+      "text": "03. \nStealth Through Deception"
     },
     {
       "type": "text",
@@ -1223,12 +1286,12 @@
         "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 560,
+        "size": 580,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 148.8,
+        "offset": 408.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1243,13 +1306,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Turning the mimic's stationary nature into an advantage",
       "font": "font-5",
       "level": "h3",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-5-2",
-      "size": 24
+      "size": 25,
+      "text": "Turning the mimic's stationary nature into an advantage"
     },
     {
       "type": "text",
@@ -1265,7 +1328,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 225.60000000000002,
+        "offset": 493.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1280,40 +1343,40 @@
         "on": false,
         "axis": "x"
       },
-      "text": "While the tongue provides the player with considerable mobility, we also wanted to preserve the original fantasy of a mimic waiting for its prey.\n\nTo achieve this, we designed a stealth mechanic based on the creature's ability to disguise itself.\n\n**When the player remains stationary for a period of time, the mimic enters a hidden state, disguising itself as an ordinary treasure chest.** While hidden, it charges a powerful tongue slash that can lethally punish unsuspecting adventurers.\n\nThis creates a distinct change in the gameplay rhythm.\n\n**The player can rapidly traverse the dungeon, search for opportunities and manipulate the environment.** Alternatively, they can deliberately remain in one place, prepare an ambush and lure enemies towards them.\n\nThe most satisfying opportunities arise when an adventurer approaches the disguised mimic to investigate what appears to be an ordinary chest, only to become the victim of the trap.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-5-3",
-      "size": 20
+      "size": 25,
+      "text": "While the tongue provides the player with considerable mobility, we also wanted to preserve the original fantasy of a mimic waiting for its prey.\n\nTo achieve this, we designed a stealth mechanic based on the creature's ability to disguise itself.\n\n**When the player remains stationary for a period of time, the mimic enters a hidden state, disguising itself as an ordinary treasure chest.** While hidden, it charges a powerful tongue slash that can lethally punish unsuspecting adventurers.\n\nThis creates a distinct change in the gameplay rhythm.\n\n**The player can rapidly traverse the dungeon, search for opportunities and manipulate the environment.** Alternatively, they can deliberately remain in one place, prepare an ambush and lure enemies towards them.\n\nThe most satisfying opportunities arise when an adventurer approaches the disguised mimic to investigate what appears to be an ordinary chest, only to become the victim of the trap."
     },
     {
-      "id": "panel-dontmindme-5-4",
+      "id": "image-dontmindme-5-4",
       "type": "image",
-      "name": "Turning the mimic's stationary nature into an adva media placeholder",
+      "name": "Media placeholder",
       "parent": "section-dontmindme-5",
       "h": {
         "anchor": "center",
         "offset": 485,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 148.8,
+        "offset": 408.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "pivot": [
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -1347,7 +1410,8 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 2
+      "emptyColour": 2,
+      "caption": "Placeholder: Turning the mimic's stationary nature into an advantage visual"
     },
     {
       "type": "text",
@@ -1355,15 +1419,15 @@
       "parent": "section-dontmindme-5",
       "h": {
         "anchor": "center",
-        "offset": 440,
+        "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 560,
+        "size": 580,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1212.3999999999999,
+        "offset": 1793.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1378,13 +1442,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Designing encounters around preparation",
       "font": "font-5",
       "level": "h3",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-5-5",
-      "size": 24
+      "size": 25,
+      "text": "Designing encounters around preparation"
     },
     {
       "type": "text",
@@ -1392,7 +1456,7 @@
       "parent": "section-dontmindme-5",
       "h": {
         "anchor": "center",
-        "offset": 440,
+        "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -1400,7 +1464,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1259.1999999999998,
+        "offset": 1840.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1415,40 +1479,40 @@
         "on": false,
         "axis": "x"
       },
-      "text": "The combat was balanced around the adventurers being considerably stronger than the mimic, with some enemies capable of killing the player within just a few hits.\n\nThis discourages straightforward confrontation and encourages the player to prepare their encounters.\n\nBy combining stealth, environmental traps, manipulated objects and the tongue's offensive capabilities, players can create situations in which they overcome enemies that would otherwise be difficult to defeat.\n\nThe intention was to create emergent gameplay in which the surrounding environment and circumstances become part of the player's strategy.\n\nRather than simply following a predefined combat sequence, the player is encouraged to act as a cunning trapper, using the dungeon and the mimic's abilities to turn the adventurers' strengths against them.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-5-6",
-      "size": 20
+      "size": 25,
+      "text": "The combat was balanced around the adventurers being considerably stronger than the mimic, with some enemies capable of killing the player within just a few hits.\n\nThis discourages straightforward confrontation and encourages the player to prepare their encounters.\n\nBy combining stealth, environmental traps, manipulated objects and the tongue's offensive capabilities, players can create situations in which they overcome enemies that would otherwise be difficult to defeat.\n\nThe intention was to create emergent gameplay in which the surrounding environment and circumstances become part of the player's strategy.\n\nRather than simply following a predefined combat sequence, the player is encouraged to act as a cunning trapper, using the dungeon and the mimic's abilities to turn the adventurers' strengths against them."
     },
     {
-      "id": "panel-dontmindme-5-7",
+      "id": "image-dontmindme-5-7",
       "type": "image",
-      "name": "Designing encounters around preparation media placeholder",
+      "name": "Media placeholder",
       "parent": "section-dontmindme-5",
       "h": {
         "anchor": "center",
-        "offset": -485,
+        "offset": 485,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1212.3999999999999,
+        "offset": 1793.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "pivot": [
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": -1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -1482,10 +1546,11 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 2
+      "emptyColour": 2,
+      "caption": "Placeholder: Designing encounters around preparation visual"
     },
     {
-      "id": "panel-dontmindme-5-8",
+      "id": "image-dontmindme-5-8",
       "type": "image",
       "name": "Divider",
       "parent": "section-dontmindme-5",
@@ -1528,22 +1593,27 @@
         "newTab": false
       },
       "fx": {
-        "shake": false,
+        "shake": true,
         "shakeMs": 600,
         "shakeAmount": 100,
-        "flash": false,
+        "flash": true,
         "flashMs": 300,
         "flashColour": 0,
         "flashStrength": 95,
-        "shine": false,
+        "shine": true,
         "shineDelayMs": 0,
         "shineMs": 700,
         "shineWidth": 70,
         "shineColour": 4,
         "shineSlant": 18,
-        "clickFlash": false
+        "clickFlash": true
       },
-      "emptyColour": 4
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "emptyColour": 4,
+      "radius": 1000
     },
     {
       "type": "text",
@@ -1551,10 +1621,10 @@
       "parent": "section-dontmindme-6",
       "h": {
         "anchor": "center",
-        "offset": 0,
+        "offset": -430,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 760,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -1569,18 +1639,18 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 1,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "04.  Designing a Reactive D&D Party",
       "font": "font-5",
       "level": "h2",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-6-1",
-      "size": 44
+      "size": 64,
+      "text": "04. \nDesigning a Reactive D&D Party"
     },
     {
       "type": "text",
@@ -1591,12 +1661,12 @@
         "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 560,
+        "size": 580,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 200.8,
+        "offset": 408.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1611,13 +1681,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Making enemies predictable through their archetypes",
       "font": "font-5",
       "level": "h3",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-6-2",
-      "size": 24
+      "size": 25,
+      "text": "Making enemies predictable through their archetypes"
     },
     {
       "type": "text",
@@ -1633,7 +1703,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 277.6,
+        "offset": 493.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1648,40 +1718,40 @@
         "on": false,
         "axis": "x"
       },
-      "text": "I worked closely with another designer on the logic and behaviour of the invading adventuring party.\n\nOur goal was to create enemies that felt recognisable through their D&D classes and races, while remaining predictable enough for players to anticipate their behaviour and plan encounters accordingly.\n\n**Different classes and races were given preferences for particular types of treasure and activities.** This influenced the rooms they were likely to visit and what the player could expect to find them doing.\n\nWe also wanted their behaviour to reflect the archetypes associated with their respective classes.\n\nFor example:\n\n**Paladins and Clerics** are more inclined to remain together and support other party members, making them more likely to move as a group.\n\n**Barbarians and Fighters** are more likely to scout the dungeon, quickly searching for the mimic rather than spending as much time collecting treasure.\n\n**Rogues and Wizards** are more focused on exploration and searching for valuable items such as gold and magical scrolls.\n\n**These distinctions give the party a degree of predictability without making every encounter identical.** The player can learn their tendencies and use that knowledge to anticipate where individual adventurers might go.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-6-3",
-      "size": 20
+      "size": 25,
+      "text": "I worked closely with another designer on the logic and behaviour of the invading adventuring party.\n\nOur goal was to create enemies that felt recognisable through their D&D classes and races, while remaining predictable enough for players to anticipate their behaviour and plan encounters accordingly.\n\n**Different classes and races were given preferences for particular types of treasure and activities.** This influenced the rooms they were likely to visit and what the player could expect to find them doing.\n\nWe also wanted their behaviour to reflect the archetypes associated with their respective classes.\n\nFor example:\n\n**Paladins and Clerics** are more inclined to remain together and support other party members, making them more likely to move as a group.\n\n**Barbarians and Fighters** are more likely to scout the dungeon, quickly searching for the mimic rather than spending as much time collecting treasure.\n\n**Rogues and Wizards** are more focused on exploration and searching for valuable items such as gold and magical scrolls.\n\n**These distinctions give the party a degree of predictability without making every encounter identical.** The player can learn their tendencies and use that knowledge to anticipate where individual adventurers might go."
     },
     {
-      "id": "panel-dontmindme-6-4",
+      "id": "image-dontmindme-6-4",
       "type": "image",
-      "name": "Making enemies predictable through their archetype media placeholder",
+      "name": "Media placeholder",
       "parent": "section-dontmindme-6",
       "h": {
         "anchor": "center",
         "offset": 485,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 200.8,
+        "offset": 408.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "pivot": [
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -1715,7 +1785,8 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 2
+      "emptyColour": 2,
+      "caption": "Placeholder: Making enemies predictable through their archetypes visual"
     },
     {
       "type": "text",
@@ -1723,15 +1794,15 @@
       "parent": "section-dontmindme-6",
       "h": {
         "anchor": "center",
-        "offset": 440,
+        "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 560,
+        "size": 580,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1616.3999999999999,
+        "offset": 2280.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1746,13 +1817,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Escalating tension through enemy reactions",
       "font": "font-5",
       "level": "h3",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-6-5",
-      "size": 24
+      "size": 25,
+      "text": "Escalating tension through enemy reactions"
     },
     {
       "type": "text",
@@ -1760,7 +1831,7 @@
       "parent": "section-dontmindme-6",
       "h": {
         "anchor": "center",
-        "offset": 440,
+        "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -1768,7 +1839,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1663.1999999999998,
+        "offset": 2365.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1783,40 +1854,40 @@
         "on": false,
         "axis": "x"
       },
-      "text": "We also designed a system that makes the party increasingly dangerous as its members begin to disappear.\n\nWhen an adventurer is killed, their Charisma statistic influences whether they let out a scream, potentially alerting nearby party members to investigate the location of the murder.\n\n**This creates opportunities for the player to manipulate the situation.** A kill might remain unnoticed, or it could attract additional adventurers who need to be dealt with.\n\nOn top of this, surviving members gradually become more aggressive as they discover that their companions are being killed.\n\nAs the party loses members, its priorities shift from collecting treasure towards actively searching for the mimic and eliminating it.\n\n**This creates a natural progression in the encounter structure.** Initially, the player faces individual adventurers focused on exploring and looting the dungeon. As the situation develops, the remaining enemies become increasingly hostile and their actions more directly target the player.\n\nThe party therefore becomes more dangerous precisely because of the player's success in eliminating its members.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-6-6",
-      "size": 20
+      "size": 25,
+      "text": "We also designed a system that makes the party increasingly dangerous as its members begin to disappear.\n\nWhen an adventurer is killed, their Charisma statistic influences whether they let out a scream, potentially alerting nearby party members to investigate the location of the murder.\n\n**This creates opportunities for the player to manipulate the situation.** A kill might remain unnoticed, or it could attract additional adventurers who need to be dealt with.\n\nOn top of this, surviving members gradually become more aggressive as they discover that their companions are being killed.\n\nAs the party loses members, its priorities shift from collecting treasure towards actively searching for the mimic and eliminating it.\n\n**This creates a natural progression in the encounter structure.** Initially, the player faces individual adventurers focused on exploring and looting the dungeon. As the situation develops, the remaining enemies become increasingly hostile and their actions more directly target the player.\n\nThe party therefore becomes more dangerous precisely because of the player's success in eliminating its members."
     },
     {
-      "id": "panel-dontmindme-6-7",
+      "id": "image-dontmindme-6-7",
       "type": "image",
-      "name": "Escalating tension through enemy reactions media placeholder",
+      "name": "Media placeholder",
       "parent": "section-dontmindme-6",
       "h": {
         "anchor": "center",
-        "offset": -485,
+        "offset": 485,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1616.3999999999999,
+        "offset": 2280.5,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "pivot": [
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": -1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -1850,10 +1921,11 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 2
+      "emptyColour": 2,
+      "caption": "Placeholder: Escalating tension through enemy reactions visual"
     },
     {
-      "id": "panel-dontmindme-6-8",
+      "id": "image-dontmindme-6-8",
       "type": "image",
       "name": "Divider",
       "parent": "section-dontmindme-6",
@@ -1896,22 +1968,27 @@
         "newTab": false
       },
       "fx": {
-        "shake": false,
+        "shake": true,
         "shakeMs": 600,
         "shakeAmount": 100,
-        "flash": false,
+        "flash": true,
         "flashMs": 300,
         "flashColour": 0,
         "flashStrength": 95,
-        "shine": false,
+        "shine": true,
         "shineDelayMs": 0,
         "shineMs": 700,
         "shineWidth": 70,
         "shineColour": 4,
         "shineSlant": 18,
-        "clickFlash": false
+        "clickFlash": true
       },
-      "emptyColour": 4
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "emptyColour": 4,
+      "radius": 1000
     },
     {
       "type": "text",
@@ -1919,10 +1996,10 @@
       "parent": "section-dontmindme-7",
       "h": {
         "anchor": "center",
-        "offset": 0,
+        "offset": -430,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 760,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -1937,18 +2014,18 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 1,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "05.  Procedural Dungeon Generation",
       "font": "font-5",
       "level": "h2",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-7-1",
-      "size": 44
+      "size": 64,
+      "text": "05. \nProcedural Dungeon Generation"
     },
     {
       "type": "text",
@@ -1959,12 +2036,12 @@
         "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 560,
+        "size": 580,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 200.8,
+        "offset": 408.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1979,13 +2056,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Supporting replayability through procedural systems",
       "font": "font-5",
       "level": "h3",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-7-2",
-      "size": 24
+      "size": 25,
+      "text": "Supporting replayability through procedural systems"
     },
     {
       "type": "text",
@@ -2001,7 +2078,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 277.6,
+        "offset": 493.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2016,40 +2093,40 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Alongside the enemy behaviour systems, I worked closely with our lead programmer on the design of the procedural dungeon generation system.\n\nI was responsible for designing the system and its underlying framework, which I then handed over to the lead programmer for implementation.\n\nThe intention was to provide a foundation capable of generating dungeons that support the intended gameplay experience, while giving each run a different environment to explore and exploit.\n\nThis was particularly important for a game built around manipulating the dungeon and using its geometry to the player's advantage.\n\nCombined with the randomly assembled adventuring party, procedural generation helped establish a replayable structure in which players would encounter different environments, enemy compositions and opportunities for ambushes.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-7-3",
-      "size": 20
+      "size": 25,
+      "text": "Alongside the enemy behaviour systems, I worked closely with our lead programmer on the design of the procedural dungeon generation system.\n\nI was responsible for designing the system and its underlying framework, which I then handed over to the lead programmer for implementation.\n\nThe intention was to provide a foundation capable of generating dungeons that support the intended gameplay experience, while giving each run a different environment to explore and exploit.\n\nThis was particularly important for a game built around manipulating the dungeon and using its geometry to the player's advantage.\n\nCombined with the randomly assembled adventuring party, procedural generation helped establish a replayable structure in which players would encounter different environments, enemy compositions and opportunities for ambushes."
     },
     {
-      "id": "panel-dontmindme-7-4",
+      "id": "image-dontmindme-7-4",
       "type": "image",
-      "name": "Supporting replayability through procedural system media placeholder",
+      "name": "Media placeholder",
       "parent": "section-dontmindme-7",
       "h": {
         "anchor": "center",
         "offset": 485,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 200.8,
+        "offset": 408.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "pivot": [
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -2083,10 +2160,11 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 2
+      "emptyColour": 2,
+      "caption": "Placeholder: Supporting replayability through procedural systems visual"
     },
     {
-      "id": "panel-dontmindme-7-5",
+      "id": "image-dontmindme-7-5",
       "type": "image",
       "name": "Divider",
       "parent": "section-dontmindme-7",
@@ -2129,22 +2207,27 @@
         "newTab": false
       },
       "fx": {
-        "shake": false,
+        "shake": true,
         "shakeMs": 600,
         "shakeAmount": 100,
-        "flash": false,
+        "flash": true,
         "flashMs": 300,
         "flashColour": 0,
         "flashStrength": 95,
-        "shine": false,
+        "shine": true,
         "shineDelayMs": 0,
         "shineMs": 700,
         "shineWidth": 70,
         "shineColour": 4,
         "shineSlant": 18,
-        "clickFlash": false
+        "clickFlash": true
       },
-      "emptyColour": 4
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "emptyColour": 4,
+      "radius": 1000
     },
     {
       "type": "text",
@@ -2152,10 +2235,10 @@
       "parent": "section-dontmindme-8",
       "h": {
         "anchor": "center",
-        "offset": 0,
+        "offset": -430,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 760,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -2170,18 +2253,18 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 1,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "06.  UI, Tutorialisation and Visual Feedback",
       "font": "font-5",
       "level": "h2",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-8-1",
-      "size": 44
+      "size": 64,
+      "text": "06. \nUI, Tutorialisation and Visual Feedback"
     },
     {
       "type": "text",
@@ -2192,12 +2275,12 @@
         "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 560,
+        "size": 580,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 200.8,
+        "offset": 504.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2212,13 +2295,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Making gameplay understandable and readable",
       "font": "font-5",
       "level": "h3",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-8-2",
-      "size": 24
+      "size": 25,
+      "text": "Making gameplay understandable and readable"
     },
     {
       "type": "text",
@@ -2234,7 +2317,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 247.60000000000002,
+        "offset": 589.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2249,40 +2332,40 @@
         "on": false,
         "axis": "x"
       },
-      "text": "I was responsible for the game's UI and UX design, including interface layouts and the creation of all UI assets.\n\n**Another important aspect of my work was tutorialisation.** With several interconnected gameplay systems, we needed to introduce the player's abilities and interactions in a way that made them understandable without interrupting the overall experience.\n\nI also created the gameplay indicators and tongue slash VFX, supporting the readability and feedback of the mimic's abilities.\n\n**The tongue is involved in so many different actions that communicating its interactions clearly was particularly important.** Its visual feedback needed to reinforce what the player was doing and make the consequences of their actions understandable.\n\nAdditionally, I was responsible for asset scouting, finding suitable assets for the adventurers, music and sound effects.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-8-3",
-      "size": 20
+      "size": 25,
+      "text": "I was responsible for the game's UI and UX design, including interface layouts and the creation of all UI assets.\n\n**Another important aspect of my work was tutorialisation.** With several interconnected gameplay systems, we needed to introduce the player's abilities and interactions in a way that made them understandable without interrupting the overall experience.\n\nI also created the gameplay indicators and tongue slash VFX, supporting the readability and feedback of the mimic's abilities.\n\n**The tongue is involved in so many different actions that communicating its interactions clearly was particularly important.** Its visual feedback needed to reinforce what the player was doing and make the consequences of their actions understandable.\n\nAdditionally, I was responsible for asset scouting, finding suitable assets for the adventurers, music and sound effects."
     },
     {
-      "id": "panel-dontmindme-8-4",
+      "id": "image-dontmindme-8-4",
       "type": "image",
-      "name": "Making gameplay understandable and readable media placeholder",
+      "name": "Media placeholder",
       "parent": "section-dontmindme-8",
       "h": {
         "anchor": "center",
         "offset": 485,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 200.8,
+        "offset": 504.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "pivot": [
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -2316,10 +2399,11 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 2
+      "emptyColour": 2,
+      "caption": "Placeholder: Making gameplay understandable and readable visual"
     },
     {
-      "id": "panel-dontmindme-8-5",
+      "id": "image-dontmindme-8-5",
       "type": "image",
       "name": "Divider",
       "parent": "section-dontmindme-8",
@@ -2362,22 +2446,27 @@
         "newTab": false
       },
       "fx": {
-        "shake": false,
+        "shake": true,
         "shakeMs": 600,
         "shakeAmount": 100,
-        "flash": false,
+        "flash": true,
         "flashMs": 300,
         "flashColour": 0,
         "flashStrength": 95,
-        "shine": false,
+        "shine": true,
         "shineDelayMs": 0,
         "shineMs": 700,
         "shineWidth": 70,
         "shineColour": 4,
         "shineSlant": 18,
-        "clickFlash": false
+        "clickFlash": true
       },
-      "emptyColour": 4
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "emptyColour": 4,
+      "radius": 1000
     },
     {
       "type": "text",
@@ -2408,13 +2497,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "07.  My Contribution",
       "font": "font-5",
       "level": "h2",
-      "align": "left",
+      "align": "center",
       "color": "5",
       "id": "text-dontmindme-9-1",
-      "size": 44
+      "size": 64,
+      "text": "07. \nMy Contribution"
     },
     {
       "type": "text",
@@ -2430,7 +2519,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 148.8,
+        "offset": 282.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2445,13 +2534,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "**I was responsible for driving the redesign of the game after its prototype phase.** This involved developing ideas beyond their initial concepts, refining them into more engaging gameplay systems and encouraging discussions that pushed the design further.\n**Although this was not an officially assigned leadership position, it emerged naturally during development.** I often became a point of contact for team members who needed clarification, feedback or updates about the overall state of the project.\nMy individual responsibilities covered several areas:",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-9-2",
-      "size": 20
+      "size": 25,
+      "text": "**I was responsible for driving the redesign of the game after its prototype phase.** This involved developing ideas beyond their initial concepts, refining them into more engaging gameplay systems and encouraging discussions that pushed the design further.\n**Although this was not an officially assigned leadership position, it emerged naturally during development.** I often became a point of contact for team members who needed clarification, feedback or updates about the overall state of the project.\nMy individual responsibilities covered several areas:"
     },
     {
       "type": "text",
@@ -2467,7 +2556,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 525.6,
+        "offset": 772.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2477,18 +2566,18 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": -1,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "Gameplay and Systems Design",
       "font": "font-5",
       "level": "h3",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-9-3",
-      "size": 24
+      "size": 25,
+      "text": "Gameplay and Systems Design"
     },
     {
       "type": "text",
@@ -2496,15 +2585,15 @@
       "parent": "section-dontmindme-9",
       "h": {
         "anchor": "center",
-        "offset": -357,
+        "offset": -500,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 325,
+        "size": 355,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 602.4,
+        "offset": 857.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2519,13 +2608,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "• Drove the gameplay redesign following the prototype phase.\n• Designed the multi-purpose tongue system and its applications across traversal, interaction and combat.\n• Collaborated on the design of the enemy party behaviour and class archetypes.\n• Designed and balanced data for all 12 D&D classes.\n• Designed the procedural dungeon generation system and its underlying framework in collaboration with the lead programmer.\n• Contributed to the design and development of the game's tutorialisation.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-9-4",
-      "size": 20
+      "size": 25,
+      "text": "• Drove the gameplay redesign following the prototype phase.\n• Designed the multi-purpose tongue system and its applications across traversal, interaction and combat.\n• Collaborated on the design of the enemy party behaviour and class archetypes.\n• Designed and balanced data for all 12 D&D classes.\n• Designed the procedural dungeon generation system and its underlying framework in collaboration with the lead programmer.\n• Contributed to the design and development of the game's tutorialisation."
     },
     {
       "type": "text",
@@ -2541,7 +2630,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 525.6,
+        "offset": 772.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2551,18 +2640,18 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": -1,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "UI/UX and Visual Implementation",
       "font": "font-5",
       "level": "h3",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-9-5",
-      "size": 24
+      "size": 25,
+      "text": "UI/UX and Visual Implementation"
     },
     {
       "type": "text",
@@ -2573,12 +2662,12 @@
         "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 325,
+        "size": 355,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 602.4,
+        "offset": 857.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2593,13 +2682,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "• Designed the game's UI and interface layouts.\n• Created all UI assets.\n• Created the gameplay indicators and tongue slash VFX.\n• Scouted suitable assets for the adventurers, music and sound effects.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-9-6",
-      "size": 20
+      "size": 25,
+      "text": "• Designed the game's UI and interface layouts.\n• Created all UI assets.\n• Created the gameplay indicators and tongue slash VFX.\n• Scouted suitable assets for the adventurers, music and sound effects."
     },
     {
       "type": "text",
@@ -2615,7 +2704,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 525.6,
+        "offset": 772.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2625,18 +2714,18 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": -1,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "Team Coordination and Collaboration",
       "font": "font-5",
       "level": "h3",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-9-7",
-      "size": 24
+      "size": 25,
+      "text": "Team Coordination and Collaboration"
     },
     {
       "type": "text",
@@ -2644,15 +2733,15 @@
       "parent": "section-dontmindme-9",
       "h": {
         "anchor": "center",
-        "offset": 357,
+        "offset": 500,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 325,
+        "size": 355,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 602.4,
+        "offset": 857.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2667,16 +2756,16 @@
         "on": false,
         "axis": "x"
       },
-      "text": "• Helped coordinate team members and follow up on their work to maintain consistency with the wider game.\n• Acted as a communication point between team members and the producer, gathering progress updates and identifying potential issues.\n• Brought missing elements, scope concerns and development blockers to the producer's attention, ideally alongside possible solutions.\n• Worked closely with the lead programmer on the procedural generation system.\n• Collaborated with the other designers on gameplay improvements, documentation and feature development.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-9-8",
-      "size": 20
+      "size": 25,
+      "text": "• Helped coordinate team members and follow up on their work to maintain consistency with the wider game.\n• Acted as a communication point between team members and the producer, gathering progress updates and identifying potential issues.\n• Brought missing elements, scope concerns and development blockers to the producer's attention, ideally alongside possible solutions.\n• Worked closely with the lead programmer on the procedural generation system.\n• Collaborated with the other designers on gameplay improvements, documentation and feature development."
     },
     {
-      "id": "panel-dontmindme-9-9",
+      "id": "image-dontmindme-9-9",
       "type": "image",
       "name": "Divider",
       "parent": "section-dontmindme-9",
@@ -2719,22 +2808,27 @@
         "newTab": false
       },
       "fx": {
-        "shake": false,
+        "shake": true,
         "shakeMs": 600,
         "shakeAmount": 100,
-        "flash": false,
+        "flash": true,
         "flashMs": 300,
         "flashColour": 0,
         "flashStrength": 95,
-        "shine": false,
+        "shine": true,
         "shineDelayMs": 0,
         "shineMs": 700,
         "shineWidth": 70,
         "shineColour": 4,
         "shineSlant": 18,
-        "clickFlash": false
+        "clickFlash": true
       },
-      "emptyColour": 4
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "emptyColour": 4,
+      "radius": 1000
     },
     {
       "type": "text",
@@ -2742,7 +2836,7 @@
       "parent": "section-dontmindme-10",
       "h": {
         "anchor": "center",
-        "offset": 0,
+        "offset": -250,
         "offsetEnd": 0,
         "unit": "px",
         "size": 760,
@@ -2760,18 +2854,18 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": -5,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "08.  Collaboration and Production",
       "font": "font-5",
       "level": "h2",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-10-1",
-      "size": 44
+      "size": 64,
+      "text": "08. \nCollaboration and Production"
     },
     {
       "type": "text",
@@ -2787,7 +2881,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 200.8,
+        "offset": 378.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2802,16 +2896,16 @@
         "on": false,
         "axis": "x"
       },
-      "text": "In the second week, we established a Jira board containing the project's tasks and used a MoSCoW prioritisation framework to organise development.\n\nThis allowed team members to focus on completing the essential features before moving on to lower-priority tasks, accommodating differences in development pace across the team.\n\n**Discord was our primary communication channel, while Miro was used for sharing documentation and design ideas.** One example was the documentation for D&D party behaviours, which included descriptions and concrete examples of how different classes should behave.\n\n**I acted as a bridge between the team and the producer, gathering information about task progress and communicating relevant updates.** When I identified missing elements, broader project issues or concerns regarding scope, I brought them to the producer's attention, ideally alongside potential solutions.\n\n**I also worked closely with the other designers and programmers.** Together with another designer, I created documentation where necessary, clarified design requirements and discussed possible implementation approaches.\n\nThis was particularly important when collaborating with the level designers, whose work needed to accommodate the procedural generation system.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-10-2",
-      "size": 20
+      "size": 25,
+      "text": "In the second week, we established a Jira board containing the project's tasks and used a MoSCoW prioritisation framework to organise development.\n\nThis allowed team members to focus on completing the essential features before moving on to lower-priority tasks, accommodating differences in development pace across the team.\n\n**Discord was our primary communication channel, while Miro was used for sharing documentation and design ideas.** One example was the documentation for D&D party behaviours, which included descriptions and concrete examples of how different classes should behave.\n\n**I acted as a bridge between the team and the producer, gathering information about task progress and communicating relevant updates.** When I identified missing elements, broader project issues or concerns regarding scope, I brought them to the producer's attention, ideally alongside potential solutions.\n\n**I also worked closely with the other designers and programmers.** Together with another designer, I created documentation where necessary, clarified design requirements and discussed possible implementation approaches.\n\nThis was particularly important when collaborating with the level designers, whose work needed to accommodate the procedural generation system."
     },
     {
-      "id": "panel-dontmindme-10-3",
+      "id": "image-dontmindme-10-3",
       "type": "image",
       "name": "Divider",
       "parent": "section-dontmindme-10",
@@ -2854,22 +2948,27 @@
         "newTab": false
       },
       "fx": {
-        "shake": false,
+        "shake": true,
         "shakeMs": 600,
         "shakeAmount": 100,
-        "flash": false,
+        "flash": true,
         "flashMs": 300,
         "flashColour": 0,
         "flashStrength": 95,
-        "shine": false,
+        "shine": true,
         "shineDelayMs": 0,
         "shineMs": 700,
         "shineWidth": 70,
         "shineColour": 4,
         "shineSlant": 18,
-        "clickFlash": false
+        "clickFlash": true
       },
-      "emptyColour": 4
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "emptyColour": 4,
+      "radius": 1000
     },
     {
       "type": "text",
@@ -2895,18 +2994,18 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 5,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "09.  Reflection",
       "font": "font-5",
       "level": "h3",
       "align": "right",
       "color": "5",
       "id": "text-dontmindme-11-1",
-      "size": 24
+      "size": 64,
+      "text": "09. \nReflection"
     },
     {
       "type": "text",
@@ -2922,7 +3021,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 126.8,
+        "offset": 282.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2937,16 +3036,16 @@
         "on": false,
         "axis": "x"
       },
-      "text": "One of the most valuable aspects of this project was the opportunity to join an established concept and develop it further rather than starting from an entirely new idea.\n\nIt required me to look beyond the original pitch, identify opportunities to improve the gameplay and find ways to make different systems reinforce the same player fantasy.\n\nI also learned a lot about the importance of proactive communication and identifying potential blockers before they become larger problems.\n\n**Looking back, I believe we could have improved our documentation.** Although informal discussions and individual consultations were often very effective, relying on verbal explanations sometimes left room for misunderstandings.\n\n**For longer projects, I would put greater emphasis on documenting decisions and solutions as they emerge, supported by concrete examples.** This would make it easier for everyone to access the same information without repeatedly relying on individual explanations.\n\nOverall, the project strengthened my understanding of how to expand an existing design, coordinate across disciplines and develop interconnected gameplay systems while maintaining a cohesive player experience.\n\n**PLAY DON'T MIND ME**\n\n[Futuregames — Don't Mind Me on itch.io](https://futuregames.itch.io/dontmindme)",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "5",
       "id": "text-dontmindme-11-2",
-      "size": 20
+      "size": 25,
+      "text": "One of the most valuable aspects of this project was the opportunity to join an established concept and develop it further rather than starting from an entirely new idea.\n\n\n\nIt required me to look beyond the original pitch, identify opportunities to improve the gameplay and find ways to make different systems reinforce the same player fantasy.\n\n\n\nI also learned a lot about the importance of proactive communication and identifying potential blockers before they become larger problems.\n\n\n\n**Looking back, I believe we could have improved our documentation.** Although informal discussions and individual consultations were often very effective, relying on verbal explanations sometimes left room for misunderstandings.\n\n\n\n**For longer projects, I would put greater emphasis on documenting decisions and solutions as they emerge, supported by concrete examples.** This would make it easier for everyone to access the same information without repeatedly relying on individual explanations.\n\n\n\nOverall, the project strengthened my understanding of how to expand an existing design, coordinate across disciplines and develop interconnected gameplay systems while maintaining a cohesive player experience.\n\n\n\n"
     },
     {
-      "id": "panel-dontmindme-11-3",
+      "id": "image-dontmindme-11-3",
       "type": "image",
       "name": "Divider",
       "parent": "section-dontmindme-11",
@@ -2989,22 +3088,27 @@
         "newTab": false
       },
       "fx": {
-        "shake": false,
+        "shake": true,
         "shakeMs": 600,
         "shakeAmount": 100,
-        "flash": false,
+        "flash": true,
         "flashMs": 300,
         "flashColour": 0,
         "flashStrength": 95,
-        "shine": false,
+        "shine": true,
         "shineDelayMs": 0,
         "shineMs": 700,
         "shineWidth": 70,
         "shineColour": 4,
         "shineSlant": 18,
-        "clickFlash": false
+        "clickFlash": true
       },
-      "emptyColour": 4
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "emptyColour": 4,
+      "radius": 1000
     },
     {
       "type": "text",
@@ -3012,7 +3116,7 @@
       "parent": "section-dontmindme-12",
       "h": {
         "anchor": "center",
-        "offset": -200,
+        "offset": -700,
         "offsetEnd": 0,
         "unit": "px",
         "size": 760,
@@ -3020,7 +3124,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 60,
+        "offset": 10,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3030,34 +3134,72 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": -3,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "PLAY DON'T MIND ME",
       "font": "font-5",
       "level": "h2",
       "align": "left",
       "color": "1",
       "id": "text-dontmindme-12-1",
-      "size": 44
+      "size": 65,
+      "text": "{box4-1:PLAY DON'T MIND ME}"
     },
     {
       "type": "text",
       "name": "",
       "parent": "section-dontmindme-12",
       "h": {
-        "anchor": "center",
-        "offset": -200,
+        "anchor": "end",
+        "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 760,
         "sizeUnit": "px"
       },
       "v": {
-        "anchor": "start",
-        "offset": 128.8,
+        "anchor": "end",
+        "offset": 40,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": -5,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "font": "font",
+      "level": "p",
+      "align": "center",
+      "color": "1",
+      "id": "text-dontmindme-12-2",
+      "size": 30,
+      "text": "[Play on itch.io](https://futuregames.itch.io/dontmindme)"
+    },
+    {
+      "id": "button-dontmindme-12-3",
+      "type": "button",
+      "name": "ButtonFunctionOverlay",
+      "parent": "section-dontmindme-12",
+      "h": {
+        "anchor": "stretch",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 300,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "stretch",
+        "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3072,34 +3214,186 @@
         "on": false,
         "axis": "x"
       },
-      "text": "[Play on itch.io](https://futuregames.itch.io/dontmindme)",
-      "font": "font",
-      "level": "p",
-      "align": "left",
-      "color": "1",
-      "id": "text-dontmindme-12-2",
-      "size": 20
+      "file": "",
+      "alt": "",
+      "fit": "fill",
+      "link": {
+        "kind": "url",
+        "url": "https://futuregames.itch.io/dontmindme",
+        "section": "",
+        "page": "",
+        "newTab": true
+      },
+      "fx": {
+        "shake": true,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": true,
+        "flashMs": 300,
+        "flashColour": 1,
+        "flashStrength": 95,
+        "shine": true,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": true,
+        "cards": []
+      },
+      "tileX": false,
+      "emptyColour": 0
     },
     {
-      "id": "panel-dontmindme-12-3",
+      "id": "image-dontmindme-12-4",
       "type": "image",
       "name": "Game thumbnail placeholder",
       "parent": "section-dontmindme-12",
       "h": {
         "anchor": "center",
-        "offset": 300,
+        "offset": 950,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 400,
+        "size": 200,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 40,
+        "offset": 200,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 260,
+        "size": 200,
         "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 5,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": true,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": true,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": true,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": true
+      },
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14
+    },
+    {
+      "id": "image-dontmindme-12-5",
+      "type": "image",
+      "name": "Rounded picture placeholder",
+      "parent": "section-dontmindme-12",
+      "h": {
+        "anchor": "center",
+        "offset": 675,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 275,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 50,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 275,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "alt": "",
+      "fit": "cover",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": true,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": true,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": true,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": true
+      },
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "radius": 30,
+      "emptyColour": 4
+    },
+    {
+      "id": "image-rio6k",
+      "type": "image",
+      "name": "SideImageLeft",
+      "parent": "",
+      "h": {
+        "anchor": "start",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 300,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "stretch",
+        "offset": 666,
+        "offsetEnd": 352,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
       },
       "pivot": [
         50,
@@ -3124,28 +3418,98 @@
         "newTab": false
       },
       "fx": {
-        "shake": false,
+        "shake": true,
         "shakeMs": 600,
         "shakeAmount": 100,
-        "flash": false,
+        "flash": true,
         "flashMs": 300,
         "flashColour": 0,
         "flashStrength": 95,
-        "shine": false,
+        "shine": true,
         "shineDelayMs": 0,
         "shineMs": 700,
         "shineWidth": 70,
         "shineColour": 4,
         "shineSlant": 18,
-        "clickFlash": false
+        "clickFlash": true
       },
-      "emptyColour": 2
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "emptyColour": 5,
+      "fullscreen": false
+    },
+    {
+      "id": "image-icf1u",
+      "type": "image",
+      "name": "SideImageRight",
+      "parent": "",
+      "h": {
+        "anchor": "end",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 300,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "stretch",
+        "offset": 666,
+        "offsetEnd": 352,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": true,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": true,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": true,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": true
+      },
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "emptyColour": 5
     }
   ],
   "sections": [
     {
       "id": "section-dontmindme-0",
-      "kind": "band",
+      "kind": "content",
       "name": "Hero",
       "anchor": "top",
       "start": 0,
@@ -3169,11 +3533,11 @@
     },
     {
       "id": "section-dontmindme-1",
-      "kind": "band",
+      "kind": "content",
       "name": "Snapshot",
       "anchor": "top",
       "start": 816,
-      "height": 396,
+      "height": 346,
       "background": 3,
       "texture": {
         "file": "",
@@ -3193,11 +3557,11 @@
     },
     {
       "id": "section-dontmindme-2",
-      "kind": "band",
+      "kind": "content",
       "name": "Overview",
       "anchor": "top",
-      "start": 1212,
-      "height": 833,
+      "start": 1162,
+      "height": 1066,
       "background": 3,
       "texture": {
         "file": "",
@@ -3217,11 +3581,11 @@
     },
     {
       "id": "section-dontmindme-3",
-      "kind": "band",
+      "kind": "content",
       "name": "01. Reimagining the Mimic",
       "anchor": "top",
-      "start": 2045,
-      "height": 1472,
+      "start": 2228,
+      "height": 2098,
       "background": 3,
       "texture": {
         "file": "",
@@ -3241,11 +3605,11 @@
     },
     {
       "id": "section-dontmindme-4",
-      "kind": "band",
+      "kind": "content",
       "name": "02. The Tongue as a Multi-Tool",
       "anchor": "top",
-      "start": 3517,
-      "height": 2432,
+      "start": 4326,
+      "height": 3560,
       "background": 3,
       "texture": {
         "file": "",
@@ -3265,11 +3629,11 @@
     },
     {
       "id": "section-dontmindme-5",
-      "kind": "band",
+      "kind": "content",
       "name": "03. Stealth Through Deception",
       "anchor": "top",
-      "start": 5949,
-      "height": 2186,
+      "start": 7886,
+      "height": 3070,
       "background": 3,
       "texture": {
         "file": "",
@@ -3289,11 +3653,11 @@
     },
     {
       "id": "section-dontmindme-6",
-      "kind": "band",
+      "kind": "content",
       "name": "04. Designing a Reactive D&D Party",
       "anchor": "top",
-      "start": 8135,
-      "height": 2878,
+      "start": 10956,
+      "height": 3970,
       "background": 3,
       "texture": {
         "file": "",
@@ -3313,11 +3677,11 @@
     },
     {
       "id": "section-dontmindme-7",
-      "kind": "band",
+      "kind": "content",
       "name": "05. Procedural Dungeon Generation",
       "anchor": "top",
-      "start": 11013,
-      "height": 1236,
+      "start": 14926,
+      "height": 1723,
       "background": 3,
       "texture": {
         "file": "",
@@ -3337,11 +3701,11 @@
     },
     {
       "id": "section-dontmindme-8",
-      "kind": "band",
+      "kind": "content",
       "name": "06. UI, Tutorialisation and Visual Feedback",
       "anchor": "top",
-      "start": 12249,
-      "height": 1206,
+      "start": 16649,
+      "height": 1856,
       "background": 3,
       "texture": {
         "file": "",
@@ -3361,11 +3725,11 @@
     },
     {
       "id": "section-dontmindme-9",
-      "kind": "band",
+      "kind": "content",
       "name": "07. My Contribution",
       "anchor": "top",
-      "start": 13455,
-      "height": 1391,
+      "start": 18505,
+      "height": 1952,
       "background": 3,
       "texture": {
         "file": "",
@@ -3385,11 +3749,11 @@
     },
     {
       "id": "section-dontmindme-10",
-      "kind": "band",
+      "kind": "content",
       "name": "08. Collaboration and Production",
       "anchor": "top",
-      "start": 14846,
-      "height": 1213,
+      "start": 20457,
+      "height": 1698,
       "background": 3,
       "texture": {
         "file": "",
@@ -3409,11 +3773,11 @@
     },
     {
       "id": "section-dontmindme-11",
-      "kind": "band",
+      "kind": "content",
       "name": "09. Reflection",
       "anchor": "top",
-      "start": 16059,
-      "height": 1267,
+      "start": 22155,
+      "height": 2127,
       "background": 3,
       "texture": {
         "file": "",
@@ -3433,11 +3797,11 @@
     },
     {
       "id": "section-dontmindme-12",
-      "kind": "band",
+      "kind": "content",
       "name": "Play",
       "anchor": "top",
-      "start": 17326,
-      "height": 360,
+      "start": 24282,
+      "height": 385,
       "background": 4,
       "texture": {
         "file": "",

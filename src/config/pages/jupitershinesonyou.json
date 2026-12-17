@@ -5,7 +5,7 @@
   "showInBar": false,
   "keepWhenOpened": false,
   "canvas": {
-    "height": 20613,
+    "height": 28855,
     "designWidth": 1200,
     "designHeight": 800
   },
@@ -34,18 +34,18 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 3,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "JUPITER SHINES ON YOU",
       "font": "font-5",
       "level": "h1",
       "align": "left",
-      "color": "4",
+      "color": 2,
       "id": "text-jupitershinesonyou-0-1",
-      "size": 60
+      "size": 130,
+      "text": "{box1-4:JUPITER SHINES ON YOU}"
     },
     {
       "type": "text",
@@ -61,7 +61,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 408,
+        "offset": 655.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -71,18 +71,18 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": -2,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "Modernising the on-rails shooter through bullet-hell encounters and visual communication.",
       "font": "font",
       "level": "h3",
       "align": "left",
-      "color": "4",
+      "color": 1,
       "id": "text-jupitershinesonyou-0-2",
-      "size": 28
+      "size": 30,
+      "text": "{box1-4:Modernising the on-rails shooter through bullet-hell encounters and visual communication.}"
     },
     {
       "type": "text",
@@ -98,7 +98,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 556,
+        "offset": 810.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -108,23 +108,23 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 1,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "",
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "4",
+      "color": 1,
       "id": "text-jupitershinesonyou-0-3",
-      "size": 20
+      "size": 25,
+      "text": ""
     },
     {
-      "id": "panel-jupitershinesonyou-0-4",
+      "id": "image-jupitershinesonyou-0-4",
       "type": "image",
-      "name": "Hero media placeholder: JUPITER SHINES ON YOU",
+      "name": "Media placeholder",
       "parent": "section-jupitershinesonyou-0",
       "h": {
         "anchor": "end",
@@ -146,7 +146,7 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 10,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -180,10 +180,52 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 3
+      "emptyColour": 3,
+      "caption": "Hero image placeholder: JUPITER SHINES ON YOU"
     },
     {
-      "id": "panel-jupitershinesonyou-1-1",
+      "id": "video-jupitershinesonyou-0-5",
+      "type": "video",
+      "name": "Video placeholder",
+      "parent": "section-jupitershinesonyou-0",
+      "h": {
+        "anchor": "start",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 300,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": -200,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 200,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "poster": "",
+      "controls": false,
+      "loop": true,
+      "autoplay": true,
+      "caption": "Hero clip placeholder: swap in an MP4 later.",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "mute": true
+    },
+    {
+      "id": "image-jupitershinesonyou-1-1",
       "type": "image",
       "name": "Snapshot strip",
       "parent": "section-jupitershinesonyou-1",
@@ -226,22 +268,28 @@
         "newTab": false
       },
       "fx": {
-        "shake": false,
+        "shake": true,
         "shakeMs": 600,
         "shakeAmount": 100,
-        "flash": false,
+        "flash": true,
         "flashMs": 300,
         "flashColour": 0,
         "flashStrength": 95,
-        "shine": false,
+        "shine": true,
         "shineDelayMs": 0,
         "shineMs": 700,
         "shineWidth": 70,
         "shineColour": 4,
         "shineSlant": 18,
-        "clickFlash": false
+        "clickFlash": true
       },
-      "emptyColour": 4
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "emptyColour": 4,
+      "radius": 100,
+      "fullscreen": false
     },
     {
       "type": "text",
@@ -272,13 +320,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Duration",
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-1-2",
-      "size": 20
+      "size": 20,
+      "text": "{box1-5:Duration}"
     },
     {
       "type": "text",
@@ -309,13 +357,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "2 weeks",
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-1-3",
-      "size": 24
+      "size": 40,
+      "text": "{box1-5:2 weeks}"
     },
     {
       "type": "text",
@@ -346,13 +394,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Team size",
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-1-4",
-      "size": 20
+      "size": 20,
+      "text": "{box2-4:Team size}"
     },
     {
       "type": "text",
@@ -383,13 +431,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "3",
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-1-5",
-      "size": 24
+      "size": 40,
+      "text": "{box2-4:3}"
     },
     {
       "type": "text",
@@ -420,13 +468,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Engine",
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-1-6",
-      "size": 20
+      "size": 20,
+      "text": "{box3-1:Engine}"
     },
     {
       "type": "text",
@@ -457,13 +505,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Unreal Engine",
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-1-7",
-      "size": 24
+      "size": 40,
+      "text": "{box3-1:Unreal Engine}"
     },
     {
       "type": "text",
@@ -494,13 +542,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Version control",
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-1-8",
-      "size": 20
+      "size": 20,
+      "text": "{box5-1:Version control}"
     },
     {
       "type": "text",
@@ -531,13 +579,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Diversion",
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-1-9",
-      "size": 24
+      "size": 40,
+      "text": "{box5-1:Diversion}"
     },
     {
       "type": "text",
@@ -563,18 +611,18 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": -5,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "My role: ",
       "font": "font",
       "level": "p",
       "align": "right",
-      "color": "1",
+      "color": 2,
       "id": "text-jupitershinesonyou-1-10",
-      "size": 20
+      "size": 20,
+      "text": "{box4-1:My role: }"
     },
     {
       "type": "text",
@@ -605,13 +653,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Project Overview",
       "font": "font-5",
       "level": "h2",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-2-1",
-      "size": 44
+      "size": 64,
+      "text": "Project Overview"
     },
     {
       "type": "text",
@@ -627,7 +675,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 148.8,
+        "offset": 282.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -642,25 +690,25 @@
         "on": false,
         "axis": "x"
       },
-      "text": "*Jupiter Shines On You* started as an Advanced Game Design assignment in which a small team was tasked with creating a boss fight.\n\nWe eventually developed the assignment into an experiment with the on-rails shooter genre, exploring how its classic design principles could be combined with the intensity and complexity of modern bullet-hell games.\n\nTaking inspiration from titles such as *Sin & Punishment* and *Touhou Project*, we wanted to preserve the distinctive qualities of traditional rail shooters while making their gameplay more engaging and visually stimulating for a modern audience.\n\nThe project also pays homage to the aesthetics of anime games from the 1990s and early 2000s.\n\nThe prototype features a boss encounter against Juno, the Colossal Mechanical Mother, within a broader narrative about a tournament between twelve divine avatars.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-2-2",
-      "size": 20
+      "size": 23,
+      "text": "*Jupiter Shines On You* started as an Advanced Game Design assignment in which a small team was tasked with creating a boss fight.\n\nWe eventually developed the assignment into an experiment with the on-rails shooter genre, exploring how its classic design principles could be combined with the intensity and complexity of modern bullet-hell games.\n\nTaking inspiration from titles such as *Sin & Punishment* and *Touhou Project*, we wanted to preserve the distinctive qualities of traditional rail shooters while making their gameplay more engaging and visually stimulating for a modern audience.\n\nThe project also pays homage to the aesthetics of anime games from the 1990s and early 2000s.\n\nThe prototype features a boss encounter against Juno, the Colossal Mechanical Mother, within a broader narrative about a tournament between twelve divine avatars."
     },
     {
-      "id": "panel-jupitershinesonyou-2-3",
+      "id": "image-jupitershinesonyou-2-3",
       "type": "image",
-      "name": "Overview media placeholder",
+      "name": "Media placeholder",
       "parent": "section-jupitershinesonyou-2",
       "h": {
         "anchor": "center",
         "offset": -385,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "v": {
@@ -668,14 +716,14 @@
         "offset": 204,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "pivot": [
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": -1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -709,7 +757,10 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 2
+      "emptyColour": 2,
+      "caption": "Placeholder: JUPITER SHINES ON YOU overview image",
+      "captionColour": 2,
+      "captionPosition": "below"
     },
     {
       "type": "text",
@@ -717,10 +768,10 @@
       "parent": "section-jupitershinesonyou-3",
       "h": {
         "anchor": "center",
-        "offset": 0,
+        "offset": -430,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 760,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -735,18 +786,18 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 1,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "01.  Reinterpreting the On-Rails Shooter",
       "font": "font-5",
       "level": "h2",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-3-1",
-      "size": 44
+      "size": 64,
+      "text": "01. \nReinterpreting the On-Rails Shooter"
     },
     {
       "type": "text",
@@ -757,12 +808,12 @@
         "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 560,
+        "size": 580,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 200.8,
+        "offset": 504.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -777,13 +828,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Combining traditional rail shooters with bullet hell",
       "font": "font-5",
       "level": "h3",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-3-2",
-      "size": 24
+      "size": 25,
+      "text": "Combining traditional rail shooters with bullet hell"
     },
     {
       "type": "text",
@@ -799,7 +850,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 277.6,
+        "offset": 589.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -814,40 +865,40 @@
         "on": false,
         "axis": "x"
       },
-      "text": "During the initial design phase, we first considered creating a puzzle-based boss encounter inspired by characters such as GLaDOS from *Portal*.\n\n**However, after evaluating the scope and our team's strengths, we decided that designing a puzzle-focused experience was not the best direction for us.** Instead, we explored the relatively underrepresented on-rails shooter genre.\n\nOne of the main problems we identified in traditional rail shooters was their handling of depth perception.\n\n**When projectiles travel towards the player from the depth of the screen, it can become difficult to judge their distance, direction and timing.** This is particularly problematic when the player character occupies the centre of the screen, overlapping with incoming threats and obscuring important visual information.\n\nWe wanted to address this while preserving the genre's distinctive presentation.\n\nOur solution was to remove unrestricted three-dimensional flying and establish a more controlled perspective, positioning the player towards the bottom of the screen while projectiles approach from the depth.\n\nThis made the incoming attacks easier to interpret spatially and created a more deliberate dodging experience.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-3-3",
-      "size": 20
+      "size": 25,
+      "text": "During the initial design phase, we first considered creating a puzzle-based boss encounter inspired by characters such as GLaDOS from *Portal*.\n\n**However, after evaluating the scope and our team's strengths, we decided that designing a puzzle-focused experience was not the best direction for us.** Instead, we explored the relatively underrepresented on-rails shooter genre.\n\nOne of the main problems we identified in traditional rail shooters was their handling of depth perception.\n\n**When projectiles travel towards the player from the depth of the screen, it can become difficult to judge their distance, direction and timing.** This is particularly problematic when the player character occupies the centre of the screen, overlapping with incoming threats and obscuring important visual information.\n\nWe wanted to address this while preserving the genre's distinctive presentation.\n\nOur solution was to remove unrestricted three-dimensional flying and establish a more controlled perspective, positioning the player towards the bottom of the screen while projectiles approach from the depth.\n\nThis made the incoming attacks easier to interpret spatially and created a more deliberate dodging experience."
     },
     {
-      "id": "panel-jupitershinesonyou-3-4",
+      "id": "image-jupitershinesonyou-3-4",
       "type": "image",
-      "name": "Combining traditional rail shooters with bullet he media placeholder",
+      "name": "Media placeholder",
       "parent": "section-jupitershinesonyou-3",
       "h": {
         "anchor": "center",
         "offset": 485,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 200.8,
+        "offset": 504.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "pivot": [
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -881,7 +932,8 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 2
+      "emptyColour": 2,
+      "caption": "Placeholder: Combining traditional rail shooters with bullet hell visual"
     },
     {
       "type": "text",
@@ -889,15 +941,15 @@
       "parent": "section-jupitershinesonyou-3",
       "h": {
         "anchor": "center",
-        "offset": 440,
+        "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 560,
+        "size": 580,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1456.3999999999999,
+        "offset": 2226.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -912,13 +964,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Modernising the gameplay through danmaku",
       "font": "font-5",
       "level": "h3",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-3-5",
-      "size": 24
+      "size": 25,
+      "text": "Modernising the gameplay through danmaku"
     },
     {
       "type": "text",
@@ -926,7 +978,7 @@
       "parent": "section-jupitershinesonyou-3",
       "h": {
         "anchor": "center",
-        "offset": 440,
+        "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -934,7 +986,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1503.1999999999998,
+        "offset": 2311.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -949,40 +1001,40 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Traditional rail shooters often have relatively slow and static gameplay compared with modern action games.\n\nTo address this, we incorporated elements from danmaku and bullet-hell games, particularly *Touhou Project*.\n\nModern displays provide more screen space for presenting complex projectile formations, giving us an opportunity to combine the controlled perspective of a third-person rail shooter with much denser attack patterns.\n\nThis shifted some of the challenge away from unrestricted movement and towards timing, positioning and decision-making.\n\nThe player would need to navigate increasingly elaborate projectile formations, identify opportunities to parry and understand how different attacks interact with one another.\n\n**We also decided to keep the camera relatively controlled during combat.** A fully dynamic camera introduces additional movement and potential occlusion on top of already-moving projectiles, making it more difficult for players to judge incoming threats.\n\nA controlled camera therefore provided a more consistent foundation for reading and responding to bullet patterns.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-3-6",
-      "size": 20
+      "size": 25,
+      "text": "Traditional rail shooters often have relatively slow and static gameplay compared with modern action games.\n\nTo address this, we incorporated elements from danmaku and bullet-hell games, particularly *Touhou Project*.\n\nModern displays provide more screen space for presenting complex projectile formations, giving us an opportunity to combine the controlled perspective of a third-person rail shooter with much denser attack patterns.\n\nThis shifted some of the challenge away from unrestricted movement and towards timing, positioning and decision-making.\n\nThe player would need to navigate increasingly elaborate projectile formations, identify opportunities to parry and understand how different attacks interact with one another.\n\n**We also decided to keep the camera relatively controlled during combat.** A fully dynamic camera introduces additional movement and potential occlusion on top of already-moving projectiles, making it more difficult for players to judge incoming threats.\n\nA controlled camera therefore provided a more consistent foundation for reading and responding to bullet patterns."
     },
     {
-      "id": "panel-jupitershinesonyou-3-7",
+      "id": "image-jupitershinesonyou-3-7",
       "type": "image",
-      "name": "Modernising the gameplay through danmaku media placeholder",
+      "name": "Media placeholder",
       "parent": "section-jupitershinesonyou-3",
       "h": {
         "anchor": "center",
-        "offset": -485,
+        "offset": 485,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1456.3999999999999,
+        "offset": 2226.5,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "pivot": [
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": -1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -1016,10 +1068,11 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 2
+      "emptyColour": 2,
+      "caption": "Placeholder: Modernising the gameplay through danmaku visual"
     },
     {
-      "id": "panel-jupitershinesonyou-3-8",
+      "id": "image-jupitershinesonyou-3-8",
       "type": "image",
       "name": "Divider",
       "parent": "section-jupitershinesonyou-3",
@@ -1062,22 +1115,27 @@
         "newTab": false
       },
       "fx": {
-        "shake": false,
+        "shake": true,
         "shakeMs": 600,
         "shakeAmount": 100,
-        "flash": false,
+        "flash": true,
         "flashMs": 300,
         "flashColour": 0,
         "flashStrength": 95,
-        "shine": false,
+        "shine": true,
         "shineDelayMs": 0,
         "shineMs": 700,
         "shineWidth": 70,
         "shineColour": 4,
         "shineSlant": 18,
-        "clickFlash": false
+        "clickFlash": true
       },
-      "emptyColour": 4
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "emptyColour": 4,
+      "radius": 1000
     },
     {
       "type": "text",
@@ -1085,10 +1143,10 @@
       "parent": "section-jupitershinesonyou-4",
       "h": {
         "anchor": "center",
-        "offset": 0,
+        "offset": -430,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 760,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -1103,18 +1161,18 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 1,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "02.  Designing Projectile Readability",
       "font": "font-5",
       "level": "h2",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-4-1",
-      "size": 44
+      "size": 64,
+      "text": "02. \nDesigning Projectile Readability"
     },
     {
       "type": "text",
@@ -1125,12 +1183,12 @@
         "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 560,
+        "size": 580,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 200.8,
+        "offset": 504.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1145,13 +1203,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Communicating depth, distance and trajectory",
       "font": "font-5",
       "level": "h3",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-4-2",
-      "size": 24
+      "size": 25,
+      "text": "Communicating depth, distance and trajectory"
     },
     {
       "type": "text",
@@ -1167,7 +1225,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 277.6,
+        "offset": 589.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1182,40 +1240,40 @@
         "on": false,
         "axis": "x"
       },
-      "text": "A large part of making this hybrid genre work was ensuring that players could understand where projectiles were in three-dimensional space.\n\nWe used several complementary visual techniques to communicate their relative position and movement.\n\n**Shadows**\n\nStraight shadows projected onto the floor helped communicate where projectiles were relative to the playing surface.\n\nThis provided an additional spatial reference, allowing players to better understand the projectile's position without relying solely on its sprite or model.\n\n**Scaling**\n\nProjectiles change their apparent size as they approach the player.\n\nThis provides a visual indication of distance and helps communicate how quickly an incoming threat is approaching.\n\n**Colour gradation**\n\nSubtle colour changes provide another layer of visual information, helping distinguish projectiles and communicate their relative depth.\n\n**Projectile shapes**\n\nWe also considered the non-uniform shapes of projectiles and how their appearance changes depending on their orientation.\n\nCombined with different camera angles, this helped communicate the direction in which a projectile was travelling.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-4-3",
-      "size": 20
+      "size": 25,
+      "text": "A large part of making this hybrid genre work was ensuring that players could understand where projectiles were in three-dimensional space.\n\nWe used several complementary visual techniques to communicate their relative position and movement.\n\n**Shadows**\n\nStraight shadows projected onto the floor helped communicate where projectiles were relative to the playing surface.\n\nThis provided an additional spatial reference, allowing players to better understand the projectile's position without relying solely on its sprite or model.\n\n**Scaling**\n\nProjectiles change their apparent size as they approach the player.\n\nThis provides a visual indication of distance and helps communicate how quickly an incoming threat is approaching.\n\n**Colour gradation**\n\nSubtle colour changes provide another layer of visual information, helping distinguish projectiles and communicate their relative depth.\n\n**Projectile shapes**\n\nWe also considered the non-uniform shapes of projectiles and how their appearance changes depending on their orientation.\n\nCombined with different camera angles, this helped communicate the direction in which a projectile was travelling."
     },
     {
-      "id": "panel-jupitershinesonyou-4-4",
+      "id": "image-jupitershinesonyou-4-4",
       "type": "image",
-      "name": "Communicating depth, distance and trajectory media placeholder",
+      "name": "Media placeholder",
       "parent": "section-jupitershinesonyou-4",
       "h": {
         "anchor": "center",
         "offset": 485,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 200.8,
+        "offset": 504.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "pivot": [
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -1249,7 +1307,8 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 2
+      "emptyColour": 2,
+      "caption": "Placeholder: Communicating depth, distance and trajectory visual"
     },
     {
       "type": "text",
@@ -1257,15 +1316,15 @@
       "parent": "section-jupitershinesonyou-4",
       "h": {
         "anchor": "center",
-        "offset": 440,
+        "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 560,
+        "size": 580,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1744.3999999999999,
+        "offset": 2564.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1280,13 +1339,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Visual feedback as part of the gameplay",
       "font": "font-5",
       "level": "h3",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-4-5",
-      "size": 24
+      "size": 25,
+      "text": "Visual feedback as part of the gameplay"
     },
     {
       "type": "text",
@@ -1294,7 +1353,7 @@
       "parent": "section-jupitershinesonyou-4",
       "h": {
         "anchor": "center",
-        "offset": 440,
+        "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -1302,7 +1361,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1791.1999999999998,
+        "offset": 2611.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1317,40 +1376,40 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Another important consideration was ensuring that player actions were clearly communicated.\n\n**The experience relies heavily on projectile-based combat, dodging and parrying.** As a result, visual effects play an important role in communicating successful interactions, impacts and the state of different attacks.\n\nWe deliberately focused on projectile-based attacks and special abilities rather than introducing complex physical attack animations.\n\nThis allowed us to create varied encounters through projectile behaviour while keeping the animation and implementation scope manageable.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-4-6",
-      "size": 20
+      "size": 25,
+      "text": "Another important consideration was ensuring that player actions were clearly communicated.\n\n**The experience relies heavily on projectile-based combat, dodging and parrying.** As a result, visual effects play an important role in communicating successful interactions, impacts and the state of different attacks.\n\nWe deliberately focused on projectile-based attacks and special abilities rather than introducing complex physical attack animations.\n\nThis allowed us to create varied encounters through projectile behaviour while keeping the animation and implementation scope manageable."
     },
     {
-      "id": "panel-jupitershinesonyou-4-7",
+      "id": "image-jupitershinesonyou-4-7",
       "type": "image",
-      "name": "Visual feedback as part of the gameplay media placeholder",
+      "name": "Media placeholder",
       "parent": "section-jupitershinesonyou-4",
       "h": {
         "anchor": "center",
-        "offset": -485,
+        "offset": 485,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1744.3999999999999,
+        "offset": 2564.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "pivot": [
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": -1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -1384,10 +1443,11 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 2
+      "emptyColour": 2,
+      "caption": "Placeholder: Visual feedback as part of the gameplay visual"
     },
     {
-      "id": "panel-jupitershinesonyou-4-8",
+      "id": "image-jupitershinesonyou-4-8",
       "type": "image",
       "name": "Divider",
       "parent": "section-jupitershinesonyou-4",
@@ -1430,22 +1490,27 @@
         "newTab": false
       },
       "fx": {
-        "shake": false,
+        "shake": true,
         "shakeMs": 600,
         "shakeAmount": 100,
-        "flash": false,
+        "flash": true,
         "flashMs": 300,
         "flashColour": 0,
         "flashStrength": 95,
-        "shine": false,
+        "shine": true,
         "shineDelayMs": 0,
         "shineMs": 700,
         "shineWidth": 70,
         "shineColour": 4,
         "shineSlant": 18,
-        "clickFlash": false
+        "clickFlash": true
       },
-      "emptyColour": 4
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "emptyColour": 4,
+      "radius": 1000
     },
     {
       "type": "text",
@@ -1476,13 +1541,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "03.  Designing the Boss Encounters",
       "font": "font-5",
       "level": "h2",
-      "align": "left",
+      "align": "center",
       "color": "1",
       "id": "text-jupitershinesonyou-5-1",
-      "size": 44
+      "size": 64,
+      "text": "03. \nDesigning the Boss Encounters"
     },
     {
       "type": "text",
@@ -1498,7 +1563,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 200.8,
+        "offset": 378.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1513,18 +1578,18 @@
         "on": false,
         "axis": "x"
       },
-      "text": "My main gameplay contribution was designing and implementing four distinct boss attacks.\n\nRather than simply varying the number or speed of projectiles, I wanted each attack to introduce a different type of challenge, encouraging players to respond through timing, positioning, spatial awareness or deliberate movement.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-5-2",
-      "size": 20
+      "size": 25,
+      "text": "My main gameplay contribution was designing and implementing four distinct boss attacks.\n\nRather than simply varying the number or speed of projectiles, I wanted each attack to introduce a different type of challenge, encouraging players to respond through timing, positioning, spatial awareness or deliberate movement."
     },
     {
-      "id": "panel-jupitershinesonyou-5-3",
+      "id": "image-jupitershinesonyou-5-3",
       "type": "image",
-      "name": "Sequential Shooter placeholder",
+      "name": "Media placeholder",
       "parent": "section-jupitershinesonyou-5",
       "h": {
         "anchor": "center",
@@ -1536,7 +1601,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 461.6,
+        "offset": 718.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 475,
@@ -1546,7 +1611,7 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 2,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -1580,7 +1645,9 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 2
+      "emptyColour": 2,
+      "caption": "Placeholder: Sequential Shooter screenshot",
+      "captionColour": 2
     },
     {
       "type": "text",
@@ -1588,15 +1655,15 @@
       "parent": "section-jupitershinesonyou-5",
       "h": {
         "anchor": "center",
-        "offset": -400,
+        "offset": -368,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 475,
+        "size": 504,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 956.6,
+        "offset": 1236.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1606,18 +1673,18 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": -2,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "Sequential Shooter — Testing reaction and timing",
       "font": "font-5",
       "level": "h3",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-5-4",
-      "size": 24
+      "size": 25,
+      "text": "Sequential Shooter — Testing reaction and timing"
     },
     {
       "type": "text",
@@ -1625,15 +1692,15 @@
       "parent": "section-jupitershinesonyou-5",
       "h": {
         "anchor": "center",
-        "offset": -400,
+        "offset": -398,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 475,
+        "size": 504,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1033.4,
+        "offset": 1321.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1648,18 +1715,18 @@
         "on": false,
         "axis": "x"
       },
-      "text": "A straightforward attack that fires high-speed projectiles at the player.\n\nIts primary purpose is to create a timing challenge, encouraging players to recognise incoming shots and parry them at the correct moment.\n\nIt establishes the basic relationship between incoming projectiles and the player's defensive abilities.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-5-5",
-      "size": 20
+      "size": 25,
+      "text": "A straightforward attack that fires high-speed projectiles at the player.\n\nIts primary purpose is to create a timing challenge, encouraging players to recognise incoming shots and parry them at the correct moment.\n\nIt establishes the basic relationship between incoming projectiles and the player's defensive abilities."
     },
     {
-      "id": "panel-jupitershinesonyou-5-6",
+      "id": "image-jupitershinesonyou-5-6",
       "type": "image",
-      "name": "Bullet Storm placeholder",
+      "name": "Media placeholder",
       "parent": "section-jupitershinesonyou-5",
       "h": {
         "anchor": "center",
@@ -1671,7 +1738,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 461.6,
+        "offset": 718.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 475,
@@ -1681,7 +1748,7 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": -2,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -1715,7 +1782,9 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 2
+      "emptyColour": 2,
+      "caption": "Placeholder: Bullet Storm screenshot",
+      "captionColour": 2
     },
     {
       "type": "text",
@@ -1723,15 +1792,15 @@
       "parent": "section-jupitershinesonyou-5",
       "h": {
         "anchor": "center",
-        "offset": 400,
+        "offset": 368,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 475,
+        "size": 504,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 956.6,
+        "offset": 1236.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1741,18 +1810,18 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 2,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "Bullet Storm — Combining movement and multi-parrying",
       "font": "font-5",
       "level": "h3",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-5-7",
-      "size": 24
+      "size": 25,
+      "text": "Bullet Storm — Combining movement and multi-parrying"
     },
     {
       "type": "text",
@@ -1760,15 +1829,15 @@
       "parent": "section-jupitershinesonyou-5",
       "h": {
         "anchor": "center",
-        "offset": 400,
+        "offset": 368,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 475,
+        "size": 504,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1033.4,
+        "offset": 1321.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1783,18 +1852,18 @@
         "on": false,
         "axis": "x"
       },
-      "text": "An attack composed of two intertwining projectile patterns: a straight line of fast projectiles and a wider spread of slower shots.\n\nThe faster, more accurately aimed projectiles pressure the player to move constantly, while the slower spread increases the number of threats occupying the screen.\n\nHowever, both patterns also contain parryable projectiles, creating opportunities for skilled players to turn an incoming attack into an offensive advantage.\n\nPlayers can deliberately move into a straight line of fast projectiles and attempt to parry several in succession, potentially reflecting up to four projectiles with correctly timed inputs.\n\nSimilarly, the spread formation creates opportunities to parry up to three projectiles positioned next to one another.\n\nThis attack therefore offers two approaches: prioritising survival by navigating the projectile patterns, or taking calculated risks to exploit multiple parry opportunities.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-5-8",
-      "size": 20
+      "size": 25,
+      "text": "An attack composed of two intertwining projectile patterns: a straight line of fast projectiles and a wider spread of slower shots.\n\nThe faster, more accurately aimed projectiles pressure the player to move constantly, while the slower spread increases the number of threats occupying the screen.\n\nHowever, both patterns also contain parryable projectiles, creating opportunities for skilled players to turn an incoming attack into an offensive advantage.\n\nPlayers can deliberately move into a straight line of fast projectiles and attempt to parry several in succession, potentially reflecting up to four projectiles with correctly timed inputs.\n\nSimilarly, the spread formation creates opportunities to parry up to three projectiles positioned next to one another.\n\nThis attack therefore offers two approaches: prioritising survival by navigating the projectile patterns, or taking calculated risks to exploit multiple parry opportunities."
     },
     {
-      "id": "panel-jupitershinesonyou-5-9",
+      "id": "image-jupitershinesonyou-5-9",
       "type": "image",
-      "name": "Plus & X placeholder",
+      "name": "Media placeholder",
       "parent": "section-jupitershinesonyou-5",
       "h": {
         "anchor": "center",
@@ -1806,7 +1875,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1236.6,
+        "offset": 2733.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 475,
@@ -1816,7 +1885,7 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 2,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -1850,7 +1919,9 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 2
+      "emptyColour": 2,
+      "caption": "Placeholder: Plus & X screenshot",
+      "captionColour": 2
     },
     {
       "type": "text",
@@ -1858,15 +1929,15 @@
       "parent": "section-jupitershinesonyou-5",
       "h": {
         "anchor": "center",
-        "offset": -400,
+        "offset": -368,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 475,
+        "size": 504,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1731.6,
+        "offset": 3251.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1876,18 +1947,18 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": -2,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "Plus & X — Challenging spatial awareness",
       "font": "font-5",
       "level": "h3",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-5-10",
-      "size": 24
+      "size": 25,
+      "text": "Plus & X — Challenging spatial awareness"
     },
     {
       "type": "text",
@@ -1895,15 +1966,15 @@
       "parent": "section-jupitershinesonyou-5",
       "h": {
         "anchor": "center",
-        "offset": -400,
+        "offset": -398,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 475,
+        "size": 504,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1808.3999999999999,
+        "offset": 3336.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1918,18 +1989,18 @@
         "on": false,
         "axis": "x"
       },
-      "text": "This attack creates two variations of intersecting projectile formations around the player: a cross-shaped pattern and an X-shaped pattern.\n\nBoth formations contain overlapping projectiles, including parryable shots and regular incoming threats.\n\n**Because parrying restores one health point while a regular projectile removes one, the player must carefully judge which projectiles they can safely intercept.** A successful parry does not necessarily mean that the player will emerge unharmed if they fail to account for overlapping threats.\n\nThe two formations also encourage different movement responses.\n\nThe cross-shaped attack primarily fires along the ground, encouraging the player to gain verticality and move into the air to avoid its trajectory.\n\nThe X-shaped formation breaks that pattern by introducing diagonal threats, forcing players to consider horizontal movement as well.\n\nTowards the end of the attack, projectile speed increases, adding another layer of pressure and making it more difficult to rely on the same movement pattern throughout the encounter.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-5-11",
-      "size": 20
+      "size": 25,
+      "text": "This attack creates two variations of intersecting projectile formations around the player: a cross-shaped pattern and an X-shaped pattern.\n\nBoth formations contain overlapping projectiles, including parryable shots and regular incoming threats.\n\n**Because parrying restores one health point while a regular projectile removes one, the player must carefully judge which projectiles they can safely intercept.** A successful parry does not necessarily mean that the player will emerge unharmed if they fail to account for overlapping threats.\n\nThe two formations also encourage different movement responses.\n\nThe cross-shaped attack primarily fires along the ground, encouraging the player to gain verticality and move into the air to avoid its trajectory.\n\nThe X-shaped formation breaks that pattern by introducing diagonal threats, forcing players to consider horizontal movement as well.\n\nTowards the end of the attack, projectile speed increases, adding another layer of pressure and making it more difficult to rely on the same movement pattern throughout the encounter."
     },
     {
-      "id": "panel-jupitershinesonyou-5-12",
+      "id": "image-jupitershinesonyou-5-12",
       "type": "image",
-      "name": "Circle of Death placeholder",
+      "name": "Media placeholder",
       "parent": "section-jupitershinesonyou-5",
       "h": {
         "anchor": "center",
@@ -1941,7 +2012,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1236.6,
+        "offset": 2733.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 475,
@@ -1951,7 +2022,7 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": -2,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -1985,7 +2056,9 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 2
+      "emptyColour": 2,
+      "caption": "Placeholder: Circle of Death screenshot",
+      "captionColour": 2
     },
     {
       "type": "text",
@@ -1993,15 +2066,15 @@
       "parent": "section-jupitershinesonyou-5",
       "h": {
         "anchor": "center",
-        "offset": 400,
+        "offset": 368,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 475,
+        "size": 504,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1731.6,
+        "offset": 3251.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2011,18 +2084,18 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 2,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "Circle of Death — Deliberate movement and precision",
       "font": "font-5",
       "level": "h3",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-5-13",
-      "size": 24
+      "size": 25,
+      "text": "Circle of Death — Deliberate movement and precision"
     },
     {
       "type": "text",
@@ -2030,15 +2103,15 @@
       "parent": "section-jupitershinesonyou-5",
       "h": {
         "anchor": "center",
-        "offset": 400,
+        "offset": 368,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 475,
+        "size": 504,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1808.3999999999999,
+        "offset": 3336.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2053,13 +2126,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "An attack that creates a circle of projectiles around the player, with a randomised initial rotation.\n\nAlthough similar in principle to the Plus & X attack, its projectiles move more slowly, allowing multiple circles to accumulate and overlap across the arena.\n\nThis changes the nature of the challenge.\n\nRather than reacting to individual fast-moving threats, players must consider the overall arrangement of the projectiles and anticipate how their movement will interact with several overlapping formations.\n\nThe attack encourages deliberate, planned movement, requiring precise timing and the ability to manoeuvre through projectile gaps while airborne.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-5-14",
-      "size": 20
+      "size": 25,
+      "text": "An attack that creates a circle of projectiles around the player, with a randomised initial rotation.\n\nAlthough similar in principle to the Plus & X attack, its projectiles move more slowly, allowing multiple circles to accumulate and overlap across the arena.\n\nThis changes the nature of the challenge.\n\nRather than reacting to individual fast-moving threats, players must consider the overall arrangement of the projectiles and anticipate how their movement will interact with several overlapping formations.\n\nThe attack encourages deliberate, planned movement, requiring precise timing and the ability to manoeuvre through projectile gaps while airborne."
     },
     {
       "type": "text",
@@ -2070,12 +2143,12 @@
         "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 1000,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 2011.6,
+        "offset": 4934.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2090,13 +2163,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Creating variety through attack patterns",
       "font": "font-5",
       "level": "h3",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-5-15",
-      "size": 24
+      "size": 25,
+      "text": "Creating variety through attack patterns"
     },
     {
       "type": "text",
@@ -2107,12 +2180,12 @@
         "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 1000,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 2058.4,
+        "offset": 4981.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2127,16 +2200,16 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Together, these four attacks explore different ways of challenging the player.\n\nThe Sequential Shooter tests timing, Bullet Storm combines movement with multi-parrying, Plus & X challenges spatial awareness and verticality, while Circle of Death rewards deliberate positioning and anticipation.\n\nThe intention was to create an encounter that continuously changes the demands placed on the player rather than relying on a single repetitive attack pattern.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-5-16",
-      "size": 20
+      "size": 25,
+      "text": "Together, these four attacks explore different ways of challenging the player.\n\nThe Sequential Shooter tests timing, Bullet Storm combines movement with multi-parrying, Plus & X challenges spatial awareness and verticality, while Circle of Death rewards deliberate positioning and anticipation.\n\nThe intention was to create an encounter that continuously changes the demands placed on the player rather than relying on a single repetitive attack pattern."
     },
     {
-      "id": "panel-jupitershinesonyou-5-17",
+      "id": "image-jupitershinesonyou-5-17",
       "type": "image",
       "name": "Divider",
       "parent": "section-jupitershinesonyou-5",
@@ -2179,22 +2252,27 @@
         "newTab": false
       },
       "fx": {
-        "shake": false,
+        "shake": true,
         "shakeMs": 600,
         "shakeAmount": 100,
-        "flash": false,
+        "flash": true,
         "flashMs": 300,
         "flashColour": 0,
         "flashStrength": 95,
-        "shine": false,
+        "shine": true,
         "shineDelayMs": 0,
         "shineMs": 700,
         "shineWidth": 70,
         "shineColour": 4,
         "shineSlant": 18,
-        "clickFlash": false
+        "clickFlash": true
       },
-      "emptyColour": 4
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "emptyColour": 4,
+      "radius": 1000
     },
     {
       "type": "text",
@@ -2202,7 +2280,7 @@
       "parent": "section-jupitershinesonyou-6",
       "h": {
         "anchor": "center",
-        "offset": 0,
+        "offset": -250,
         "offsetEnd": 0,
         "unit": "px",
         "size": 760,
@@ -2220,18 +2298,18 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": -5,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "04.  Projectile Framework and Technical Implementation",
       "font": "font-5",
       "level": "h2",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-6-1",
-      "size": 44
+      "size": 64,
+      "text": "04. \nProjectile Framework and Technical Implementation"
     },
     {
       "type": "text",
@@ -2247,7 +2325,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 200.8,
+        "offset": 474.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2262,114 +2340,16 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Alongside the attack design, I created the underlying projectile-pooling framework.\n\nThe system allows projectile objects to be reused and deployed in batches instead of repeatedly spawning and destroying actors during runtime.\n\nThis was particularly important for the direction we chose, as the boss attacks needed to support numerous simultaneous projectiles and complex overlapping formations.\n\nI also created the projectile shooter objects and implemented the laser objects used by both the player and the boss.\n\nOther gameplay implementation included:\n\n• Player parrying and its associated visual feedback.\n• Boss invulnerability states and weak points.\n• Projectile reflection effects.\n• Shooting and impact VFX.\n• Curving feather projectiles and their visual effects.\n• Player and enemy laser attacks.\n\nThese systems provided the technical and visual foundation for the projectile-heavy encounters.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-6-2",
-      "size": 20
+      "size": 25,
+      "text": "Alongside the attack design, I created the underlying projectile-pooling framework.\n\nThe system allows projectile objects to be reused and deployed in batches instead of repeatedly spawning and destroying actors during runtime.\n\nThis was particularly important for the direction we chose, as the boss attacks needed to support numerous simultaneous projectiles and complex overlapping formations.\n\nI also created the projectile shooter objects and implemented the laser objects used by both the player and the boss.\n\nOther gameplay implementation included:\n\n• Player parrying and its associated visual feedback.\n• Boss invulnerability states and weak points.\n• Projectile reflection effects.\n• Shooting and impact VFX.\n• Curving feather projectiles and their visual effects.\n• Player and enemy laser attacks.\n\nThese systems provided the technical and visual foundation for the projectile-heavy encounters."
     },
     {
-      "type": "text",
-      "name": "",
-      "parent": "section-jupitershinesonyou-6",
-      "h": {
-        "anchor": "center",
-        "offset": -240,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 560,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 1017.5999999999999,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "text": "Alongside the attack design, I created the underlying projectile-pooling framework.\n\nThe system allows projectile objects to be reused and deployed in batches instead of repeatedly spawning and destroying actors during runtime.\n\nThis was particularly important for the direction we chose, as the boss attacks needed to support numerous simultaneous projectiles and complex overlapping formations.\n\nI also created the projectile shooter objects and implemented the laser objects used by both the player and the boss.\n\nOther gameplay implementation included:\n\n• Player parrying and its associated visual feedback.\n• Boss invulnerability states and weak points.\n• Projectile reflection effects.\n• Shooting and impact VFX.\n• Curving feather projectiles and their visual effects.\n• Player and enemy laser attacks.\n\nThese systems provided the technical and visual foundation for the projectile-heavy encounters.",
-      "font": "font",
-      "level": "p",
-      "align": "left",
-      "color": "1",
-      "id": "text-jupitershinesonyou-6-3",
-      "size": 20
-    },
-    {
-      "id": "panel-jupitershinesonyou-6-4",
-      "type": "image",
-      "name": "04. Projectile Framework and Technical Implementation media placeholder",
-      "parent": "section-jupitershinesonyou-6",
-      "h": {
-        "anchor": "center",
-        "offset": 485,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 520,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 1017.5999999999999,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 520,
-        "sizeUnit": "px"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "file": "",
-      "alt": "",
-      "fit": "contain",
-      "hoverOnly": false,
-      "thumbnail": "",
-      "button": false,
-      "link": {
-        "kind": "none",
-        "url": "",
-        "section": "",
-        "page": "",
-        "newTab": false
-      },
-      "fx": {
-        "shake": false,
-        "shakeMs": 600,
-        "shakeAmount": 100,
-        "flash": false,
-        "flashMs": 300,
-        "flashColour": 0,
-        "flashStrength": 95,
-        "shine": false,
-        "shineDelayMs": 0,
-        "shineMs": 700,
-        "shineWidth": 70,
-        "shineColour": 4,
-        "shineSlant": 18,
-        "clickFlash": false
-      },
-      "emptyColour": 2
-    },
-    {
-      "id": "panel-jupitershinesonyou-6-5",
+      "id": "image-jupitershinesonyou-6-3",
       "type": "image",
       "name": "Divider",
       "parent": "section-jupitershinesonyou-6",
@@ -2412,22 +2392,27 @@
         "newTab": false
       },
       "fx": {
-        "shake": false,
+        "shake": true,
         "shakeMs": 600,
         "shakeAmount": 100,
-        "flash": false,
+        "flash": true,
         "flashMs": 300,
         "flashColour": 0,
         "flashStrength": 95,
-        "shine": false,
+        "shine": true,
         "shineDelayMs": 0,
         "shineMs": 700,
         "shineWidth": 70,
         "shineColour": 4,
         "shineSlant": 18,
-        "clickFlash": false
+        "clickFlash": true
       },
-      "emptyColour": 4
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "emptyColour": 4,
+      "radius": 1000
     },
     {
       "type": "text",
@@ -2435,10 +2420,10 @@
       "parent": "section-jupitershinesonyou-7",
       "h": {
         "anchor": "center",
-        "offset": 0,
+        "offset": -430,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 760,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -2453,18 +2438,18 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 1,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "05.  Visual Direction and Presentation",
       "font": "font-5",
       "level": "h2",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-7-1",
-      "size": 44
+      "size": 64,
+      "text": "05. \nVisual Direction and Presentation"
     },
     {
       "type": "text",
@@ -2475,12 +2460,12 @@
         "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 560,
+        "size": 580,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 200.8,
+        "offset": 504.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2495,13 +2480,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Supporting the anime-inspired identity",
       "font": "font-5",
       "level": "h3",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-7-2",
-      "size": 24
+      "size": 25,
+      "text": "Supporting the anime-inspired identity"
     },
     {
       "type": "text",
@@ -2517,7 +2502,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 247.60000000000002,
+        "offset": 551.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2532,40 +2517,40 @@
         "on": false,
         "axis": "x"
       },
-      "text": "The project also served as an opportunity to explore a distinctive visual direction inspired by anime games from the late 1990s and early 2000s.\n\nI created the visual effects for most of the combat interactions, focusing particularly on projectile presentation, impacts, parrying and the protagonist's abilities.\n\nMy visual contributions included:\n\n• Main character-related visual assets.\n• Dynamic materials for the protagonist's wings and hair.\n• Most of the UI elements and the reticle.\n• Projectile and impact effects.\n• Reflections/parry VFX.\n• Laser and feather projectile visuals.\n• Main menu and end menu.\n• A simple music management system.\n\nI also focused on ensuring that the protagonist's visual presentation reinforced the gameplay experience.\n\nThe dynamic materials for the wings and hair helped establish the character's identity, while the reticle and combat VFX supported the readability of player actions.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-7-3",
-      "size": 20
+      "size": 25,
+      "text": "The project also served as an opportunity to explore a distinctive visual direction inspired by anime games from the late 1990s and early 2000s.\n\nI created the visual effects for most of the combat interactions, focusing particularly on projectile presentation, impacts, parrying and the protagonist's abilities.\n\nMy visual contributions included:\n\n• Main character-related visual assets.\n• Dynamic materials for the protagonist's wings and hair.\n• Most of the UI elements and the reticle.\n• Projectile and impact effects.\n• Reflections/parry VFX.\n• Laser and feather projectile visuals.\n• Main menu and end menu.\n• A simple music management system.\n\nI also focused on ensuring that the protagonist's visual presentation reinforced the gameplay experience.\n\nThe dynamic materials for the wings and hair helped establish the character's identity, while the reticle and combat VFX supported the readability of player actions."
     },
     {
-      "id": "panel-jupitershinesonyou-7-4",
+      "id": "image-jupitershinesonyou-7-4",
       "type": "image",
-      "name": "Supporting the anime-inspired identity media placeholder",
+      "name": "Media placeholder",
       "parent": "section-jupitershinesonyou-7",
       "h": {
         "anchor": "center",
         "offset": 485,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 200.8,
+        "offset": 504.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "pivot": [
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -2599,10 +2584,11 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 2
+      "emptyColour": 2,
+      "caption": "Placeholder: Supporting the anime-inspired identity visual"
     },
     {
-      "id": "panel-jupitershinesonyou-7-5",
+      "id": "image-jupitershinesonyou-7-5",
       "type": "image",
       "name": "Divider",
       "parent": "section-jupitershinesonyou-7",
@@ -2645,22 +2631,27 @@
         "newTab": false
       },
       "fx": {
-        "shake": false,
+        "shake": true,
         "shakeMs": 600,
         "shakeAmount": 100,
-        "flash": false,
+        "flash": true,
         "flashMs": 300,
         "flashColour": 0,
         "flashStrength": 95,
-        "shine": false,
+        "shine": true,
         "shineDelayMs": 0,
         "shineMs": 700,
         "shineWidth": 70,
         "shineColour": 4,
         "shineSlant": 18,
-        "clickFlash": false
+        "clickFlash": true
       },
-      "emptyColour": 4
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "emptyColour": 4,
+      "radius": 1000
     },
     {
       "type": "text",
@@ -2668,10 +2659,10 @@
       "parent": "section-jupitershinesonyou-8",
       "h": {
         "anchor": "center",
-        "offset": 0,
+        "offset": -430,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 760,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -2686,18 +2677,18 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 1,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "06.  Narrative and Boss Identity",
       "font": "font-5",
       "level": "h2",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-8-1",
-      "size": 44
+      "size": 64,
+      "text": "06. \nNarrative and Boss Identity"
     },
     {
       "type": "text",
@@ -2708,12 +2699,12 @@
         "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 560,
+        "size": 580,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 200.8,
+        "offset": 408.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2728,13 +2719,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Building a mythology around the encounters",
       "font": "font-5",
       "level": "h3",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-8-2",
-      "size": 24
+      "size": 25,
+      "text": "Building a mythology around the encounters"
     },
     {
       "type": "text",
@@ -2750,7 +2741,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 247.60000000000002,
+        "offset": 493.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2765,40 +2756,40 @@
         "on": false,
         "axis": "x"
       },
-      "text": "I also wrote the narrative and contributed to establishing the wider premise behind the boss encounters.\n\nThe game revolves around a tournament that takes place every seven years, in which the Pantheon of Twelve compete for domination.\n\nRather than risking their own lives, the gods use divinely transformed cybernetic humans as their avatars.\n\nThe protagonist is the Avatar of Jupiter, the God of Skies and current King of the Gods.\n\nThe boss we developed for the assignment is the Avatar of Juno, the Colossal Mechanical Mother.\n\n**Her identity as a mother figure directly influenced our approach to the boss's design.** We wanted her to have a distinctive summoner role, reflected in her mechanical appearance and the idea of releasing minions during combat.\n\nThis was also part of a wider development direction we envisioned for the game.\n\nThe boss encounter would serve as one of twelve major confrontations, each representing a different Roman god and embodying a distinctive visual identity and combat style.\n\nDefeating an avatar would allow the protagonist to absorb its soul and gain a related ability, in a progression structure inspired by games such as *Mega Man*.\n\nThe broader concept also included linear stages, different environments and a shop where players could spend points collected throughout the levels to purchase alternative abilities.\n\nAlthough the assignment only delivered the first encounter, this wider direction influenced our approach to Juno's identity and the way we designed her attacks.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-8-3",
-      "size": 20
+      "size": 25,
+      "text": "I also wrote the narrative and contributed to establishing the wider premise behind the boss encounters.\n\nThe game revolves around a tournament that takes place every seven years, in which the Pantheon of Twelve compete for domination.\n\nRather than risking their own lives, the gods use divinely transformed cybernetic humans as their avatars.\n\nThe protagonist is the Avatar of Jupiter, the God of Skies and current King of the Gods.\n\nThe boss we developed for the assignment is the Avatar of Juno, the Colossal Mechanical Mother.\n\n**Her identity as a mother figure directly influenced our approach to the boss's design.** We wanted her to have a distinctive summoner role, reflected in her mechanical appearance and the idea of releasing minions during combat.\n\nThis was also part of a wider development direction we envisioned for the game.\n\nThe boss encounter would serve as one of twelve major confrontations, each representing a different Roman god and embodying a distinctive visual identity and combat style.\n\nDefeating an avatar would allow the protagonist to absorb its soul and gain a related ability, in a progression structure inspired by games such as *Mega Man*.\n\nThe broader concept also included linear stages, different environments and a shop where players could spend points collected throughout the levels to purchase alternative abilities.\n\nAlthough the assignment only delivered the first encounter, this wider direction influenced our approach to Juno's identity and the way we designed her attacks."
     },
     {
-      "id": "panel-jupitershinesonyou-8-4",
+      "id": "image-jupitershinesonyou-8-4",
       "type": "image",
-      "name": "Building a mythology around the encounters media placeholder",
+      "name": "Media placeholder",
       "parent": "section-jupitershinesonyou-8",
       "h": {
         "anchor": "center",
         "offset": 485,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 200.8,
+        "offset": 408.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "pivot": [
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -2832,10 +2823,11 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 2
+      "emptyColour": 2,
+      "caption": "Placeholder: Building a mythology around the encounters visual"
     },
     {
-      "id": "panel-jupitershinesonyou-8-5",
+      "id": "image-jupitershinesonyou-8-5",
       "type": "image",
       "name": "Divider",
       "parent": "section-jupitershinesonyou-8",
@@ -2878,22 +2870,27 @@
         "newTab": false
       },
       "fx": {
-        "shake": false,
+        "shake": true,
         "shakeMs": 600,
         "shakeAmount": 100,
-        "flash": false,
+        "flash": true,
         "flashMs": 300,
         "flashColour": 0,
         "flashStrength": 95,
-        "shine": false,
+        "shine": true,
         "shineDelayMs": 0,
         "shineMs": 700,
         "shineWidth": 70,
         "shineColour": 4,
         "shineSlant": 18,
-        "clickFlash": false
+        "clickFlash": true
       },
-      "emptyColour": 4
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "emptyColour": 4,
+      "radius": 1000
     },
     {
       "type": "text",
@@ -2901,10 +2898,10 @@
       "parent": "section-jupitershinesonyou-9",
       "h": {
         "anchor": "center",
-        "offset": 0,
+        "offset": -430,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 760,
+        "size": 560,
         "sizeUnit": "px"
       },
       "v": {
@@ -2919,18 +2916,18 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 1,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "07.  Playtesting and Iteration",
       "font": "font-5",
       "level": "h2",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-9-1",
-      "size": 44
+      "size": 64,
+      "text": "07. \nPlaytesting and Iteration"
     },
     {
       "type": "text",
@@ -2941,12 +2938,12 @@
         "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 560,
+        "size": 580,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 148.8,
+        "offset": 408.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2961,13 +2958,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Learning how players interpret the experience",
       "font": "font-5",
       "level": "h3",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-9-2",
-      "size": 24
+      "size": 25,
+      "text": "Learning how players interpret the experience"
     },
     {
       "type": "text",
@@ -2983,7 +2980,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 225.60000000000002,
+        "offset": 493.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2998,40 +2995,40 @@
         "on": false,
         "axis": "x"
       },
-      "text": "Playtesting was an important part of understanding how clearly the game communicated its mechanics.\n\nDuring an earlier playtest of another project, *I Hate Fish*, I noticed how unrestricted player movement could undermine boss encounters.\n\n**Because the player could freely position themselves anywhere in the arena, many of the boss's attacks struggled to create meaningful pressure.** To maintain the challenge, the boss would have needed attacks capable of targeting practically any position, which risked making its behaviour feel incoherent or unnecessarily chaotic.\n\n**This reinforced the importance of movement restrictions when designing a controlled encounter.** Limitations can be valuable design tools, allowing attacks to become more deliberate and meaningful.\n\nI also noticed how the absence of appropriate visual effects could significantly weaken the experience, even when the underlying mechanics were present.\n\nFor *Jupiter Shines On You*, we conducted blind playtests with people who had not previously played the game.\n\nWe observed their behaviour and paid attention to which information they noticed, which elements they overlooked and what they prioritised during gameplay.\n\n**We also watched for situations in which players attempted to perform actions that the game did not actually support.** These observations helped us identify misleading visual cues and areas where the intended mechanics were not being communicated clearly enough.\n\nThis was particularly useful for a projectile-heavy game, where misunderstanding the direction or timing of an attack can immediately affect the player's ability to respond.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-9-3",
-      "size": 20
+      "size": 25,
+      "text": "Playtesting was an important part of understanding how clearly the game communicated its mechanics.\n\nDuring an earlier playtest of another project, *I Hate Fish*, I noticed how unrestricted player movement could undermine boss encounters.\n\n**Because the player could freely position themselves anywhere in the arena, many of the boss's attacks struggled to create meaningful pressure.** To maintain the challenge, the boss would have needed attacks capable of targeting practically any position, which risked making its behaviour feel incoherent or unnecessarily chaotic.\n\n**This reinforced the importance of movement restrictions when designing a controlled encounter.** Limitations can be valuable design tools, allowing attacks to become more deliberate and meaningful.\n\nI also noticed how the absence of appropriate visual effects could significantly weaken the experience, even when the underlying mechanics were present.\n\nFor *Jupiter Shines On You*, we conducted blind playtests with people who had not previously played the game.\n\nWe observed their behaviour and paid attention to which information they noticed, which elements they overlooked and what they prioritised during gameplay.\n\n**We also watched for situations in which players attempted to perform actions that the game did not actually support.** These observations helped us identify misleading visual cues and areas where the intended mechanics were not being communicated clearly enough.\n\nThis was particularly useful for a projectile-heavy game, where misunderstanding the direction or timing of an attack can immediately affect the player's ability to respond."
     },
     {
-      "id": "panel-jupitershinesonyou-9-4",
+      "id": "image-jupitershinesonyou-9-4",
       "type": "image",
-      "name": "Learning how players interpret the experience media placeholder",
+      "name": "Media placeholder",
       "parent": "section-jupitershinesonyou-9",
       "h": {
         "anchor": "center",
         "offset": 485,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 148.8,
+        "offset": 408.0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 520,
+        "size": 600,
         "sizeUnit": "px"
       },
       "pivot": [
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -3065,10 +3062,11 @@
         "shineSlant": 18,
         "clickFlash": false
       },
-      "emptyColour": 2
+      "emptyColour": 2,
+      "caption": "Placeholder: Learning how players interpret the experience visual"
     },
     {
-      "id": "panel-jupitershinesonyou-9-5",
+      "id": "image-jupitershinesonyou-9-5",
       "type": "image",
       "name": "Divider",
       "parent": "section-jupitershinesonyou-9",
@@ -3111,22 +3109,27 @@
         "newTab": false
       },
       "fx": {
-        "shake": false,
+        "shake": true,
         "shakeMs": 600,
         "shakeAmount": 100,
-        "flash": false,
+        "flash": true,
         "flashMs": 300,
         "flashColour": 0,
         "flashStrength": 95,
-        "shine": false,
+        "shine": true,
         "shineDelayMs": 0,
         "shineMs": 700,
         "shineWidth": 70,
         "shineColour": 4,
         "shineSlant": 18,
-        "clickFlash": false
+        "clickFlash": true
       },
-      "emptyColour": 4
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "emptyColour": 4,
+      "radius": 1000
     },
     {
       "type": "text",
@@ -3157,13 +3160,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "08.  My Contribution",
       "font": "font-5",
       "level": "h2",
-      "align": "left",
+      "align": "center",
       "color": "1",
       "id": "text-jupitershinesonyou-10-1",
-      "size": 44
+      "size": 64,
+      "text": "08. \nMy Contribution"
     },
     {
       "type": "text",
@@ -3179,7 +3182,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 148.8,
+        "offset": 282.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3194,13 +3197,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "My work on the project covered gameplay content, technical implementation, VFX and visual presentation.\n**The overall boss vision and several design decisions were developed collaboratively with the rest of the team.** My individual ownership was particularly focused on the projectile systems, attack content and the visual communication of gameplay.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-10-2",
-      "size": 20
+      "size": 25,
+      "text": "My work on the project covered gameplay content, technical implementation, VFX and visual presentation.\n**The overall boss vision and several design decisions were developed collaboratively with the rest of the team.** My individual ownership was particularly focused on the projectile systems, attack content and the visual communication of gameplay."
     },
     {
       "type": "text",
@@ -3216,7 +3219,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 397.6,
+        "offset": 622.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3226,18 +3229,18 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": -1,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "Gameplay Design and Implementation",
       "font": "font-5",
       "level": "h3",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-10-3",
-      "size": 24
+      "size": 25,
+      "text": "Gameplay Design and Implementation"
     },
     {
       "type": "text",
@@ -3245,15 +3248,15 @@
       "parent": "section-jupitershinesonyou-10",
       "h": {
         "anchor": "center",
-        "offset": -357,
+        "offset": -500,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 325,
+        "size": 355,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 474.40000000000003,
+        "offset": 707.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3268,13 +3271,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "• Designed and implemented all four boss attacks.\n• Created the projectile-pooling framework.\n• Created the projectile shooter objects.\n• Implemented player parrying.\n• Worked on the boss's invulnerability state and weak points.\n• Created the laser objects used by both the player and boss.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-10-4",
-      "size": 20
+      "size": 25,
+      "text": "• Designed and implemented all four boss attacks.\n• Created the projectile-pooling framework.\n• Created the projectile shooter objects.\n• Implemented player parrying.\n• Worked on the boss's invulnerability state and weak points.\n• Created the laser objects used by both the player and boss."
     },
     {
       "type": "text",
@@ -3290,7 +3293,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 397.6,
+        "offset": 622.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3300,18 +3303,18 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": -1,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "VFX and Visual Development",
       "font": "font-5",
       "level": "h3",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-10-5",
-      "size": 24
+      "size": 25,
+      "text": "VFX and Visual Development"
     },
     {
       "type": "text",
@@ -3322,12 +3325,12 @@
         "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 325,
+        "size": 355,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 474.40000000000003,
+        "offset": 707.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3342,13 +3345,13 @@
         "on": false,
         "axis": "x"
       },
-      "text": "• Created most gameplay VFX, including projectile reflection, shooting and impact effects.\n• Created the curved feather projectiles and their visuals.\n• Developed dynamic materials for the protagonist's wings and hair.\n• Created main character-related visual assets.\n• Created most UI elements, including the reticle.\n• Created the main menu and end menu.\n• Created a simple music manager.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-10-6",
-      "size": 20
+      "size": 25,
+      "text": "• Created most gameplay VFX, including projectile reflection, shooting and impact effects.\n• Created the curved feather projectiles and their visuals.\n• Developed dynamic materials for the protagonist's wings and hair.\n• Created main character-related visual assets.\n• Created most UI elements, including the reticle.\n• Created the main menu and end menu.\n• Created a simple music manager."
     },
     {
       "type": "text",
@@ -3364,7 +3367,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 397.6,
+        "offset": 622.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3374,18 +3377,18 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": -1,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "Narrative and Creative Direction",
       "font": "font-5",
       "level": "h3",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-10-7",
-      "size": 24
+      "size": 25,
+      "text": "Narrative and Creative Direction"
     },
     {
       "type": "text",
@@ -3393,15 +3396,15 @@
       "parent": "section-jupitershinesonyou-10",
       "h": {
         "anchor": "center",
-        "offset": 357,
+        "offset": 500,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 325,
+        "size": 355,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 474.40000000000003,
+        "offset": 707.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3416,16 +3419,16 @@
         "on": false,
         "axis": "x"
       },
-      "text": "• Wrote the narrative and developed the wider tournament premise.\n• Worked closely with the team on the boss's overall identity and visual direction.\n• Contributed to establishing Juno's role as the Mechanical Mother and her summoner-inspired boss identity.",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-10-8",
-      "size": 20
+      "size": 25,
+      "text": "• Wrote the narrative and developed the wider tournament premise.\n• Worked closely with the team on the boss's overall identity and visual direction.\n• Contributed to establishing Juno's role as the Mechanical Mother and her summoner-inspired boss identity."
     },
     {
-      "id": "panel-jupitershinesonyou-10-9",
+      "id": "image-jupitershinesonyou-10-9",
       "type": "image",
       "name": "Divider",
       "parent": "section-jupitershinesonyou-10",
@@ -3468,22 +3471,27 @@
         "newTab": false
       },
       "fx": {
-        "shake": false,
+        "shake": true,
         "shakeMs": 600,
         "shakeAmount": 100,
-        "flash": false,
+        "flash": true,
         "flashMs": 300,
         "flashColour": 0,
         "flashStrength": 95,
-        "shine": false,
+        "shine": true,
         "shineDelayMs": 0,
         "shineMs": 700,
         "shineWidth": 70,
         "shineColour": 4,
         "shineSlant": 18,
-        "clickFlash": false
+        "clickFlash": true
       },
-      "emptyColour": 4
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "emptyColour": 4,
+      "radius": 1000
     },
     {
       "type": "text",
@@ -3509,18 +3517,18 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 5,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "09.  Reflection",
       "font": "font-5",
       "level": "h3",
       "align": "right",
       "color": "1",
       "id": "text-jupitershinesonyou-11-1",
-      "size": 24
+      "size": 64,
+      "text": "09. \nReflection"
     },
     {
       "type": "text",
@@ -3536,7 +3544,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 126.8,
+        "offset": 282.0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3551,16 +3559,16 @@
         "on": false,
         "axis": "x"
       },
-      "text": "One of the most valuable lessons from this project was understanding how much the limitations of a design can contribute to its overall quality.\n\nRestricting player movement and maintaining a controlled camera helped us create more deliberate encounters while reducing the complexity of communicating projectile trajectories.\n\n**I also gained a much stronger understanding of the relationship between VFX and gameplay communication.** Visual effects are not simply decorative additions; they can communicate important information, reinforce player actions and make otherwise difficult mechanics easier to understand.\n\nFrom a technical perspective, building the projectile framework also demonstrated the importance of considering implementation requirements early, especially when designing encounters around large numbers of simultaneous objects.\n\n**Finally, the project taught me the value of vertical slicing.** Having a single, clearly defined goal — delivering a complete boss encounter — allowed us to make focused decisions about scope and expand the concept without losing sight of what we needed to deliver.\n\nDespite its short development time, the assignment allowed us to explore an interesting direction for the genre and establish a foundation for a much larger experience.\n\n**PLAY JUPITER SHINES ON YOU**\n\n[Fikou — Jupiter Shines On You on itch.io](https://fikou.itch.io/jupiter-shines-on-you)",
       "font": "font",
       "level": "p",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-11-2",
-      "size": 20
+      "size": 25,
+      "text": "One of the most valuable lessons from this project was understanding how much the limitations of a design can contribute to its overall quality.\n\n\n\nRestricting player movement and maintaining a controlled camera helped us create more deliberate encounters while reducing the complexity of communicating projectile trajectories.\n\n\n\n**I also gained a much stronger understanding of the relationship between VFX and gameplay communication.** Visual effects are not simply decorative additions; they can communicate important information, reinforce player actions and make otherwise difficult mechanics easier to understand.\n\n\n\nFrom a technical perspective, building the projectile framework also demonstrated the importance of considering implementation requirements early, especially when designing encounters around large numbers of simultaneous objects.\n\n\n\n**Finally, the project taught me the value of vertical slicing.** Having a single, clearly defined goal — delivering a complete boss encounter — allowed us to make focused decisions about scope and expand the concept without losing sight of what we needed to deliver.\n\n\n\nDespite its short development time, the assignment allowed us to explore an interesting direction for the genre and establish a foundation for a much larger experience.\n\n\n\n"
     },
     {
-      "id": "panel-jupitershinesonyou-11-3",
+      "id": "image-jupitershinesonyou-11-3",
       "type": "image",
       "name": "Divider",
       "parent": "section-jupitershinesonyou-11",
@@ -3603,22 +3611,27 @@
         "newTab": false
       },
       "fx": {
-        "shake": false,
+        "shake": true,
         "shakeMs": 600,
         "shakeAmount": 100,
-        "flash": false,
+        "flash": true,
         "flashMs": 300,
         "flashColour": 0,
         "flashStrength": 95,
-        "shine": false,
+        "shine": true,
         "shineDelayMs": 0,
         "shineMs": 700,
         "shineWidth": 70,
         "shineColour": 4,
         "shineSlant": 18,
-        "clickFlash": false
+        "clickFlash": true
       },
-      "emptyColour": 4
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "emptyColour": 4,
+      "radius": 1000
     },
     {
       "type": "text",
@@ -3626,7 +3639,7 @@
       "parent": "section-jupitershinesonyou-12",
       "h": {
         "anchor": "center",
-        "offset": -200,
+        "offset": -700,
         "offsetEnd": 0,
         "unit": "px",
         "size": 760,
@@ -3634,7 +3647,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 60,
+        "offset": 10,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3644,34 +3657,72 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": -3,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "PLAY JUPITER SHINES ON YOU",
       "font": "font-5",
       "level": "h2",
       "align": "left",
       "color": "1",
       "id": "text-jupitershinesonyou-12-1",
-      "size": 44
+      "size": 65,
+      "text": "{box4-1:PLAY JUPITER SHINES ON YOU}"
     },
     {
       "type": "text",
       "name": "",
       "parent": "section-jupitershinesonyou-12",
       "h": {
-        "anchor": "center",
-        "offset": -200,
+        "anchor": "end",
+        "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 760,
         "sizeUnit": "px"
       },
       "v": {
-        "anchor": "start",
-        "offset": 128.8,
+        "anchor": "end",
+        "offset": 40,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": -5,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "font": "font",
+      "level": "p",
+      "align": "center",
+      "color": "1",
+      "id": "text-jupitershinesonyou-12-2",
+      "size": 30,
+      "text": "[Play on itch.io](https://fikou.itch.io/jupiter-shines-on-you)"
+    },
+    {
+      "id": "button-jupitershinesonyou-12-3",
+      "type": "button",
+      "name": "ButtonFunctionOverlay",
+      "parent": "section-jupitershinesonyou-12",
+      "h": {
+        "anchor": "stretch",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 300,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "stretch",
+        "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3686,34 +3737,186 @@
         "on": false,
         "axis": "x"
       },
-      "text": "[Play on itch.io](https://fikou.itch.io/jupiter-shines-on-you)",
-      "font": "font",
-      "level": "p",
-      "align": "left",
-      "color": "1",
-      "id": "text-jupitershinesonyou-12-2",
-      "size": 20
+      "file": "",
+      "alt": "",
+      "fit": "fill",
+      "link": {
+        "kind": "url",
+        "url": "https://fikou.itch.io/jupiter-shines-on-you",
+        "section": "",
+        "page": "",
+        "newTab": true
+      },
+      "fx": {
+        "shake": true,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": true,
+        "flashMs": 300,
+        "flashColour": 1,
+        "flashStrength": 95,
+        "shine": true,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": true,
+        "cards": []
+      },
+      "tileX": false,
+      "emptyColour": 0
     },
     {
-      "id": "panel-jupitershinesonyou-12-3",
+      "id": "image-jupitershinesonyou-12-4",
       "type": "image",
       "name": "Game thumbnail placeholder",
       "parent": "section-jupitershinesonyou-12",
       "h": {
         "anchor": "center",
-        "offset": 300,
+        "offset": 950,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 400,
+        "size": 200,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 40,
+        "offset": 200,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 260,
+        "size": 200,
         "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 5,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": true,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": true,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": true,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": true
+      },
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14
+    },
+    {
+      "id": "image-jupitershinesonyou-12-5",
+      "type": "image",
+      "name": "Rounded picture placeholder",
+      "parent": "section-jupitershinesonyou-12",
+      "h": {
+        "anchor": "center",
+        "offset": 675,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 275,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 50,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 275,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "alt": "",
+      "fit": "cover",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": true,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": true,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": true,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": true
+      },
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "radius": 30,
+      "emptyColour": 4
+    },
+    {
+      "id": "image-rio6k",
+      "type": "image",
+      "name": "SideImageLeft",
+      "parent": "",
+      "h": {
+        "anchor": "start",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 300,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "stretch",
+        "offset": 666,
+        "offsetEnd": 352,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
       },
       "pivot": [
         50,
@@ -3738,32 +3941,102 @@
         "newTab": false
       },
       "fx": {
-        "shake": false,
+        "shake": true,
         "shakeMs": 600,
         "shakeAmount": 100,
-        "flash": false,
+        "flash": true,
         "flashMs": 300,
         "flashColour": 0,
         "flashStrength": 95,
-        "shine": false,
+        "shine": true,
         "shineDelayMs": 0,
         "shineMs": 700,
         "shineWidth": 70,
         "shineColour": 4,
         "shineSlant": 18,
-        "clickFlash": false
+        "clickFlash": true
       },
-      "emptyColour": 2
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "emptyColour": 5,
+      "fullscreen": false
+    },
+    {
+      "id": "image-icf1u",
+      "type": "image",
+      "name": "SideImageRight",
+      "parent": "",
+      "h": {
+        "anchor": "end",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 300,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "stretch",
+        "offset": 666,
+        "offsetEnd": 352,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": true,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": true,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": true,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": true
+      },
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "emptyColour": 5
     }
   ],
   "sections": [
     {
       "id": "section-jupitershinesonyou-0",
-      "kind": "band",
+      "kind": "content",
       "name": "Hero",
       "anchor": "top",
       "start": 0,
-      "height": 816,
+      "height": 907,
       "background": 2,
       "texture": {
         "file": "",
@@ -3783,11 +4056,11 @@
     },
     {
       "id": "section-jupitershinesonyou-1",
-      "kind": "band",
+      "kind": "content",
       "name": "Snapshot",
       "anchor": "top",
-      "start": 816,
-      "height": 396,
+      "start": 907,
+      "height": 346,
       "background": 3,
       "texture": {
         "file": "",
@@ -3807,11 +4080,11 @@
     },
     {
       "id": "section-jupitershinesonyou-2",
-      "kind": "band",
+      "kind": "content",
       "name": "Overview",
       "anchor": "top",
-      "start": 1212,
-      "height": 1025,
+      "start": 1253,
+      "height": 1273,
       "background": 3,
       "texture": {
         "file": "",
@@ -3831,11 +4104,11 @@
     },
     {
       "id": "section-jupitershinesonyou-3",
-      "kind": "band",
+      "kind": "content",
       "name": "01. Reinterpreting the On-Rails Shooter",
       "anchor": "top",
-      "start": 2237,
-      "height": 2718,
+      "start": 2526,
+      "height": 3916,
       "background": 3,
       "texture": {
         "file": "",
@@ -3855,11 +4128,11 @@
     },
     {
       "id": "section-jupitershinesonyou-4",
-      "kind": "band",
+      "kind": "content",
       "name": "02. Designing Projectile Readability",
       "anchor": "top",
-      "start": 4955,
-      "height": 2462,
+      "start": 6442,
+      "height": 3541,
       "background": 3,
       "texture": {
         "file": "",
@@ -3879,11 +4152,11 @@
     },
     {
       "id": "section-jupitershinesonyou-5",
-      "kind": "band",
+      "kind": "content",
       "name": "03. Designing the Boss Encounters",
       "anchor": "top",
-      "start": 7417,
-      "height": 3020,
+      "start": 9983,
+      "height": 5589,
       "background": 3,
       "texture": {
         "file": "",
@@ -3903,11 +4176,11 @@
     },
     {
       "id": "section-jupitershinesonyou-6",
-      "kind": "band",
+      "kind": "content",
       "name": "04. Projectile Framework and Technical Implementation",
       "anchor": "top",
-      "start": 10437,
-      "height": 2154,
+      "start": 15572,
+      "height": 1681,
       "background": 3,
       "texture": {
         "file": "",
@@ -3927,11 +4200,11 @@
     },
     {
       "id": "section-jupitershinesonyou-7",
-      "kind": "band",
+      "kind": "content",
       "name": "05. Visual Direction and Presentation",
       "anchor": "top",
-      "start": 12591,
-      "height": 1366,
+      "start": 17253,
+      "height": 2044,
       "background": 3,
       "texture": {
         "file": "",
@@ -3951,11 +4224,11 @@
     },
     {
       "id": "section-jupitershinesonyou-8",
-      "kind": "band",
+      "kind": "content",
       "name": "06. Narrative and Boss Identity",
       "anchor": "top",
-      "start": 13957,
-      "height": 1910,
+      "start": 19297,
+      "height": 2735,
       "background": 3,
       "texture": {
         "file": "",
@@ -3975,11 +4248,11 @@
     },
     {
       "id": "section-jupitershinesonyou-9",
-      "kind": "band",
+      "kind": "content",
       "name": "07. Playtesting and Iteration",
       "anchor": "top",
-      "start": 15867,
-      "height": 1920,
+      "start": 22032,
+      "height": 2735,
       "background": 3,
       "texture": {
         "file": "",
@@ -3999,11 +4272,11 @@
     },
     {
       "id": "section-jupitershinesonyou-10",
-      "kind": "band",
+      "kind": "content",
       "name": "08. My Contribution",
       "anchor": "top",
-      "start": 17787,
-      "height": 1167,
+      "start": 24767,
+      "height": 1539,
       "background": 3,
       "texture": {
         "file": "",
@@ -4023,11 +4296,11 @@
     },
     {
       "id": "section-jupitershinesonyou-11",
-      "kind": "band",
+      "kind": "content",
       "name": "09. Reflection",
       "anchor": "top",
-      "start": 18954,
-      "height": 1299,
+      "start": 26306,
+      "height": 2164,
       "background": 3,
       "texture": {
         "file": "",
@@ -4047,11 +4320,11 @@
     },
     {
       "id": "section-jupitershinesonyou-12",
-      "kind": "band",
+      "kind": "content",
       "name": "Play",
       "anchor": "top",
-      "start": 20253,
-      "height": 360,
+      "start": 28470,
+      "height": 385,
       "background": 4,
       "texture": {
         "file": "",
