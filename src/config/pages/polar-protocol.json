@@ -2558,7 +2558,7 @@
       "captionPosition": "below",
       "captionColour": "",
       "captionSize": 14,
-      "emptyColour": 1,
+      "emptyColour": 5,
       "fullscreen": false
     },
     {
@@ -2624,7 +2624,7 @@
       "captionPosition": "below",
       "captionColour": "",
       "captionSize": 14,
-      "emptyColour": 1
+      "emptyColour": 5
     },
     {
       "id": "image-72djv",
