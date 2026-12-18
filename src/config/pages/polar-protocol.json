@@ -1820,10 +1820,10 @@
       "parent": "section-polar-protocol-5",
       "h": {
         "anchor": "center",
-        "offset": 485,
+        "offset": 195,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 600,
+        "size": 300,
         "sizeUnit": "px"
       },
       "v": {
@@ -1831,7 +1831,7 @@
         "offset": 326,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 600,
+        "size": 300,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -1843,7 +1843,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "",
+      "file": "PolarProtocol/EarlyPolar Protocol Concept Art.png",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -1873,8 +1873,221 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Character concept art beside the in-game protagonist",
-      "captionColour": 2
+      "caption": "Early Concept Arts of Protagonist - Before",
+      "captionColour": 2,
+      "boxColour": 2,
+      "boxDetail": 4,
+      "boxFromAlpha": true,
+      "boxRotate": true,
+      "boxNoise": true
+    },
+    {
+      "id": "image-lci0n",
+      "type": "image",
+      "name": "Media placeholder",
+      "parent": "section-polar-protocol-5",
+      "h": {
+        "anchor": "center",
+        "offset": 195,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 300,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 686,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 300,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 1,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "PolarProtocol/PolarProtocol Before.png",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 2,
+      "caption": "Early model of Protagonist",
+      "captionColour": 2,
+      "boxColour": 2,
+      "boxRotate": true,
+      "boxNoise": true,
+      "boxFromAlpha": true,
+      "boxDetail": 4
+    },
+    {
+      "id": "image-2y8dr",
+      "type": "image",
+      "name": "Media placeholder",
+      "parent": "section-polar-protocol-5",
+      "h": {
+        "anchor": "center",
+        "offset": 545,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 350,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 686,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 300,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 1,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "PolarProtocol/PolarProtocol After.png",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 2,
+      "caption": "Final model",
+      "captionColour": 2,
+      "boxColour": 2,
+      "boxFromAlpha": true,
+      "boxRotate": true,
+      "boxNoise": true,
+      "boxDetail": 4,
+      "boxOffsetX": 10,
+      "boxOffsetY": 10
+    },
+    {
+      "id": "image-nprl0",
+      "type": "image",
+      "name": "Media placeholder",
+      "parent": "section-polar-protocol-5",
+      "h": {
+        "anchor": "center",
+        "offset": 555,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 400,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 326,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 300,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 1,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "PolarProtocol/Polar Protocol conceprtArt.png",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 2,
+      "caption": "Early Concept Arts of Protagonist - After",
+      "captionColour": 2,
+      "boxColour": 2,
+      "boxDetail": 8,
+      "boxRotate": true,
+      "boxFromAlpha": true,
+      "boxNoise": true,
+      "boxOffsetX": 0,
+      "boxOffsetY": -50
     },
     {
       "type": "text",
