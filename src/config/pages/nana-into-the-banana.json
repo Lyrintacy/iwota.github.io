@@ -223,7 +223,7 @@
       },
       "emptyColour": 3,
       "caption": "NANA: INTO THE BANANA",
-      "boxColour": 2,
+      "boxColour": 0,
       "boxFromAlpha": true,
       "boxRotate": true,
       "boxNoise": false,
@@ -311,7 +311,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 50.0,
+        "offset": 100,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -644,7 +644,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 50.0,
+        "offset": 50,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -765,7 +765,7 @@
       },
       "emptyColour": 2,
       "caption": "NANA: INTO THE BANANA",
-      "captionColour": 2,
+      "captionColour": 5,
       "captionPosition": "below"
     },
     {
@@ -939,7 +939,8 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "From physical transformation to changing player capabilities"
+      "caption": "From physical transformation to changing player capabilities",
+      "captionColour": 5
     },
     {
       "type": "text",
@@ -1038,7 +1039,8 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Making evolution an objective rather than an automatic reward"
+      "caption": "Making evolution an objective rather than an automatic reward",
+      "captionColour": 5
     },
     {
       "id": "image-nana-into-the-banana-3-8",
@@ -1277,7 +1279,8 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Finding a balance between passive offence and active movement"
+      "caption": "Finding a balance between passive offence and active movement",
+      "captionColour": 5
     },
     {
       "id": "image-nana-into-the-banana-4-5",
@@ -1396,7 +1399,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 310.0,
+        "offset": 310,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1639,7 +1642,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 50.0,
+        "offset": 50,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1750,7 +1753,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 641.0,
+        "offset": 641,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2365,10 +2368,10 @@
       "boxColour": 3,
       "boxRotate": true,
       "boxNoise": true,
-      "boxDetail": 10,
+      "boxDetail": 6,
       "boxPadding": 10,
-      "boxOffsetX": 0,
-      "boxOffsetY": 0,
+      "boxOffsetX": 500,
+      "boxOffsetY": 500,
       "boxFromAlpha": false
     },
     {

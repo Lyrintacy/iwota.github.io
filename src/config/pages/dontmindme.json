@@ -192,7 +192,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "",
+      "file": "DontMindMe/DNMAvatar.PNG",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -305,7 +305,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 50.0,
+        "offset": 100,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -585,7 +585,7 @@
       "color": 1,
       "id": "text-dontmindme-1-9",
       "size": 40,
-      "text": "{box5-3:Diversion / Perforce}"
+      "text": "{box5-3:Diversion}"
     },
     {
       "type": "text",
@@ -601,7 +601,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 300,
+        "offset": 230,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -622,7 +622,7 @@
       "color": 2,
       "id": "text-dontmindme-1-10",
       "size": 20,
-      "text": "Contribution areas: Gameplay Design / **Systems Design** / UI/UX"
+      "text": "{box4-1:Contribution areas: Gameplay Design / **Systems Design** / UI/UX}"
     },
     {
       "type": "text",
@@ -638,7 +638,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 50.0,
+        "offset": 50,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -896,7 +896,8 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Turning a stationary trap into a playable character"
+      "caption": "Turning a stationary trap into a playable character",
+      "captionColour": 5
     },
     {
       "id": "image-dontmindme-3-5",
@@ -1135,7 +1136,8 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Connecting traversal, interaction and combat"
+      "caption": "Connecting traversal, interaction and combat",
+      "captionColour": 5
     },
     {
       "id": "image-dontmindme-4-5",
@@ -1337,7 +1339,8 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Turning the mimic's stationary nature into an advantage"
+      "caption": "Turning the mimic's stationary nature into an advantage",
+      "captionColour": 5
     },
     {
       "type": "text",
@@ -1436,7 +1439,8 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Designing encounters around preparation"
+      "caption": "Designing encounters around preparation",
+      "captionColour": 5
     },
     {
       "id": "image-dontmindme-5-8",
@@ -1638,7 +1642,8 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Making enemies predictable through their archetypes"
+      "caption": "Making enemies predictable through their archetypes",
+      "captionColour": 5
     },
     {
       "type": "text",
@@ -1737,7 +1742,8 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Escalating tension through enemy reactions"
+      "caption": "Escalating tension through enemy reactions",
+      "captionColour": 5
     },
     {
       "id": "image-dontmindme-6-8",
@@ -1939,7 +1945,8 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Supporting replayability through procedural systems"
+      "caption": "Supporting replayability through procedural systems",
+      "captionColour": 5
     },
     {
       "id": "image-dontmindme-7-5",
@@ -2141,7 +2148,8 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Making gameplay understandable and readable"
+      "caption": "Making gameplay understandable and readable",
+      "captionColour": 5
     },
     {
       "id": "image-dontmindme-8-5",
@@ -2223,7 +2231,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 50.0,
+        "offset": 50,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2371,7 +2379,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 525.0,
+        "offset": 525,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2951,8 +2959,8 @@
       "boxNoise": true,
       "boxDetail": 10,
       "boxPadding": 10,
-      "boxOffsetX": 0,
-      "boxOffsetY": 0,
+      "boxOffsetX": 500,
+      "boxOffsetY": 500,
       "boxFromAlpha": false
     },
     {
@@ -3182,7 +3190,7 @@
       "name": "Snapshot",
       "anchor": "top",
       "start": 0,
-      "height": 423,
+      "height": 358,
       "background": 3,
       "texture": {
         "file": "",
