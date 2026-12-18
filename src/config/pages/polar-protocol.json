@@ -5,7 +5,7 @@
   "showInBar": false,
   "keepWhenOpened": false,
   "canvas": {
-    "height": 10193,
+    "height": 9928,
     "designWidth": 1200,
     "designHeight": 800
   },
@@ -2295,7 +2295,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": -175.2,
+        "offset": 10,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3238,7 +3238,7 @@
       "name": "Play",
       "anchor": "top",
       "start": 0,
-      "height": 617,
+      "height": 352,
       "background": 4,
       "texture": {
         "file": "",
