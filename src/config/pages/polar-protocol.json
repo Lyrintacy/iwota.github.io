@@ -749,7 +749,7 @@
       "captionColour": 2,
       "captionPosition": "above",
       "poster": "",
-      "controls": true,
+      "controls": false,
       "loop": true,
       "autoplay": true,
       "mute": true,
@@ -909,7 +909,7 @@
       "caption": "Repositioning comparison: an unfavourable start next to the improved launch direction",
       "captionColour": 2,
       "poster": "",
-      "controls": true,
+      "controls": false,
       "loop": true,
       "autoplay": true,
       "mute": true,
@@ -1032,7 +1032,7 @@
       "caption": "four-step sequence: freeze, reposition, aim, chain reaction",
       "captionColour": 2,
       "poster": "",
-      "controls": true,
+      "controls": false,
       "loop": true,
       "autoplay": true,
       "mute": true,
@@ -1179,7 +1179,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "PolarProtocol/Shooter.mp4",
+      "file": "PolarProtocol/Shooters",
       "hoverOnly": false,
       "button": false,
       "link": {
@@ -1192,7 +1192,7 @@
       "caption": "Shooter",
       "captionColour": 2,
       "poster": "",
-      "controls": true,
+      "controls": false,
       "loop": true,
       "autoplay": true,
       "mute": true,
@@ -1212,7 +1212,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1276,
+        "offset": 1076,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1249,7 +1249,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1354,
+        "offset": 1154,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1287,7 +1287,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 758,
+        "offset": 491.4,
         "offsetEnd": 0,
         "unit": "px",
         "size": 475,
@@ -1302,7 +1302,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "PolarProtocol/Bouncer.mp4",
+      "file": "PolarProtocol/Bouncer",
       "hoverOnly": false,
       "button": false,
       "link": {
@@ -1315,7 +1315,7 @@
       "caption": "Bouncer",
       "captionColour": 2,
       "poster": "",
-      "controls": true,
+      "controls": false,
       "loop": true,
       "autoplay": true,
       "mute": true,
@@ -1335,7 +1335,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1276,
+        "offset": 1076,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1372,7 +1372,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1354,
+        "offset": 1154,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1410,7 +1410,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1595.6,
+        "offset": 1495.6,
         "offsetEnd": 0,
         "unit": "px",
         "size": 475,
@@ -1438,7 +1438,7 @@
       "caption": "King",
       "captionColour": 2,
       "poster": "",
-      "controls": true,
+      "controls": false,
       "loop": true,
       "autoplay": true,
       "mute": true,
@@ -1450,7 +1450,7 @@
       "parent": "section-polar-protocol-4",
       "h": {
         "anchor": "center",
-        "offset": -368,
+        "offset": 368,
         "offsetEnd": 0,
         "unit": "px",
         "size": 504,
@@ -1458,7 +1458,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 2485.9,
+        "offset": 1485.9,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1487,7 +1487,7 @@
       "parent": "section-polar-protocol-4",
       "h": {
         "anchor": "center",
-        "offset": -368,
+        "offset": 368,
         "offsetEnd": 0,
         "unit": "px",
         "size": 504,
@@ -1495,7 +1495,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 2574.7,
+        "offset": 1585.9,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1533,7 +1533,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1948,
+        "offset": 2024,
         "offsetEnd": 0,
         "unit": "px",
         "size": 475,
@@ -1561,7 +1561,7 @@
       "caption": "Queen",
       "captionColour": 2,
       "poster": "",
-      "controls": true,
+      "controls": false,
       "loop": true,
       "autoplay": true,
       "mute": true,
@@ -1573,7 +1573,7 @@
       "parent": "section-polar-protocol-4",
       "h": {
         "anchor": "center",
-        "offset": 368,
+        "offset": -368,
         "offsetEnd": 0,
         "unit": "px",
         "size": 504,
@@ -1581,7 +1581,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 2579,
+        "offset": 2024,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1618,7 +1618,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 2887.2,
+        "offset": 2587.2,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1633,7 +1633,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "**Queen - Area denial** A special enemy that launches projectiles which fall, after a delay, at randomly selected positions around the player. Their placement uses a Poisson distribution.\n\nThe Queen restricts available space and can force players to take particular routes through the arena. This also makes it harder to avoid other enemies, as the player has fewer options for repositioning.\n\n**Combining enemy pressures** The Shooter pressures from a distance, the Bouncer keeps the player moving, the King demands a committed response, and the Queen limits safe space. Together, they make players balance dodging and positioning with creating and using snowballs.",
+      "text": "**Queen - Area denial** \n\nA special enemy that launches projectiles which fall, after a delay, at randomly selected positions around the player. Their placement uses a Poisson distribution.\n\nThe Queen restricts available space and can force players to take particular routes through the arena. This also makes it harder to avoid other enemies, as the player has fewer options for repositioning.\n\n**Combining enemy pressures** The Shooter pressures from a distance, the Bouncer keeps the player moving, the King demands a committed response, and the Queen limits safe space. Together, they make players balance dodging and positioning with creating and using snowballs.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -3235,7 +3235,7 @@
       "name": "Enemies",
       "anchor": "top",
       "start": 0,
-      "height": 3397,
+      "height": 3197,
       "background": 3,
       "texture": {
         "file": "",
