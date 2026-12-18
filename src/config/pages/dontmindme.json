@@ -192,7 +192,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "DontMindMe/DNMAvatar.PNG",
+      "file": "DontMindMe/DMMAvatar.PNG",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -3042,7 +3042,7 @@
       },
       "v": {
         "anchor": "stretch",
-        "offset": 666,
+        "offset": 723,
         "offsetEnd": 352,
         "unit": "px",
         "size": 0,
@@ -3108,7 +3108,7 @@
       },
       "v": {
         "anchor": "stretch",
-        "offset": 666,
+        "offset": 723,
         "offsetEnd": 352,
         "unit": "px",
         "size": 0,
@@ -3430,7 +3430,7 @@
       "name": "09. Reflection",
       "anchor": "top",
       "start": 0,
-      "height": 1017,
+      "height": 1117,
       "background": 3,
       "texture": {
         "file": "",

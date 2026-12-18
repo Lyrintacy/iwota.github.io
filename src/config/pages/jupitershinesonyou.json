@@ -3650,7 +3650,7 @@
       "name": "Hero",
       "anchor": "top",
       "start": 0,
-      "height": 658,
+      "height": 666,
       "background": 2,
       "texture": {
         "file": "",
@@ -3914,7 +3914,7 @@
       "name": "09. Reflection",
       "anchor": "top",
       "start": 0,
-      "height": 1242,
+      "height": 1342,
       "background": 3,
       "texture": {
         "file": "",
@@ -3936,8 +3936,8 @@
       "id": "section-jupitershinesonyou-12",
       "kind": "content",
       "name": "Play",
-      "anchor": "top",
-      "start": 0,
+      "anchor": "bottom",
+      "start": 1,
       "height": 352,
       "background": 4,
       "texture": {
