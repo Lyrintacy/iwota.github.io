@@ -765,9 +765,9 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "The basic game loop of freezing and launching snowballs",
+      "caption": "",
       "captionColour": 2,
-      "captionPosition": "below"
+      "captionPosition": "above"
     },
     {
       "type": "text",
