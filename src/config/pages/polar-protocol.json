@@ -164,7 +164,7 @@
     },
     {
       "id": "panel-polar-protocol-0-4",
-      "type": "video",
+      "type": "image",
       "name": "Media placeholder",
       "parent": "section-polar-protocol-0",
       "h": {
@@ -192,8 +192,11 @@
         "on": false,
         "axis": "x"
       },
-      "file": "PolarProtocol/PPAvatar.mp4",
+      "file": "PolarProtocol/PPAvatar.PNG",
+      "alt": "",
+      "fit": "contain",
       "hoverOnly": false,
+      "thumbnail": "",
       "button": false,
       "link": {
         "kind": "none",
@@ -202,6 +205,23 @@
         "page": "",
         "newTab": false
       },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 2,
       "boxColour": 0,
       "boxNoise": false,
       "boxRotate": true,
@@ -209,17 +229,11 @@
       "boxPadding": 0,
       "boxFromAlpha": true,
       "boxOffsetX": 40,
-      "boxOffsetY": 40,
-      "poster": "",
-      "controls": true,
-      "loop": true,
-      "autoplay": true,
-      "mute": true,
-      "phoneOnly": false
+      "boxOffsetY": 40
     },
     {
       "id": "image-e9bu9",
-      "type": "video",
+      "type": "image",
       "name": "Snapshotholder",
       "parent": "section-polar-protocol-1",
       "h": {
@@ -247,8 +261,11 @@
         "on": false,
         "axis": "x"
       },
-      "file": "PolarProtocol/image-e9bu9.mp4",
+      "file": "",
+      "alt": "",
+      "fit": "contain",
       "hoverOnly": false,
+      "thumbnail": "",
       "button": false,
       "link": {
         "kind": "none",
@@ -257,17 +274,29 @@
         "page": "",
         "newTab": false
       },
+      "fx": {
+        "shake": true,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": true,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": true,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": true
+      },
       "caption": "",
       "captionPosition": "below",
       "captionColour": "",
       "captionSize": 14,
+      "emptyColour": 4,
       "radius": 100,
-      "poster": "",
-      "controls": true,
-      "loop": true,
-      "autoplay": true,
-      "mute": true,
-      "phoneOnly": false
+      "fullscreen": false
     },
     {
       "type": "text",
@@ -1688,7 +1717,7 @@
     },
     {
       "id": "panel-polar-protocol-5-3",
-      "type": "video",
+      "type": "image",
       "name": "Media placeholder",
       "parent": "section-polar-protocol-5",
       "h": {
@@ -1716,8 +1745,11 @@
         "on": false,
         "axis": "x"
       },
-      "file": "PolarProtocol/EarlyPolar Protocol Concept Art.mp4",
+      "file": "PolarProtocol/EarlyPolar Protocol Concept Art.png",
+      "alt": "",
+      "fit": "contain",
       "hoverOnly": false,
+      "thumbnail": "",
       "button": false,
       "link": {
         "kind": "none",
@@ -1726,23 +1758,34 @@
         "page": "",
         "newTab": false
       },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 2,
       "caption": "Early Concept Arts of Protagonist - Before",
       "captionColour": 2,
       "boxColour": 2,
       "boxDetail": 4,
       "boxFromAlpha": true,
       "boxRotate": true,
-      "boxNoise": true,
-      "poster": "",
-      "controls": true,
-      "loop": true,
-      "autoplay": true,
-      "mute": true,
-      "phoneOnly": false
+      "boxNoise": true
     },
     {
       "id": "image-lci0n",
-      "type": "video",
+      "type": "image",
       "name": "Media placeholder",
       "parent": "section-polar-protocol-5",
       "h": {
@@ -1770,8 +1813,11 @@
         "on": false,
         "axis": "x"
       },
-      "file": "PolarProtocol/PolarProtocol Before.mp4",
+      "file": "PolarProtocol/PolarProtocol Before.png",
+      "alt": "",
+      "fit": "contain",
       "hoverOnly": false,
+      "thumbnail": "",
       "button": false,
       "link": {
         "kind": "none",
@@ -1780,23 +1826,34 @@
         "page": "",
         "newTab": false
       },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 2,
       "caption": "Early model of Protagonist",
       "captionColour": 2,
       "boxColour": 2,
       "boxRotate": true,
       "boxNoise": true,
       "boxFromAlpha": true,
-      "boxDetail": 4,
-      "poster": "",
-      "controls": true,
-      "loop": true,
-      "autoplay": true,
-      "mute": true,
-      "phoneOnly": false
+      "boxDetail": 4
     },
     {
       "id": "image-2y8dr",
-      "type": "video",
+      "type": "image",
       "name": "Media placeholder",
       "parent": "section-polar-protocol-5",
       "h": {
@@ -1824,8 +1881,11 @@
         "on": false,
         "axis": "x"
       },
-      "file": "PolarProtocol/PolarProtocol After.mp4",
+      "file": "PolarProtocol/PolarProtocol After.png",
+      "alt": "",
+      "fit": "contain",
       "hoverOnly": false,
+      "thumbnail": "",
       "button": false,
       "link": {
         "kind": "none",
@@ -1834,6 +1894,23 @@
         "page": "",
         "newTab": false
       },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 2,
       "caption": "Final model",
       "captionColour": 2,
       "boxColour": 2,
@@ -1842,17 +1919,11 @@
       "boxNoise": true,
       "boxDetail": 4,
       "boxOffsetX": 10,
-      "boxOffsetY": 10,
-      "poster": "",
-      "controls": true,
-      "loop": true,
-      "autoplay": true,
-      "mute": true,
-      "phoneOnly": false
+      "boxOffsetY": 10
     },
     {
       "id": "image-nprl0",
-      "type": "video",
+      "type": "image",
       "name": "Media placeholder",
       "parent": "section-polar-protocol-5",
       "h": {
@@ -1880,8 +1951,11 @@
         "on": false,
         "axis": "x"
       },
-      "file": "PolarProtocol/Polar Protocol conceprtArt.mp4",
+      "file": "PolarProtocol/Polar Protocol conceprtArt.png",
+      "alt": "",
+      "fit": "contain",
       "hoverOnly": false,
+      "thumbnail": "",
       "button": false,
       "link": {
         "kind": "none",
@@ -1890,6 +1964,23 @@
         "page": "",
         "newTab": false
       },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 2,
       "caption": "Early Concept Arts of Protagonist - After",
       "captionColour": 2,
       "boxColour": 2,
@@ -1898,13 +1989,7 @@
       "boxFromAlpha": true,
       "boxNoise": true,
       "boxOffsetX": 0,
-      "boxOffsetY": -50,
-      "poster": "",
-      "controls": true,
-      "loop": true,
-      "autoplay": true,
-      "mute": true,
-      "phoneOnly": false
+      "boxOffsetY": -50
     },
     {
       "type": "text",
@@ -2389,7 +2474,7 @@
     },
     {
       "id": "image-rio6k",
-      "type": "video",
+      "type": "image",
       "name": "SideImageLeft",
       "parent": "",
       "h": {
@@ -2417,8 +2502,11 @@
         "on": false,
         "axis": "x"
       },
-      "file": "PolarProtocol/image-rio6k.mp4",
+      "file": "",
+      "alt": "",
+      "fit": "contain",
       "hoverOnly": false,
+      "thumbnail": "",
       "button": false,
       "link": {
         "kind": "none",
@@ -2427,20 +2515,32 @@
         "page": "",
         "newTab": false
       },
+      "fx": {
+        "shake": true,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": true,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": true,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": true
+      },
       "caption": "",
       "captionPosition": "below",
       "captionColour": "",
       "captionSize": 14,
-      "poster": "",
-      "controls": true,
-      "loop": true,
-      "autoplay": true,
-      "mute": true,
-      "phoneOnly": false
+      "emptyColour": 5,
+      "fullscreen": false
     },
     {
       "id": "image-icf1u",
-      "type": "video",
+      "type": "image",
       "name": "SideImageRight",
       "parent": "",
       "h": {
@@ -2468,8 +2568,11 @@
         "on": false,
         "axis": "x"
       },
-      "file": "PolarProtocol/image-icf1u.mp4",
+      "file": "",
+      "alt": "",
+      "fit": "contain",
       "hoverOnly": false,
+      "thumbnail": "",
       "button": false,
       "link": {
         "kind": "none",
@@ -2478,16 +2581,27 @@
         "page": "",
         "newTab": false
       },
+      "fx": {
+        "shake": true,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": true,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": true,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": true
+      },
       "caption": "",
       "captionPosition": "below",
       "captionColour": "",
       "captionSize": 14,
-      "poster": "",
-      "controls": true,
-      "loop": true,
-      "autoplay": true,
-      "mute": true,
-      "phoneOnly": false
+      "emptyColour": 5
     },
     {
       "id": "image-72djv",
@@ -2821,7 +2935,7 @@
     },
     {
       "id": "image-nw532",
-      "type": "video",
+      "type": "image",
       "name": "",
       "parent": "section-polar-protocol-9",
       "h": {
@@ -2849,8 +2963,11 @@
         "on": false,
         "axis": "x"
       },
-      "file": "Me/itchicon.mp4",
+      "file": "Me/itchicon.png",
+      "alt": "",
+      "fit": "contain",
       "hoverOnly": false,
+      "thumbnail": "",
       "button": false,
       "link": {
         "kind": "none",
@@ -2859,16 +2976,26 @@
         "page": "",
         "newTab": false
       },
+      "fx": {
+        "shake": true,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": true,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": true,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": true
+      },
       "caption": "",
       "captionPosition": "below",
       "captionColour": "",
-      "captionSize": 14,
-      "poster": "",
-      "controls": true,
-      "loop": true,
-      "autoplay": true,
-      "mute": true,
-      "phoneOnly": false
+      "captionSize": 14
     },
     {
       "id": "button-wjxu3",
@@ -2932,7 +3059,7 @@
     },
     {
       "id": "image-4stt9",
-      "type": "video",
+      "type": "image",
       "name": "",
       "parent": "section-polar-protocol-9",
       "h": {
@@ -2960,8 +3087,11 @@
         "on": false,
         "axis": "x"
       },
-      "file": "PolarProtocol/PollarProtocolThumbnail.mp4",
+      "file": "PolarProtocol/PollarProtocolThumbnail.png",
+      "alt": "",
+      "fit": "cover",
       "hoverOnly": false,
+      "thumbnail": "",
       "button": false,
       "link": {
         "kind": "none",
@@ -2969,6 +3099,22 @@
         "section": "",
         "page": "",
         "newTab": false
+      },
+      "fx": {
+        "shake": true,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": true,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": true,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": true
       },
       "caption": "",
       "captionPosition": "below",
@@ -2983,13 +3129,7 @@
       "background": false,
       "boxOffsetX": 500,
       "boxOffsetY": 500,
-      "boxFromAlpha": false,
-      "poster": "",
-      "controls": true,
-      "loop": true,
-      "autoplay": true,
-      "mute": true,
-      "phoneOnly": false
+      "boxFromAlpha": false
     }
   ],
   "sections": [
