@@ -2883,6 +2883,66 @@
       "captionSize": 14
     },
     {
+      "id": "button-wjxu3",
+      "type": "button",
+      "name": "ButtonFunctionOverlay",
+      "parent": "section-polar-protocol-9",
+      "h": {
+        "anchor": "stretch",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 300,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "stretch",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "alt": "",
+      "fit": "fill",
+      "link": {
+        "kind": "url",
+        "url": "https://futuregames.itch.io/thepolarprotocol",
+        "section": "",
+        "page": "",
+        "newTab": true
+      },
+      "fx": {
+        "shake": true,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": true,
+        "flashMs": 300,
+        "flashColour": 1,
+        "flashStrength": 95,
+        "shine": true,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": true,
+        "cards": []
+      },
+      "tileX": false,
+      "emptyColour": 0
+    },
+    {
       "id": "image-4stt9",
       "type": "image",
       "name": "",
@@ -2955,66 +3015,6 @@
       "boxOffsetX": 500,
       "boxOffsetY": 500,
       "boxFromAlpha": false
-    },
-    {
-      "id": "button-wjxu3",
-      "type": "button",
-      "name": "ButtonFunctionOverlay",
-      "parent": "section-polar-protocol-9",
-      "h": {
-        "anchor": "stretch",
-        "offset": 0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 300,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "stretch",
-        "offset": 0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "file": "",
-      "alt": "",
-      "fit": "fill",
-      "link": {
-        "kind": "url",
-        "url": "https://futuregames.itch.io/thepolarprotocol",
-        "section": "",
-        "page": "",
-        "newTab": true
-      },
-      "fx": {
-        "shake": true,
-        "shakeMs": 600,
-        "shakeAmount": 100,
-        "flash": true,
-        "flashMs": 300,
-        "flashColour": 1,
-        "flashStrength": 95,
-        "shine": true,
-        "shineDelayMs": 0,
-        "shineMs": 700,
-        "shineWidth": 70,
-        "shineColour": 4,
-        "shineSlant": 18,
-        "clickFlash": true,
-        "cards": []
-      },
-      "tileX": false,
-      "emptyColour": 0
     }
   ],
   "sections": [

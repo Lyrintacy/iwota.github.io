@@ -102,7 +102,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 460,
+        "offset": 408,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -139,7 +139,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 615,
+        "offset": 556,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -622,7 +622,7 @@
       "color": 2,
       "id": "text-dontmindme-1-10",
       "size": 20,
-      "text": "{box4-1:Contribution areas: Gameplay Design / **Systems Design** / UI/UX}"
+      "text": "{box4-1:My role: Gameplay Design / **Systems Design** / UI/UX}"
     },
     {
       "type": "text",
@@ -3042,7 +3042,7 @@
       },
       "v": {
         "anchor": "stretch",
-        "offset": 723,
+        "offset": 666,
         "offsetEnd": 352,
         "unit": "px",
         "size": 0,
@@ -3108,7 +3108,7 @@
       },
       "v": {
         "anchor": "stretch",
-        "offset": 723,
+        "offset": 666,
         "offsetEnd": 352,
         "unit": "px",
         "size": 0,
@@ -3166,7 +3166,7 @@
       "name": "Hero",
       "anchor": "top",
       "start": 0,
-      "height": 723,
+      "height": 666,
       "background": 2,
       "texture": {
         "file": "",
@@ -3430,7 +3430,7 @@
       "name": "09. Reflection",
       "anchor": "top",
       "start": 0,
-      "height": 1117,
+      "height": 1217,
       "background": 3,
       "texture": {
         "file": "",

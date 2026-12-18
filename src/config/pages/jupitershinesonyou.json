@@ -160,7 +160,7 @@
       "color": 1,
       "id": "text-jupitershinesonyou-0-3",
       "size": 25,
-      "text": "**Advanced Game Design Assignment**"
+      "text": "{box2-4:Advanced Game Design Assignment}"
     },
     {
       "id": "image-jupitershinesonyou-0-4",
@@ -3936,8 +3936,8 @@
       "id": "section-jupitershinesonyou-12",
       "kind": "content",
       "name": "Play",
-      "anchor": "bottom",
-      "start": 1,
+      "anchor": "top",
+      "start": 0,
       "height": 352,
       "background": 4,
       "texture": {
