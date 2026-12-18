@@ -2116,7 +2116,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 618.5,
+        "offset": 650,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2153,7 +2153,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 535.7,
+        "offset": 550,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2182,6 +2182,43 @@
       "parent": "section-polar-protocol-6",
       "h": {
         "anchor": "center",
+        "offset": 500,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 325.3333333333333,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 650,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": -1,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "text": "**Coordination**",
+      "font": "font-5",
+      "level": "h3",
+      "align": "left",
+      "color": 2,
+      "id": "text-juh2d",
+      "size": 25
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-polar-protocol-6",
+      "h": {
+        "anchor": "center",
         "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
@@ -2190,7 +2227,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 738,
+        "offset": 750,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2227,7 +2264,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 738,
+        "offset": 850,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2242,7 +2279,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "**Coordination** - Helped distribute and clarify programming tasks.\n- Worked with the Lead Artist to communicate the visual direction to the art team.\n- Updated the producers on progress, completed work and remaining needs.",
+      "text": "Helped distribute and clarify programming tasks.\n- Worked with the Lead Artist to communicate the visual direction to the art team.\n- Updated the producers on progress, completed work and remaining needs.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -3283,7 +3320,7 @@
       "name": "Contribution",
       "anchor": "top",
       "start": 0,
-      "height": 1160,
+      "height": 1260,
       "background": 3,
       "texture": {
         "file": "",
