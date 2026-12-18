@@ -3238,7 +3238,7 @@
       "color": "1",
       "id": "text-jupitershinesonyou-11-2",
       "size": 25,
-      "text": "While playtesting other student projects, I noticed that unrestricted movement can make boss attacks difficult to tune. If players can stand anywhere, attacks either need to cover the whole arena or risk being easy to avoid. The first approach can make patterns feel chaotic, while a more controlled space gives attacks clearer purpose and makes positioning part of the challenge.\n\nThe blind playtests also showed how much the experience depends on visual communication. Watching people unfamiliar with the game revealed what they could read, what they missed and which actions they assumed were possible. It reinforced that VFX and visual cues should be considered alongside the mechanics, not added only for presentation.\n\nFinally, the assignment showed me the value of vertical slicing. Working towards one clear goal, a complete boss encounter, gave the team a manageable scope. On a future project, I would establish that playable slice early and use it to validate the full experience before expanding it.\n\n**PLAY JUPITER SHINES ON YOU**\n\n[Fikou - Jupiter Shines On You on itch.io](https://fikou.itch.io/jupiter-shines-on-you)"
+      "text": "While playtesting other student projects, I noticed that unrestricted movement can make boss attacks difficult to tune. If players can stand anywhere, attacks either need to cover the whole arena or risk being easy to avoid. The first approach can make patterns feel chaotic, while a more controlled space gives attacks clearer purpose and makes positioning part of the challenge.\n\nThe blind playtests also showed how much the experience depends on visual communication. Watching people unfamiliar with the game revealed what they could read, what they missed and which actions they assumed were possible. It reinforced that VFX and visual cues should be considered alongside the mechanics, not added only for presentation.\n\nFinally, the assignment showed me the value of vertical slicing. Working towards one clear goal, a complete boss encounter, gave the team a manageable scope. On a future project, I would establish that playable slice early and use it to validate the full experience before expanding it.\n"
     },
     {
       "type": "text",
@@ -3746,7 +3746,7 @@
       "name": "02. Designing Projectile Readability",
       "anchor": "top",
       "start": 0,
-      "height": 2424,
+      "height": 2425,
       "background": 3,
       "texture": {
         "file": "",
