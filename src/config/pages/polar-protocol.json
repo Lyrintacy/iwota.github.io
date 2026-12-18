@@ -769,7 +769,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 40,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -806,7 +806,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 300,
+        "offset": 404,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -843,7 +843,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 350,
+        "offset": 504,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -881,7 +881,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 304,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -929,7 +929,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 959.2,
+        "offset": 859.2,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -966,7 +966,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1039.2,
+        "offset": 959.2,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1004,7 +1004,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1431.9,
+        "offset": 859.2,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -1052,7 +1052,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 2087.1,
+        "offset": 1587.1,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1402,10 +1402,10 @@
       "parent": "section-polar-protocol-4",
       "h": {
         "anchor": "center",
-        "offset": -400,
+        "offset": -485,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 475,
+        "size": 600,
         "sizeUnit": "px"
       },
       "v": {
@@ -1413,7 +1413,7 @@
         "offset": 1495.6,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 475,
+        "size": 600,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -1468,7 +1468,7 @@
         50,
         50
       ],
-      "rotate": 2,
+      "rotate": -2,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -1510,7 +1510,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "A large special enemy that looks towards the player's position before dashing. It can overshoot its target and create delayed damaging explosions. The dash can begin even when the player is outside its vision, so players need to stay aware of its position.",
+      "text": "A large special enemy that looks towards the player's position before dashing. It can overshoot its target and create delayed damaging explosions. The dash can begin even when the player is outside its vision, so players need to stay aware of its position.\n\nThe attack asks players to commit to an escape direction or use the walls to get outside its trajectory. The environment becomes part of the response, rather than simply a space to run through.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -1525,25 +1525,25 @@
       "parent": "section-polar-protocol-4",
       "h": {
         "anchor": "center",
-        "offset": 400,
+        "offset": 485,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 475,
+        "size": 600,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 2024,
+        "offset": 2224,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 475,
+        "size": 600,
         "sizeUnit": "px"
       },
       "pivot": [
         50,
         50
       ],
-      "rotate": -1,
+      "rotate": 1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -1581,7 +1581,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 2024,
+        "offset": 2224,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1591,13 +1591,13 @@
         50,
         50
       ],
-      "rotate": 0,
+      "rotate": 2,
       "shrink": {
         "on": false,
         "axis": "x"
       },
-      "text": "The attack asks players to commit to an escape direction or use the walls to get outside its trajectory. The environment becomes part of the response, rather than simply a space to run through.",
-      "font": "font",
+      "text": "Queen - Area denial",
+      "font": "font-5",
       "level": "p",
       "align": "left",
       "color": 2,
@@ -1610,15 +1610,15 @@
       "parent": "section-polar-protocol-4",
       "h": {
         "anchor": "center",
-        "offset": 0,
+        "offset": -368,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 1000,
+        "size": 504,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 2587.2,
+        "offset": 2324,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1633,7 +1633,7 @@
         "on": false,
         "axis": "x"
       },
-      "text": "**Queen - Area denial** \n\nA special enemy that launches projectiles which fall, after a delay, at randomly selected positions around the player. Their placement uses a Poisson distribution.\n\nThe Queen restricts available space and can force players to take particular routes through the arena. This also makes it harder to avoid other enemies, as the player has fewer options for repositioning.\n\n**Combining enemy pressures** The Shooter pressures from a distance, the Bouncer keeps the player moving, the King demands a committed response, and the Queen limits safe space. Together, they make players balance dodging and positioning with creating and using snowballs.",
+      "text": "A special enemy that launches projectiles which fall, after a delay, at randomly selected positions around the player. Their placement uses a Poisson distribution.\n\nThe Queen restricts available space and can force players to take particular routes through the arena. This also makes it harder to avoid other enemies, as the player has fewer options for repositioning.\n\n**Combining enemy pressures** The Shooter pressures from a distance, the Bouncer keeps the player moving, the King demands a committed response, and the Queen limits safe space. Together, they make players balance dodging and positioning with creating and using snowballs.",
       "font": "font",
       "level": "p",
       "align": "left",
@@ -3187,7 +3187,7 @@
       "name": "Overview",
       "anchor": "top",
       "start": 0,
-      "height": 751,
+      "height": 1,
       "background": 3,
       "texture": {
         "file": "",
@@ -3211,7 +3211,7 @@
       "name": "Mechanic",
       "anchor": "top",
       "start": 0,
-      "height": 2597,
+      "height": 2197,
       "background": 3,
       "texture": {
         "file": "",
@@ -3259,7 +3259,7 @@
       "name": "Theme",
       "anchor": "top",
       "start": 0,
-      "height": 1199,
+      "height": 1244,
       "background": 3,
       "texture": {
         "file": "",
