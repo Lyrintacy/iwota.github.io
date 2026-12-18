@@ -2519,8 +2519,8 @@
         "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 300,
-        "sizeUnit": "px"
+        "size": 10,
+        "sizeUnit": "%"
       },
       "v": {
         "anchor": "stretch",
@@ -2537,7 +2537,7 @@
       "rotate": 0,
       "shrink": {
         "on": false,
-        "axis": "x"
+        "axis": "y"
       },
       "file": "",
       "alt": "",
@@ -2573,7 +2573,8 @@
       "captionColour": "",
       "captionSize": 14,
       "emptyColour": 5,
-      "fullscreen": false
+      "fullscreen": false,
+      "background": true
     },
     {
       "id": "image-icf1u",
@@ -2585,8 +2586,8 @@
         "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 300,
-        "sizeUnit": "px"
+        "size": 10,
+        "sizeUnit": "%"
       },
       "v": {
         "anchor": "stretch",
@@ -2603,7 +2604,7 @@
       "rotate": 0,
       "shrink": {
         "on": false,
-        "axis": "x"
+        "axis": "both"
       },
       "file": "",
       "alt": "",
@@ -2638,7 +2639,8 @@
       "captionPosition": "below",
       "captionColour": "",
       "captionSize": 14,
-      "emptyColour": 5
+      "emptyColour": 5,
+      "background": true
     },
     {
       "id": "image-72djv",
