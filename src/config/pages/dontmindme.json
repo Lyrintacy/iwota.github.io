@@ -3000,15 +3000,16 @@
       "captionColour": "",
       "captionSize": 14,
       "radius": 30,
-      "boxColour": 3,
+      "boxColour": 5,
       "boxRotate": true,
-      "boxNoise": true,
+      "boxNoise": false,
       "boxDetail": 10,
       "boxPadding": 10,
-      "boxOffsetX": 500,
-      "boxOffsetY": 500,
+      "boxOffsetX": 0,
+      "boxOffsetY": 5,
       "boxFromAlpha": false,
-      "fullscreen": true
+      "fullscreen": true,
+      "boxGrow": 20
     },
     {
       "id": "image-dontmindme-12-5",

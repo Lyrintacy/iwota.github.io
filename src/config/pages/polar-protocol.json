@@ -3144,12 +3144,12 @@
       "boxColour": 5,
       "boxRotate": true,
       "boxNoise": false,
-      "boxDetail": 8,
+      "boxDetail": 10,
       "boxPadding": 10,
       "background": false,
       "boxOffsetX": 0,
-      "boxOffsetY": 0,
-      "boxFromAlpha": true,
+      "boxOffsetY": 5,
+      "boxFromAlpha": false,
       "boxGrow": 20
     },
     {
