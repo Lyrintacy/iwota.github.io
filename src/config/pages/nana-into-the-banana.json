@@ -741,7 +741,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "NanaIntoBanana/image-nana-into-the-banana-2-3.mp4",
+      "file": "NanaIntoBanana/MONAGE LAST",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -779,7 +779,10 @@
       "boxRotate": true,
       "boxWiggle": true,
       "boxGrow": 10,
-      "boxNoise": false
+      "boxNoise": false,
+      "loop": true,
+      "autoplay": true,
+      "mute": true
     },
     {
       "type": "text",
@@ -922,7 +925,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "nana",
+      "file": "NanaIntoBanana/GettingRadioEarly",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -952,14 +955,17 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "From physical transformation to changing player capabilities",
+      "caption": "Player fighting for Radio in early game",
       "captionColour": 5,
       "fullscreen": true,
       "boxColour": 4,
       "boxRotate": true,
       "boxWiggle": true,
       "boxGrow": 10,
-      "boxNoise": false
+      "boxNoise": false,
+      "loop": true,
+      "autoplay": true,
+      "mute": true
     },
     {
       "type": "text",
@@ -1028,7 +1034,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "NanaIntoBanana/image-nana-into-the-banana-3-7.mp4",
+      "file": "NanaIntoBanana/GettingRadioLate",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -1058,14 +1064,17 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Making evolution an objective rather than an automatic reward",
+      "caption": "Player fighting for Radio in late game",
       "captionColour": 5,
       "fullscreen": true,
       "boxColour": 4,
       "boxRotate": true,
       "boxWiggle": true,
       "boxGrow": 10,
-      "boxNoise": false
+      "boxNoise": false,
+      "loop": true,
+      "autoplay": true,
+      "mute": true
     },
     {
       "id": "image-nana-into-the-banana-3-8",
@@ -1260,10 +1269,10 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 409.4,
+        "offset": 509.4,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 600,
+        "size": 450,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -1275,7 +1284,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "NanaIntoBanana/image-nana-into-the-banana-4-4.mp4",
+      "file": "NanaIntoBanana/ScatterBombs",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -1305,14 +1314,90 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Finding a balance between passive offence and active movement",
+      "caption": "Scatter Bomb Upgrade",
       "captionColour": 5,
       "fullscreen": true,
       "boxColour": 4,
       "boxRotate": true,
       "boxWiggle": true,
       "boxGrow": 10,
-      "boxNoise": false
+      "boxNoise": false,
+      "controls": false,
+      "loop": true,
+      "autoplay": true,
+      "mute": true
+    },
+    {
+      "id": "video-h2kyd",
+      "type": "video",
+      "name": "Video placeholder",
+      "parent": "section-nana-into-the-banana-4",
+      "h": {
+        "anchor": "center",
+        "offset": 485,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 600,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 1009.4,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 450,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 1,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "NanaIntoBanana/Tornado",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 2,
+      "caption": "Banana Tornado Upgrade",
+      "captionColour": 5,
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false,
+      "loop": true,
+      "autoplay": true,
+      "mute": true
     },
     {
       "id": "image-nana-into-the-banana-4-5",
@@ -1743,7 +1828,7 @@
       "parent": "section-nana-into-the-banana-7",
       "h": {
         "anchor": "center",
-        "offset": -357,
+        "offset": -357.33333333333337,
         "offsetEnd": 0,
         "unit": "px",
         "size": 325,
@@ -1761,7 +1846,7 @@
         50,
         50
       ],
-      "rotate": -1,
+      "rotate": 1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -1780,6 +1865,43 @@
       "parent": "section-nana-into-the-banana-7",
       "h": {
         "anchor": "center",
+        "offset": 500,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 325,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 612.5,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 1,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "font": "font-5",
+      "level": "h3",
+      "align": "left",
+      "color": "5",
+      "id": "text-j9xwk",
+      "size": 25,
+      "text": "**Team Collaboration** "
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-nana-into-the-banana-7",
+      "h": {
+        "anchor": "center",
         "offset": -500,
         "offsetEnd": 0,
         "unit": "px",
@@ -1788,7 +1910,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 641,
+        "offset": 612.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1825,7 +1947,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 528.2,
+        "offset": 512.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1835,7 +1957,7 @@
         50,
         50
       ],
-      "rotate": -1,
+      "rotate": 1,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -1862,7 +1984,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 669.5,
+        "offset": 712.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1899,7 +2021,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 669.5,
+        "offset": 812.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1920,7 +2042,7 @@
       "color": "5",
       "id": "text-nana-into-the-banana-7-8",
       "size": 25,
-      "text": "**Team Collaboration** - Discussed and refined design ideas with the other designers.\n- Worked with programmers on bugs, fixes and implementation details.\n- Collaborated with artists to keep the visual direction consistent with the in-game result.\n- Reviewed progress and priorities through individual discussions and daily stand-ups."
+      "text": "Discussed and refined design ideas with the other designers.\n- Worked with programmers on bugs, fixes and implementation details.\n- Collaborated with artists to keep the visual direction consistent with the in-game result.\n- Reviewed progress and priorities through individual discussions and daily stand-ups."
     },
     {
       "id": "image-nana-into-the-banana-7-9",
@@ -2342,15 +2464,16 @@
       "captionColour": "",
       "captionSize": 14,
       "radius": 30,
-      "boxColour": 3,
+      "boxColour": 5,
       "boxRotate": true,
-      "boxNoise": true,
+      "boxNoise": false,
       "boxDetail": 10,
       "boxPadding": 10,
-      "boxOffsetX": 500,
-      "boxOffsetY": 500,
+      "boxOffsetX": 0,
+      "boxOffsetY": 5,
       "boxFromAlpha": false,
-      "fullscreen": true
+      "fullscreen": true,
+      "boxGrow": 20
     },
     {
       "id": "image-nana-into-the-banana-10-5",
@@ -2487,8 +2610,8 @@
         "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 300,
-        "sizeUnit": "px"
+        "size": 15,
+        "sizeUnit": "%"
       },
       "v": {
         "anchor": "stretch",
@@ -2554,8 +2677,8 @@
         "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 300,
-        "sizeUnit": "px"
+        "size": 15,
+        "sizeUnit": "%"
       },
       "v": {
         "anchor": "stretch",
@@ -2610,6 +2733,283 @@
       "emptyColour": 5,
       "fullscreen": false,
       "background": true
+    },
+    {
+      "id": "image-d3fmn",
+      "type": "image",
+      "name": "",
+      "parent": "section-nana-into-the-banana-8",
+      "h": {
+        "anchor": "center",
+        "offset": -400,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 475,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 900,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 2,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "NanaIntoBanana/Screenshot 2026-12-17 192617.png",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": true,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": true,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": true,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": true
+      },
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "boxColour": 4,
+      "boxGrow": 10,
+      "boxFromAlpha": true,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "fullscreen": true
+    },
+    {
+      "id": "image-31586",
+      "type": "image",
+      "name": "",
+      "parent": "section-nana-into-the-banana-8",
+      "h": {
+        "anchor": "center",
+        "offset": 400,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 550,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 950,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "NanaIntoBanana/Screenshot 2026-12-17 192422.png",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": true,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": true,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": true,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": true
+      },
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "boxColour": 4,
+      "boxGrow": 10,
+      "boxFromAlpha": true,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxNoise": false,
+      "fullscreen": true
+    },
+    {
+      "id": "image-9mvlp",
+      "type": "image",
+      "name": "",
+      "parent": "section-nana-into-the-banana-3",
+      "h": {
+        "anchor": "center",
+        "offset": -200,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 1000,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 1700,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 4,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "NanaIntoBanana/EvolutionAndMovmentGuide.PNG",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": true,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": true,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": true,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": true
+      },
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "boxColour": 4,
+      "boxGrow": 10,
+      "boxFromAlpha": true,
+      "boxRotate": true,
+      "fullscreen": true
+    },
+    {
+      "id": "image-6yzwk",
+      "type": "image",
+      "name": "Divider",
+      "parent": "",
+      "h": {
+        "anchor": "center",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 340,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "end",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 10,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": true,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": true,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": true,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": true
+      },
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "emptyColour": 4,
+      "radius": 1000,
+      "fullscreen": false
     }
   ],
   "sections": [
@@ -2691,7 +3091,7 @@
       "name": "01. Making Evolution a Gameplay Mechanic",
       "anchor": "top",
       "start": 0,
-      "height": 2124,
+      "height": 2224,
       "background": 3,
       "texture": {
         "file": "",
@@ -2787,7 +3187,7 @@
       "name": "05. My Contribution",
       "anchor": "top",
       "start": 0,
-      "height": 1264,
+      "height": 1564,
       "background": 3,
       "texture": {
         "file": "",
@@ -2811,7 +3211,7 @@
       "name": "06. Collaboration and Production",
       "anchor": "top",
       "start": 0,
-      "height": 851,
+      "height": 1451,
       "background": 3,
       "texture": {
         "file": "",

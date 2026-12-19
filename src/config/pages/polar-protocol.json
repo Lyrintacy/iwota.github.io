@@ -2554,7 +2554,7 @@
         "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 10,
+        "size": 15,
         "sizeUnit": "%"
       },
       "v": {
@@ -2621,7 +2621,7 @@
         "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 10,
+        "size": 15,
         "sizeUnit": "%"
       },
       "v": {
