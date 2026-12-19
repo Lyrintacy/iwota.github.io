@@ -2675,7 +2675,8 @@
       "captionColour": "",
       "captionSize": 14,
       "emptyColour": 5,
-      "background": true
+      "background": true,
+      "fullscreen": false
     },
     {
       "id": "image-72djv",
@@ -2741,7 +2742,8 @@
       "captionColour": "",
       "captionSize": 14,
       "emptyColour": 4,
-      "radius": 1000
+      "radius": 1000,
+      "fullscreen": false
     },
     {
       "id": "image-7ly9x",
@@ -2807,7 +2809,8 @@
       "captionColour": "",
       "captionSize": 14,
       "emptyColour": 4,
-      "radius": 1000
+      "radius": 1000,
+      "fullscreen": false
     },
     {
       "id": "image-xs7ka",
@@ -2873,7 +2876,8 @@
       "captionColour": "",
       "captionSize": 14,
       "emptyColour": 4,
-      "radius": 1000
+      "radius": 1000,
+      "fullscreen": false
     },
     {
       "id": "image-c4mqk",
@@ -2939,7 +2943,8 @@
       "captionColour": "",
       "captionSize": 14,
       "emptyColour": 4,
-      "radius": 1000
+      "radius": 1000,
+      "fullscreen": false
     },
     {
       "id": "image-vpcdy",
@@ -3005,7 +3010,8 @@
       "captionColour": "",
       "captionSize": 14,
       "emptyColour": 4,
-      "radius": 1000
+      "radius": 1000,
+      "fullscreen": false
     },
     {
       "id": "image-nw532",

@@ -1130,12 +1130,7 @@
       "captionSize": 14,
       "emptyColour": 4,
       "radius": 1000,
-      "fullscreen": true,
-      "boxColour": 4,
-      "boxRotate": true,
-      "boxWiggle": true,
-      "boxGrow": 10,
-      "boxNoise": false
+      "fullscreen": false
     },
     {
       "type": "text",
@@ -1449,12 +1444,7 @@
       "captionSize": 14,
       "emptyColour": 4,
       "radius": 1000,
-      "fullscreen": true,
-      "boxColour": 4,
-      "boxRotate": true,
-      "boxWiggle": true,
-      "boxGrow": 10,
-      "boxNoise": false
+      "fullscreen": false
     },
     {
       "type": "text",
@@ -2167,12 +2157,7 @@
       "captionSize": 14,
       "emptyColour": 4,
       "radius": 1000,
-      "fullscreen": true,
-      "boxColour": 4,
-      "boxRotate": true,
-      "boxWiggle": true,
-      "boxGrow": 10,
-      "boxNoise": false
+      "fullscreen": false
     },
     {
       "type": "text",
@@ -2313,12 +2298,7 @@
       "captionSize": 14,
       "emptyColour": 4,
       "radius": 1000,
-      "fullscreen": true,
-      "boxColour": 4,
-      "boxRotate": true,
-      "boxWiggle": true,
-      "boxGrow": 10,
-      "boxNoise": false
+      "fullscreen": false
     },
     {
       "type": "text",
@@ -2527,12 +2507,7 @@
       "captionSize": 14,
       "emptyColour": 4,
       "radius": 1000,
-      "fullscreen": true,
-      "boxColour": 4,
-      "boxRotate": true,
-      "boxWiggle": true,
-      "boxGrow": 10,
-      "boxNoise": false
+      "fullscreen": false
     },
     {
       "type": "text",
@@ -2741,12 +2716,7 @@
       "captionSize": 14,
       "emptyColour": 4,
       "radius": 1000,
-      "fullscreen": true,
-      "boxColour": 4,
-      "boxRotate": true,
-      "boxWiggle": true,
-      "boxGrow": 10,
-      "boxNoise": false
+      "fullscreen": false
     },
     {
       "type": "text",
@@ -2955,12 +2925,7 @@
       "captionSize": 14,
       "emptyColour": 4,
       "radius": 1000,
-      "fullscreen": true,
-      "boxColour": 4,
-      "boxRotate": true,
-      "boxWiggle": true,
-      "boxGrow": 10,
-      "boxNoise": false
+      "fullscreen": false
     },
     {
       "type": "text",
@@ -3286,12 +3251,7 @@
       "captionSize": 14,
       "emptyColour": 4,
       "radius": 1000,
-      "fullscreen": true,
-      "boxColour": 4,
-      "boxRotate": true,
-      "boxWiggle": true,
-      "boxGrow": 10,
-      "boxNoise": false
+      "fullscreen": false
     },
     {
       "type": "text",
@@ -3704,7 +3664,8 @@
       "captionColour": "",
       "captionSize": 14,
       "emptyColour": 5,
-      "fullscreen": true
+      "fullscreen": false,
+      "background": true
     },
     {
       "id": "image-icf1u",
@@ -3770,7 +3731,8 @@
       "captionColour": "",
       "captionSize": 14,
       "emptyColour": 5,
-      "fullscreen": true
+      "fullscreen": false,
+      "background": true
     }
   ],
   "sections": [
