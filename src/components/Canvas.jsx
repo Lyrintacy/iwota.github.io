@@ -3,7 +3,7 @@ import { BUILTIN_TEXT_STYLES, bandTop, contentLayout, cornerRadius, sectionTop, 
 import { useMedia } from "../lib/media.js";
 import { createPortal } from "react-dom";
 import { NavContext, pageHref } from "../lib/nav.js";
-import { boxCss, hashString, jitterPoints, roughCss, roughPoints } from "../lib/boxes.js";
+import { boxCss, boxMotionCss, hashString, jitterPoints, squarePoints } from "../lib/boxes.js";
 import { alphaOutline, resampleHull } from "../lib/alphaHull.js";
 
 // Height / width of a picture (1 until it loads). A texture needs it for its tile's height.
@@ -335,38 +335,47 @@ function RoughBox({ item, children }) {
   const detail = Math.min(40, Math.max(4, Math.round(Number(item.boxDetail) || 8)));
   const seed = hashString(item.id);
   const name = `rough-${item.id.replace(/[^a-zA-Z0-9]/g, "")}`;
-  const fromAlpha = !!item.boxFromAlpha;
+  // Transparency needs a picture: videos keep the square outline.
+  const fromAlpha = !!item.boxFromAlpha && item.type !== "video";
   const hull = useAlphaOutline(fromAlpha ? mediaUrl(item) : "", detail);
-  let pts = fromAlpha ? hull : roughPoints(detail, seed, !!item.boxNoise);
-  if (fromAlpha && pts && item.boxNoise) pts = jitterPoints(pts, seed);
-  // Signed offsets per axis: positive pushes the outline out from the picture, negative pulls it in.
-  const ox = item.boxOffsetX ?? item.boxPadding ?? 0;
-  const oy = item.boxOffsetY ?? item.boxPadding ?? 0;
-  const PX = `calc(${Number(ox) || 0} * var(--u, 1px))`;
-  const PY = `calc(${Number(oy) || 0} * var(--u, 1px))`;
-  // A point at (x, y) % of the picture sits at P + (100% - 2P) * x in the scaled shape.
-  const toCss = (x, y) =>
-    `calc(${PX} + (100% - 2 * ${PX}) * ${(x / 100).toFixed(4)}) calc(${PY} + (100% - 2 * ${PY}) * ${(y / 100).toFixed(4)})`;
-  const clip = pts ? `polygon(${pts.map(([x, y]) => toCss(x, y)).join(", ")})` : undefined;
+  let pts = fromAlpha && hull ? hull : squarePoints(detail, seed, !!item.boxNoise);
+  if (fromAlpha && hull && item.boxNoise) pts = jitterPoints(pts, seed);
+  // Outline offset pushes every point out from the picture (px); the horizontal and vertical
+  // offsets add to it per axis. Negative values pull the outline in.
+  const grow = Number(item.boxGrow) || 0;
+  const ox = grow + (Number(item.boxOffsetX ?? item.boxPadding ?? 0) || 0);
+  const oy = grow + (Number(item.boxOffsetY ?? item.boxPadding ?? 0) || 0);
+  const PX = `calc(${ox} * var(--u, 1px))`;
+  const PY = `calc(${oy} * var(--u, 1px))`;
+  // A point at (x, y) % of the picture sits at P + (100% - 2P) * x, shifted by (dx, dy) px.
+  const toCss = (x, y, dx = 0, dy = 0) => {
+    const jx = dx ? ` + ${dx.toFixed(2)} * var(--u, 1px)` : "";
+    const jy = dy ? ` + ${dy.toFixed(2)} * var(--u, 1px)` : "";
+    return `calc(${PX} + (100% - 2 * ${PX}) * ${(x / 100).toFixed(4)}${jx}) calc(${PY} + (100% - 2 * ${PY}) * ${(y / 100).toFixed(4)}${jy})`;
+  };
+  // Rotate and wiggle are separate. Boxes saved before wiggle existed used rotate for both.
+  const rotate = !!item.boxRotate;
+  const wiggle = item.boxWiggle ?? !!item.boxRotate;
+  const maxMove = Number(item.boxMaxMove ?? 4);
+  const moving = rotate || wiggle;
+  const clip = `polygon(${pts.map(([x, y]) => toCss(x, y)).join(", ")})`;
   return (
     <>
-      {pts && item.boxRotate && <style>{roughCss(name, seed, pts, toCss)}</style>}
-      {pts && (
-        <div
-          className={item.boxRotate ? name : undefined}
-          style={{
-            position: "absolute",
-            top: `calc(-1 * ${PY})`,
-            bottom: `calc(-1 * ${PY})`,
-            left: `calc(-1 * ${PX})`,
-            right: `calc(-1 * ${PX})`,
-            zIndex: -1,
-            background: `var(--color-${Number(item.boxColour)})`,
-            clipPath: clip,
-            pointerEvents: "none",
-          }}
-        />
-      )}
+      {moving && <style>{boxMotionCss(name, seed, pts, { rotate, wiggle, maxMove, pointCss: toCss })}</style>}
+      <div
+        className={moving ? name : undefined}
+        style={{
+          position: "absolute",
+          top: `calc(-1 * ${PY})`,
+          bottom: `calc(-1 * ${PY})`,
+          left: `calc(-1 * ${PX})`,
+          right: `calc(-1 * ${PX})`,
+          zIndex: -1,
+          background: `var(--color-${Number(item.boxColour)})`,
+          clipPath: clip,
+          pointerEvents: "none",
+        }}
+      />
       {children}
     </>
   );

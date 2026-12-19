@@ -2717,7 +2717,7 @@ export function Editor({
                     options={[["0", "No box"], ...paletteOptions(site)]}
                     onChange={(n) => patch({ boxColour: Number(n) })}
                   />
-                  {Number(itemView.boxColour) > 0 && (item.type === "image" || item.type === "gif") && (
+                  {Number(itemView.boxColour) > 0 && (item.type === "image" || item.type === "gif" || item.type === "video") && (
                     <>
                       <NumberField
                         label="Level of detail (points around the outline)"
@@ -2725,29 +2725,46 @@ export function Editor({
                         onChange={(boxDetail) => patch({ boxDetail: Math.min(40, Math.max(4, Math.round(boxDetail))) })}
                       />
                       <NumberField
-                        label="Width offset (px: + bigger than the picture, - smaller)"
+                        label="Outline offset (px: how far the points sit from the picture, - pulls in)"
+                        value={itemView.boxGrow ?? 0}
+                        onChange={(boxGrow) => patch({ boxGrow })}
+                      />
+                      <NumberField
+                        label="Horizontal offset (px, added to the outline offset)"
                         value={itemView.boxOffsetX ?? itemView.boxPadding ?? 0}
                         onChange={(boxOffsetX) => patch({ boxOffsetX })}
                       />
                       <NumberField
-                        label="Height offset (px: + taller than the picture, - shorter)"
+                        label="Vertical offset (px, added to the outline offset)"
                         value={itemView.boxOffsetY ?? itemView.boxPadding ?? 0}
                         onChange={(boxOffsetY) => patch({ boxOffsetY })}
                       />
+                      {item.type !== "video" && (
+                        <Check
+                          label="Outline from transparency (points around the opaque pixels)"
+                          checked={!!itemView.boxFromAlpha}
+                          onChange={(boxFromAlpha) => patch({ boxFromAlpha })}
+                        />
+                      )}
                       <Check
-                        label="Outline from transparency (convex hull of a transparent PNG)"
-                        checked={!!itemView.boxFromAlpha}
-                        onChange={(boxFromAlpha) => patch({ boxFromAlpha })}
-                      />
-                      <Check
-                        label="Outline rotates and wiggles (like the text boxes)"
+                        label="Rotate the outline"
                         checked={!!itemView.boxRotate}
                         onChange={(boxRotate) => patch({ boxRotate })}
                       />
                       <Check
-                        label="Point noise: each point moves on its own (like the text boxes)"
+                        label="Wiggle the outline (its points move)"
+                        checked={itemView.boxWiggle ?? !!itemView.boxRotate}
+                        onChange={(boxWiggle) => patch({ boxWiggle })}
+                      />
+                      <Check
+                        label="Point noise: each point sits a little off its place"
                         checked={!!itemView.boxNoise}
                         onChange={(boxNoise) => patch({ boxNoise })}
+                      />
+                      <NumberField
+                        label="Max movement (px from its place; rotation uses the same number in degrees)"
+                        value={itemView.boxMaxMove ?? 4}
+                        onChange={(boxMaxMove) => patch({ boxMaxMove: Math.max(0, boxMaxMove) })}
                       />
                     </>
                   )}

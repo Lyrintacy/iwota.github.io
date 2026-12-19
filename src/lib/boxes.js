@@ -71,60 +71,71 @@ export function boxCss(name, seed) {
 }
 
 /**
- * The rough outline behind a picture: points around the box (in % of the box), joined in
- * order. `n` is the level of detail. The four corners are always points. With `noise`, each
- * point moves on its own (seeded), like the text boxes' uneven edges.
+ * The default outline: a square with a few points. The four corners are always points; the
+ * other points (n - 4) are spread along the sides. With `noise`, each point moves on its own
+ * (seeded), like the text boxes' uneven edges. Coordinates are % of the picture's box.
  */
-export function roughPoints(n = 8, seed = 1, noise = false) {
+export function squarePoints(n = 8, seed = 1, noise = false) {
   const r = rng(seed);
   const want = Math.max(4, Math.round(Number(n) || 8));
-  const angles = new Set([45, 135, 225, 315]);
-  for (let k = 0; k < want; k++) angles.add(Math.round((k * 360) / want) % 360);
-  const pts = [...angles].sort((a, b) => a - b).map((deg) => {
-    const rad = (deg * Math.PI) / 180;
-    const dx = Math.cos(rad);
-    const dy = Math.sin(rad);
-    // Where the ray from the centre meets the box's edge.
-    const t = Math.min(Math.abs(dx) > 1e-9 ? 50 / Math.abs(dx) : Infinity, Math.abs(dy) > 1e-9 ? 50 / Math.abs(dy) : Infinity);
-    let x = 50 + dx * t;
-    let y = 50 + dy * t;
+  const extra = want - 4;
+  const C = [[0, 0], [100, 0], [100, 100], [0, 100]];
+  const pts = [];
+  for (let s = 0; s < 4; s++) {
+    const [ax, ay] = C[s];
+    const [bx, by] = C[(s + 1) % 4];
+    pts.push([ax, ay]);
+    const k = Math.floor(extra / 4) + (s < extra % 4 ? 1 : 0);
+    for (let j = 1; j <= k; j++) {
+      const t = j / (k + 1);
+      pts.push([ax + (bx - ax) * t, ay + (by - ay) * t]);
+    }
+  }
+  const out = pts.map(([x, y]) => {
     if (noise) {
       x += (r() * 2 - 1) * 4;
       y += (r() * 2 - 1) * 4;
     }
     return [Math.min(100, Math.max(0, x)), Math.min(100, Math.max(0, y))];
   });
-  return pts.map(([x, y]) => [Math.round(x * 10) / 10, Math.round(y * 10) / 10]);
+  return out.map(([x, y]) => [Math.round(x * 10) / 10, Math.round(y * 10) / 10]);
 }
 
 /**
- * Keyframes that wiggle the rough outline: it turns a little and shifts, and its points
- * move (the same number of points in every frame, so the shape animates smoothly).
+ * Motion for the outline. `rotate` turns it back and forth by up to `maxMove` degrees.
+ * `wiggle` moves each point by up to `maxMove` px from where it sits. `pointCss(x, y, dx, dy)`
+ * gives the CSS for a point at (x, y) % of the picture, shifted by dx, dy px.
  */
-export function roughCss(name, seed, pts, toCss = (x, y) => `${x.toFixed(1)}% ${y.toFixed(1)}%`) {
+export function boxMotionCss(name, seed, pts, { rotate = false, wiggle = false, maxMove = 4, pointCss }) {
   const r = rng(seed ^ 0x9e3779b9);
   const period = Math.round(PERIOD_MS[0] + r() * (PERIOD_MS[1] - PERIOD_MS[0]));
+  const m = Math.max(0, Number(maxMove) || 0);
   const frames = 4;
   const moves = [];
   const shapes = [];
   for (let f = 0; f <= frames; f++) {
-    const at = (f / frames) * 100;
-    const rot = (r() * 2 - 1) * 2;
-    const dx = (r() * 2 - 1) * 1.5;
-    const dy = (r() * 2 - 1) * 1.5;
-    moves.push(`${at.toFixed(1)}% { transform: translate(${dx.toFixed(2)}%, ${dy.toFixed(2)}%) rotate(${rot.toFixed(2)}deg); }`);
-    const frame = pts.map(([x, y]) => {
-      const jx = Math.min(100, Math.max(0, x + (r() * 2 - 1) * 2.5));
-      const jy = Math.min(100, Math.max(0, y + (r() * 2 - 1) * 2.5));
-      return toCss(jx, jy);
-    });
-    shapes.push(`${at.toFixed(1)}% { clip-path: polygon(${frame.join(", ")}); }`);
+    const at = ((f / frames) * 100).toFixed(1);
+    if (rotate) {
+      const a = (r() * 2 - 1) * m;
+      moves.push(`${at}% { transform: rotate(${a.toFixed(2)}deg); }`);
+    }
+    if (wiggle) {
+      const frame = pts.map(([x, y]) => pointCss(x, y, (r() * 2 - 1) * m, (r() * 2 - 1) * m));
+      shapes.push(`${at}% { clip-path: polygon(${frame.join(", ")}); }`);
+    }
   }
-  return [
-    `@keyframes ${name}-move { ${moves.join(" ")} }`,
-    `@keyframes ${name}-shape { ${shapes.join(" ")} }`,
-    `.${name} { animation: ${name}-move ${period}ms ease-in-out infinite alternate, ${name}-shape ${period}ms ease-in-out infinite alternate; }`,
-  ].join("\n");
+  const out = [];
+  const anims = [];
+  if (rotate) {
+    out.push(`@keyframes ${name}-move { ${moves.join(" ")} }`);
+    anims.push(`${name}-move ${period}ms ease-in-out infinite alternate`);
+  }
+  if (wiggle) {
+    out.push(`@keyframes ${name}-shape { ${shapes.join(" ")} }`);
+    anims.push(`${name}-shape ${period}ms ease-in-out infinite alternate`);
+  }
+  if (anims.length) out.push(`.${name} { animation: ${anims.join(", ")}; }`);
+  return out.join("\n");
 }
 
 /** Jitter each point on its own (seeded), as the point noise of the text boxes does. */
