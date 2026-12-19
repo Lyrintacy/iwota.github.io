@@ -894,8 +894,8 @@
     },
     {
       "id": "image-nana-into-the-banana-3-4",
-      "type": "image",
-      "name": "Media placeholder",
+      "type": "video",
+      "name": "Video placeholder",
       "parent": "section-nana-into-the-banana-3",
       "h": {
         "anchor": "center",
@@ -1000,8 +1000,8 @@
     },
     {
       "id": "image-nana-into-the-banana-3-7",
-      "type": "image",
-      "name": "Media placeholder",
+      "type": "video",
+      "name": "Video placeholder",
       "parent": "section-nana-into-the-banana-3",
       "h": {
         "anchor": "center",
@@ -1028,7 +1028,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "",
+      "file": "NanaIntoBanana/image-nana-into-the-banana-3-7.mp4",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -1247,8 +1247,8 @@
     },
     {
       "id": "image-nana-into-the-banana-4-4",
-      "type": "image",
-      "name": "Media placeholder",
+      "type": "video",
+      "name": "Video placeholder",
       "parent": "section-nana-into-the-banana-4",
       "h": {
         "anchor": "center",
@@ -1275,7 +1275,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "",
+      "file": "NanaIntoBanana/image-nana-into-the-banana-4-4.mp4",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,

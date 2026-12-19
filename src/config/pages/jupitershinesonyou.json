@@ -893,8 +893,8 @@
     },
     {
       "id": "image-jupitershinesonyou-3-4",
-      "type": "image",
-      "name": "Media placeholder",
+      "type": "video",
+      "name": "Video placeholder",
       "parent": "section-jupitershinesonyou-3",
       "h": {
         "anchor": "center",
@@ -921,7 +921,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "",
+      "file": "JupiterShinesOnYo/image-jupitershinesonyou-3-4.mp4",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -999,8 +999,8 @@
     },
     {
       "id": "image-jupitershinesonyou-3-7",
-      "type": "image",
-      "name": "Media placeholder",
+      "type": "video",
+      "name": "Video placeholder",
       "parent": "section-jupitershinesonyou-3",
       "h": {
         "anchor": "center",
@@ -1027,7 +1027,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "",
+      "file": "JupiterShinesOnYo/image-jupitershinesonyou-3-7.mp4",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -1208,8 +1208,8 @@
     },
     {
       "id": "image-jupitershinesonyou-4-4",
-      "type": "image",
-      "name": "Media placeholder",
+      "type": "video",
+      "name": "Video placeholder",
       "parent": "section-jupitershinesonyou-4",
       "h": {
         "anchor": "center",
@@ -1236,7 +1236,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "",
+      "file": "JupiterShinesOnYo/image-jupitershinesonyou-4-4.mp4",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -1313,8 +1313,8 @@
     },
     {
       "id": "image-jupitershinesonyou-4-7",
-      "type": "image",
-      "name": "Media placeholder",
+      "type": "video",
+      "name": "Video placeholder",
       "parent": "section-jupitershinesonyou-4",
       "h": {
         "anchor": "center",
@@ -1341,7 +1341,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "",
+      "file": "JupiterShinesOnYo/image-jupitershinesonyou-4-7.mp4",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -1522,8 +1522,8 @@
     },
     {
       "id": "image-jupitershinesonyou-5-3",
-      "type": "image",
-      "name": "Media placeholder",
+      "type": "video",
+      "name": "Video placeholder",
       "parent": "section-jupitershinesonyou-5",
       "h": {
         "anchor": "center",
@@ -1550,7 +1550,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "",
+      "file": "JupiterShinesOnYo/image-jupitershinesonyou-5-3.mp4",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -1665,8 +1665,8 @@
     },
     {
       "id": "image-jupitershinesonyou-5-6",
-      "type": "image",
-      "name": "Media placeholder",
+      "type": "video",
+      "name": "Video placeholder",
       "parent": "section-jupitershinesonyou-5",
       "h": {
         "anchor": "center",
@@ -1693,7 +1693,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "",
+      "file": "JupiterShinesOnYo/image-jupitershinesonyou-5-6.mp4",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -1808,8 +1808,8 @@
     },
     {
       "id": "image-jupitershinesonyou-5-9",
-      "type": "image",
-      "name": "Media placeholder",
+      "type": "video",
+      "name": "Video placeholder",
       "parent": "section-jupitershinesonyou-5",
       "h": {
         "anchor": "center",
@@ -1836,7 +1836,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "",
+      "file": "JupiterShinesOnYo/image-jupitershinesonyou-5-9.mp4",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -1951,8 +1951,8 @@
     },
     {
       "id": "image-jupitershinesonyou-5-12",
-      "type": "image",
-      "name": "Media placeholder",
+      "type": "video",
+      "name": "Video placeholder",
       "parent": "section-jupitershinesonyou-5",
       "h": {
         "anchor": "center",
@@ -1979,7 +1979,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "",
+      "file": "JupiterShinesOnYo/image-jupitershinesonyou-5-12.mp4",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -2794,8 +2794,8 @@
     },
     {
       "id": "image-jupitershinesonyou-9-4",
-      "type": "image",
-      "name": "Media placeholder",
+      "type": "video",
+      "name": "Video placeholder",
       "parent": "section-jupitershinesonyou-9",
       "h": {
         "anchor": "center",
@@ -2822,7 +2822,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "",
+      "file": "JupiterShinesOnYo/image-jupitershinesonyou-9-4.mp4",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
