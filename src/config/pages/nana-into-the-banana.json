@@ -40,7 +40,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "PolarProtocol/TrailerThe Polar Protocol",
+      "file": "NanaIntoBanana/Trailer.mp4",
       "poster": "",
       "controls": false,
       "loop": true,
@@ -49,7 +49,13 @@
       "captionPosition": "below",
       "captionColour": "",
       "captionSize": 14,
-      "mute": true
+      "mute": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false,
+      "fullscreen": true
     },
     {
       "type": "text",
@@ -228,7 +234,8 @@
       "boxRotate": true,
       "boxNoise": false,
       "boxOffsetX": 40,
-      "boxOffsetY": 40
+      "boxOffsetY": 40,
+      "fullscreen": true
     },
     {
       "id": "image-nana-into-the-banana-1-1",
@@ -295,7 +302,7 @@
       "captionSize": 14,
       "emptyColour": 4,
       "radius": 100,
-      "fullscreen": false
+      "fullscreen": true
     },
     {
       "type": "text",
@@ -766,7 +773,13 @@
       "emptyColour": 2,
       "caption": "",
       "captionColour": 5,
-      "captionPosition": "below"
+      "captionPosition": "below",
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false
     },
     {
       "type": "text",
@@ -940,7 +953,13 @@
       },
       "emptyColour": 2,
       "caption": "From physical transformation to changing player capabilities",
-      "captionColour": 5
+      "captionColour": 5,
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false
     },
     {
       "type": "text",
@@ -1040,7 +1059,13 @@
       },
       "emptyColour": 2,
       "caption": "Making evolution an objective rather than an automatic reward",
-      "captionColour": 5
+      "captionColour": 5,
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false
     },
     {
       "id": "image-nana-into-the-banana-3-8",
@@ -1106,7 +1131,13 @@
       "captionColour": "",
       "captionSize": 14,
       "emptyColour": 4,
-      "radius": 1000
+      "radius": 1000,
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false
     },
     {
       "type": "text",
@@ -1280,7 +1311,13 @@
       },
       "emptyColour": 2,
       "caption": "Finding a balance between passive offence and active movement",
-      "captionColour": 5
+      "captionColour": 5,
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false
     },
     {
       "id": "image-nana-into-the-banana-4-5",
@@ -1346,7 +1383,13 @@
       "captionColour": "",
       "captionSize": 14,
       "emptyColour": 4,
-      "radius": 1000
+      "radius": 1000,
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false
     },
     {
       "type": "text",
@@ -1486,7 +1529,13 @@
       "captionColour": "",
       "captionSize": 14,
       "emptyColour": 4,
-      "radius": 1000
+      "radius": 1000,
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false
     },
     {
       "type": "text",
@@ -1626,7 +1675,13 @@
       "captionColour": "",
       "captionSize": 14,
       "emptyColour": 4,
-      "radius": 1000
+      "radius": 1000,
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false
     },
     {
       "type": "text",
@@ -1951,7 +2006,13 @@
       "captionColour": "",
       "captionSize": 14,
       "emptyColour": 4,
-      "radius": 1000
+      "radius": 1000,
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false
     },
     {
       "type": "text",
@@ -2091,7 +2152,13 @@
       "captionColour": "",
       "captionSize": 14,
       "emptyColour": 4,
-      "radius": 1000
+      "radius": 1000,
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false
     },
     {
       "type": "text",
@@ -2242,66 +2309,6 @@
       "text": "[Play Nana: Into the Banana on itch.io](https://futuregames.itch.io/nanaintothebanana)"
     },
     {
-      "id": "button-nana-into-the-banana-10-3",
-      "type": "button",
-      "name": "ButtonFunctionOverlay",
-      "parent": "section-nana-into-the-banana-10",
-      "h": {
-        "anchor": "stretch",
-        "offset": 0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 300,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "stretch",
-        "offset": 0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "file": "",
-      "alt": "",
-      "fit": "fill",
-      "link": {
-        "kind": "url",
-        "url": "https://futuregames.itch.io/nanaintothebanana",
-        "section": "",
-        "page": "",
-        "newTab": true
-      },
-      "fx": {
-        "shake": true,
-        "shakeMs": 600,
-        "shakeAmount": 100,
-        "flash": true,
-        "flashMs": 300,
-        "flashColour": 1,
-        "flashStrength": 95,
-        "shine": true,
-        "shineDelayMs": 0,
-        "shineMs": 700,
-        "shineWidth": 70,
-        "shineColour": 4,
-        "shineSlant": 18,
-        "clickFlash": true,
-        "cards": []
-      },
-      "tileX": false,
-      "emptyColour": 0
-    },
-    {
       "id": "image-nana-into-the-banana-10-4",
       "type": "image",
       "name": "",
@@ -2368,11 +2375,12 @@
       "boxColour": 3,
       "boxRotate": true,
       "boxNoise": true,
-      "boxDetail": 6,
+      "boxDetail": 10,
       "boxPadding": 10,
       "boxOffsetX": 500,
       "boxOffsetY": 500,
-      "boxFromAlpha": false
+      "boxFromAlpha": false,
+      "fullscreen": true
     },
     {
       "id": "image-nana-into-the-banana-10-5",
@@ -2436,7 +2444,68 @@
       "caption": "",
       "captionPosition": "below",
       "captionColour": "",
-      "captionSize": 14
+      "captionSize": 14,
+      "fullscreen": true
+    },
+    {
+      "id": "button-nana-into-the-banana-10-3",
+      "type": "button",
+      "name": "ButtonFunctionOverlay",
+      "parent": "section-nana-into-the-banana-10",
+      "h": {
+        "anchor": "stretch",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 300,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "stretch",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "alt": "",
+      "fit": "fill",
+      "link": {
+        "kind": "url",
+        "url": "https://futuregames.itch.io/nanaintothebanana",
+        "section": "",
+        "page": "",
+        "newTab": true
+      },
+      "fx": {
+        "shake": true,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": true,
+        "flashMs": 300,
+        "flashColour": 1,
+        "flashStrength": 95,
+        "shine": true,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": true,
+        "cards": []
+      },
+      "tileX": false,
+      "emptyColour": 0
     },
     {
       "id": "image-rio6k",
@@ -2502,7 +2571,7 @@
       "captionColour": "",
       "captionSize": 14,
       "emptyColour": 5,
-      "fullscreen": false
+      "fullscreen": true
     },
     {
       "id": "image-icf1u",
@@ -2567,7 +2636,8 @@
       "captionPosition": "below",
       "captionColour": "",
       "captionSize": 14,
-      "emptyColour": 5
+      "emptyColour": 5,
+      "fullscreen": true
     }
   ],
   "sections": [

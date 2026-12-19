@@ -40,7 +40,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "PolarProtocol/TrailerThe Polar Protocol",
+      "file": "JupiterShinesOnYo/Trailer.mp4",
       "poster": "",
       "controls": false,
       "loop": true,
@@ -49,7 +49,13 @@
       "captionPosition": "below",
       "captionColour": "",
       "captionSize": 14,
-      "mute": true
+      "mute": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false,
+      "fullscreen": true
     },
     {
       "type": "text",
@@ -227,7 +233,8 @@
       "boxRotate": true,
       "boxFromAlpha": true,
       "boxOffsetX": 40,
-      "boxOffsetY": 40
+      "boxOffsetY": 40,
+      "fullscreen": true
     },
     {
       "id": "image-jupitershinesonyou-1-1",
@@ -294,7 +301,7 @@
       "captionSize": 14,
       "emptyColour": 4,
       "radius": 100,
-      "fullscreen": false
+      "fullscreen": true
     },
     {
       "type": "text",
@@ -765,7 +772,13 @@
       "emptyColour": 2,
       "caption": "",
       "captionColour": 2,
-      "captionPosition": "below"
+      "captionPosition": "below",
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false
     },
     {
       "type": "text",
@@ -939,7 +952,13 @@
       },
       "emptyColour": 2,
       "caption": "Combining traditional rail shooters with bullet hell",
-      "captionColour": 1
+      "captionColour": 1,
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false
     },
     {
       "type": "text",
@@ -1038,7 +1057,13 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Modernising the gameplay through danmaku"
+      "caption": "Modernising the gameplay through danmaku",
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false
     },
     {
       "id": "image-jupitershinesonyou-3-8",
@@ -1104,7 +1129,13 @@
       "captionColour": "",
       "captionSize": 14,
       "emptyColour": 4,
-      "radius": 1000
+      "radius": 1000,
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false
     },
     {
       "type": "text",
@@ -1240,7 +1271,13 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Communicating depth, distance and trajectory"
+      "caption": "Communicating depth, distance and trajectory",
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false
     },
     {
       "type": "text",
@@ -1339,7 +1376,13 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Visual feedback as part of the gameplay"
+      "caption": "Visual feedback as part of the gameplay",
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false
     },
     {
       "id": "image-jupitershinesonyou-4-8",
@@ -1405,7 +1448,13 @@
       "captionColour": "",
       "captionSize": 14,
       "emptyColour": 4,
-      "radius": 1000
+      "radius": 1000,
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false
     },
     {
       "type": "text",
@@ -1542,7 +1591,13 @@
       },
       "emptyColour": 2,
       "caption": "Sequential Shooter",
-      "captionColour": 2
+      "captionColour": 2,
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false
     },
     {
       "type": "text",
@@ -1679,7 +1734,13 @@
       },
       "emptyColour": 2,
       "caption": "Bullet Storm",
-      "captionColour": 2
+      "captionColour": 2,
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false
     },
     {
       "type": "text",
@@ -1816,7 +1877,13 @@
       },
       "emptyColour": 2,
       "caption": "Plus & X",
-      "captionColour": 2
+      "captionColour": 2,
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false
     },
     {
       "type": "text",
@@ -1953,7 +2020,13 @@
       },
       "emptyColour": 2,
       "caption": "Circle of Death",
-      "captionColour": 2
+      "captionColour": 2,
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false
     },
     {
       "type": "text",
@@ -2093,7 +2166,13 @@
       "captionColour": "",
       "captionSize": 14,
       "emptyColour": 4,
-      "radius": 1000
+      "radius": 1000,
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false
     },
     {
       "type": "text",
@@ -2233,7 +2312,13 @@
       "captionColour": "",
       "captionSize": 14,
       "emptyColour": 4,
-      "radius": 1000
+      "radius": 1000,
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false
     },
     {
       "type": "text",
@@ -2369,7 +2454,13 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Supporting the anime-inspired identity"
+      "caption": "Supporting the anime-inspired identity",
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false
     },
     {
       "id": "image-jupitershinesonyou-7-5",
@@ -2435,7 +2526,13 @@
       "captionColour": "",
       "captionSize": 14,
       "emptyColour": 4,
-      "radius": 1000
+      "radius": 1000,
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false
     },
     {
       "type": "text",
@@ -2571,7 +2668,13 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Building a mythology around the encounters"
+      "caption": "Building a mythology around the encounters",
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false
     },
     {
       "id": "image-jupitershinesonyou-8-5",
@@ -2637,7 +2740,13 @@
       "captionColour": "",
       "captionSize": 14,
       "emptyColour": 4,
-      "radius": 1000
+      "radius": 1000,
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false
     },
     {
       "type": "text",
@@ -2773,7 +2882,13 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Learning how players interpret the experience"
+      "caption": "Learning how players interpret the experience",
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false
     },
     {
       "id": "image-jupitershinesonyou-9-5",
@@ -2839,7 +2954,13 @@
       "captionColour": "",
       "captionSize": 14,
       "emptyColour": 4,
-      "radius": 1000
+      "radius": 1000,
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false
     },
     {
       "type": "text",
@@ -3164,7 +3285,13 @@
       "captionColour": "",
       "captionSize": 14,
       "emptyColour": 4,
-      "radius": 1000
+      "radius": 1000,
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false
     },
     {
       "type": "text",
@@ -3315,66 +3442,6 @@
       "text": "[Play Jupiter Shines On You on itch.io](https://fikou.itch.io/jupiter-shines-on-you)"
     },
     {
-      "id": "button-jupitershinesonyou-12-3",
-      "type": "button",
-      "name": "ButtonFunctionOverlay",
-      "parent": "section-jupitershinesonyou-12",
-      "h": {
-        "anchor": "stretch",
-        "offset": 0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 300,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "stretch",
-        "offset": 0,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 0,
-        "sizeUnit": "auto"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 0,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "file": "",
-      "alt": "",
-      "fit": "fill",
-      "link": {
-        "kind": "url",
-        "url": "https://fikou.itch.io/jupiter-shines-on-you",
-        "section": "",
-        "page": "",
-        "newTab": true
-      },
-      "fx": {
-        "shake": true,
-        "shakeMs": 600,
-        "shakeAmount": 100,
-        "flash": true,
-        "flashMs": 300,
-        "flashColour": 1,
-        "flashStrength": 95,
-        "shine": true,
-        "shineDelayMs": 0,
-        "shineMs": 700,
-        "shineWidth": 70,
-        "shineColour": 4,
-        "shineSlant": 18,
-        "clickFlash": true,
-        "cards": []
-      },
-      "tileX": false,
-      "emptyColour": 0
-    },
-    {
       "id": "image-jupitershinesonyou-12-4",
       "type": "image",
       "name": "",
@@ -3441,11 +3508,12 @@
       "boxColour": 3,
       "boxRotate": true,
       "boxNoise": true,
-      "boxDetail": 6,
+      "boxDetail": 10,
       "boxPadding": 10,
       "boxOffsetX": 500,
       "boxOffsetY": 500,
-      "boxFromAlpha": false
+      "boxFromAlpha": false,
+      "fullscreen": true
     },
     {
       "id": "image-jupitershinesonyou-12-5",
@@ -3509,7 +3577,68 @@
       "caption": "",
       "captionPosition": "below",
       "captionColour": "",
-      "captionSize": 14
+      "captionSize": 14,
+      "fullscreen": true
+    },
+    {
+      "id": "button-jupitershinesonyou-12-3",
+      "type": "button",
+      "name": "ButtonFunctionOverlay",
+      "parent": "section-jupitershinesonyou-12",
+      "h": {
+        "anchor": "stretch",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 300,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "stretch",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "",
+      "alt": "",
+      "fit": "fill",
+      "link": {
+        "kind": "url",
+        "url": "https://fikou.itch.io/jupiter-shines-on-you",
+        "section": "",
+        "page": "",
+        "newTab": true
+      },
+      "fx": {
+        "shake": true,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": true,
+        "flashMs": 300,
+        "flashColour": 1,
+        "flashStrength": 95,
+        "shine": true,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": true,
+        "cards": []
+      },
+      "tileX": false,
+      "emptyColour": 0
     },
     {
       "id": "image-rio6k",
@@ -3575,7 +3704,7 @@
       "captionColour": "",
       "captionSize": 14,
       "emptyColour": 5,
-      "fullscreen": false
+      "fullscreen": true
     },
     {
       "id": "image-icf1u",
@@ -3640,7 +3769,8 @@
       "captionPosition": "below",
       "captionColour": "",
       "captionSize": 14,
-      "emptyColour": 5
+      "emptyColour": 5,
+      "fullscreen": true
     }
   ],
   "sections": [
