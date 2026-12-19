@@ -347,11 +347,12 @@ function RoughBox({ item, children }) {
   const oy = grow + (Number(item.boxOffsetY ?? item.boxPadding ?? 0) || 0);
   const PX = `calc(${ox} * var(--u, 1px))`;
   const PY = `calc(${oy} * var(--u, 1px))`;
-  // A point at (x, y) % of the picture sits at P + (100% - 2P) * x, shifted by (dx, dy) px.
+  // The outline div already extends out by the offset (its inset is -P), so a point at (x, y)
+  // % of the picture is simply x % of that div. (dx, dy) shift it by px for the wiggle.
   const toCss = (x, y, dx = 0, dy = 0) => {
     const jx = dx ? ` + ${dx.toFixed(2)} * var(--u, 1px)` : "";
     const jy = dy ? ` + ${dy.toFixed(2)} * var(--u, 1px)` : "";
-    return `calc(${PX} + (100% - 2 * ${PX}) * ${(x / 100).toFixed(4)}${jx}) calc(${PY} + (100% - 2 * ${PY}) * ${(y / 100).toFixed(4)}${jy})`;
+    return `calc(${x.toFixed(4)}% ${jx}) calc(${y.toFixed(4)}% ${jy})`;
   };
   // Rotate and wiggle are separate. Boxes saved before wiggle existed used rotate for both.
   const rotate = !!item.boxRotate;
