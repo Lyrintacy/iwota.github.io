@@ -712,8 +712,8 @@
     },
     {
       "id": "image-jupitershinesonyou-2-3",
-      "type": "image",
-      "name": "Media placeholder",
+      "type": "video",
+      "name": "Video placeholder",
       "parent": "section-jupitershinesonyou-2",
       "h": {
         "anchor": "center",
@@ -740,7 +740,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "",
+      "file": "JupiterShinesOnYo/image-jupitershinesonyou-2-3.mp4",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -2376,8 +2376,8 @@
     },
     {
       "id": "image-jupitershinesonyou-7-4",
-      "type": "image",
-      "name": "Media placeholder",
+      "type": "video",
+      "name": "Video placeholder",
       "parent": "section-jupitershinesonyou-7",
       "h": {
         "anchor": "center",
@@ -2404,7 +2404,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "",
+      "file": "JupiterShinesOnYo/image-jupitershinesonyou-7-4.mp4",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -2585,8 +2585,8 @@
     },
     {
       "id": "image-jupitershinesonyou-8-4",
-      "type": "image",
-      "name": "Media placeholder",
+      "type": "video",
+      "name": "Video placeholder",
       "parent": "section-jupitershinesonyou-8",
       "h": {
         "anchor": "center",
@@ -2613,7 +2613,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "",
+      "file": "JupiterShinesOnYo/image-jupitershinesonyou-8-4.mp4",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,

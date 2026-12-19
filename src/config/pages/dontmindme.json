@@ -707,8 +707,8 @@
     },
     {
       "id": "image-dontmindme-2-3",
-      "type": "image",
-      "name": "Media placeholder",
+      "type": "video",
+      "name": "Video placeholder",
       "parent": "section-dontmindme-2",
       "h": {
         "anchor": "center",
@@ -735,7 +735,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "",
+      "file": "DontMindMe/image-dontmindme-2-3.mp4",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
