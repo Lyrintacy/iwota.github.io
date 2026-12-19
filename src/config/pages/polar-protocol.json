@@ -913,7 +913,10 @@
       "loop": true,
       "autoplay": true,
       "mute": true,
-      "phoneOnly": false
+      "phoneOnly": false,
+      "boxColour": 4,
+      "boxGrow": 10,
+      "boxRotate": true
     },
     {
       "type": "text",
@@ -1036,7 +1039,11 @@
       "loop": true,
       "autoplay": true,
       "mute": true,
-      "phoneOnly": false
+      "phoneOnly": false,
+      "boxColour": 4,
+      "boxGrow": 10,
+      "boxRotate": true,
+      "boxNoise": false
     },
     {
       "type": "text",
@@ -1196,7 +1203,10 @@
       "loop": true,
       "autoplay": true,
       "mute": true,
-      "phoneOnly": false
+      "phoneOnly": false,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxGrow": 10
     },
     {
       "type": "text",
@@ -1319,7 +1329,10 @@
       "loop": true,
       "autoplay": true,
       "mute": true,
-      "phoneOnly": false
+      "phoneOnly": false,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxGrow": 10
     },
     {
       "type": "text",
@@ -1442,7 +1455,10 @@
       "loop": true,
       "autoplay": true,
       "mute": true,
-      "phoneOnly": false
+      "phoneOnly": false,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxGrow": 10
     },
     {
       "type": "text",
@@ -1565,7 +1581,10 @@
       "loop": true,
       "autoplay": true,
       "mute": true,
-      "phoneOnly": false
+      "phoneOnly": false,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxGrow": 10
     },
     {
       "type": "text",
@@ -1777,11 +1796,12 @@
       "emptyColour": 2,
       "caption": "Early Concept Arts of Protagonist - Before",
       "captionColour": 2,
-      "boxColour": 2,
+      "boxColour": 4,
       "boxDetail": 4,
       "boxFromAlpha": true,
       "boxRotate": true,
-      "boxNoise": true
+      "boxNoise": false,
+      "boxGrow": 5
     },
     {
       "id": "image-lci0n",
@@ -1845,11 +1865,13 @@
       "emptyColour": 2,
       "caption": "Early model of Protagonist",
       "captionColour": 2,
-      "boxColour": 2,
+      "boxColour": 4,
       "boxRotate": true,
-      "boxNoise": true,
+      "boxNoise": false,
       "boxFromAlpha": true,
-      "boxDetail": 4
+      "boxDetail": 4,
+      "boxGrow": 5,
+      "boxWiggle": true
     },
     {
       "id": "image-2y8dr",
@@ -1866,7 +1888,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 686,
+        "offset": 736,
         "offsetEnd": 0,
         "unit": "px",
         "size": 300,
@@ -1913,13 +1935,15 @@
       "emptyColour": 2,
       "caption": "Final model",
       "captionColour": 2,
-      "boxColour": 2,
+      "boxColour": 4,
       "boxFromAlpha": true,
       "boxRotate": true,
-      "boxNoise": true,
+      "boxNoise": false,
       "boxDetail": 4,
-      "boxOffsetX": 10,
-      "boxOffsetY": 10
+      "boxOffsetX": 0,
+      "boxOffsetY": 0,
+      "boxGrow": 10,
+      "boxWiggle": true
     },
     {
       "id": "image-nprl0",
@@ -1936,7 +1960,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 326,
+        "offset": 376,
         "offsetEnd": 0,
         "unit": "px",
         "size": 300,
@@ -1983,13 +2007,14 @@
       "emptyColour": 2,
       "caption": "Early Concept Arts of Protagonist - After",
       "captionColour": 2,
-      "boxColour": 2,
+      "boxColour": 4,
       "boxDetail": 8,
       "boxRotate": true,
       "boxFromAlpha": true,
-      "boxNoise": true,
+      "boxNoise": false,
       "boxOffsetX": 0,
-      "boxOffsetY": -50
+      "boxOffsetY": -50,
+      "boxGrow": 5
     },
     {
       "type": "text",
@@ -3103,12 +3128,13 @@
       "boxColour": 5,
       "boxRotate": true,
       "boxNoise": false,
-      "boxDetail": 6,
+      "boxDetail": 8,
       "boxPadding": 10,
       "background": false,
-      "boxOffsetX": 500,
-      "boxOffsetY": 500,
-      "boxFromAlpha": false
+      "boxOffsetX": 0,
+      "boxOffsetY": 0,
+      "boxFromAlpha": true,
+      "boxGrow": 20
     },
     {
       "id": "button-wjxu3",
