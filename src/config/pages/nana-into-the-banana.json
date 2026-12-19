@@ -713,8 +713,8 @@
     },
     {
       "id": "image-nana-into-the-banana-2-3",
-      "type": "image",
-      "name": "Media placeholder",
+      "type": "video",
+      "name": "Video placeholder",
       "parent": "section-nana-into-the-banana-2",
       "h": {
         "anchor": "center",
@@ -741,7 +741,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "",
+      "file": "NanaIntoBanana/image-nana-into-the-banana-2-3.mp4",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
