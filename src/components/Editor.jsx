@@ -2725,18 +2725,18 @@ export function Editor({
                         onChange={(boxDetail) => patch({ boxDetail: Math.min(40, Math.max(4, Math.round(boxDetail))) })}
                       />
                       <NumberField
-                        label="Outline offset (px: how far the points sit from the picture, - pulls in)"
-                        value={itemView.boxGrow ?? 0}
+                        label="Outline offset (px: how far the outline sits from the picture, - pulls in)"
+                        value={itemView.boxGrow ?? itemView.boxPadding ?? 0}
                         onChange={(boxGrow) => patch({ boxGrow })}
                       />
                       <NumberField
-                        label="Horizontal offset (px, added to the outline offset)"
-                        value={itemView.boxOffsetX ?? itemView.boxPadding ?? 0}
+                        label="Horizontal offset (px: moves the outline left (-) or right (+))"
+                        value={itemView.boxOffsetX ?? 0}
                         onChange={(boxOffsetX) => patch({ boxOffsetX })}
                       />
                       <NumberField
-                        label="Vertical offset (px, added to the outline offset)"
-                        value={itemView.boxOffsetY ?? itemView.boxPadding ?? 0}
+                        label="Vertical offset (px: moves the outline up (-) or down (+))"
+                        value={itemView.boxOffsetY ?? 0}
                         onChange={(boxOffsetY) => patch({ boxOffsetY })}
                       />
                       {item.type !== "video" && (

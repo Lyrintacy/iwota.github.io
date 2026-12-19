@@ -360,6 +360,10 @@ body {
 .page-frame {
   z-index: 2;
 }
+/* Page items set to render behind: below the section bands. */
+.page-behind {
+  z-index: 0;
+}
 /* Screen overlays fill the same area as the page, so they line up with it. */
 .fixed-frame {
   position: fixed;

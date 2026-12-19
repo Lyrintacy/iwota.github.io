@@ -104,9 +104,10 @@ export function squarePoints(n = 8, seed = 1, noise = false) {
 /**
  * Motion for the outline. `rotate` turns it back and forth by up to `maxMove` degrees.
  * `wiggle` moves each point by up to `maxMove` px from where it sits. `pointCss(x, y, dx, dy)`
- * gives the CSS for a point at (x, y) % of the picture, shifted by dx, dy px.
+ * gives the CSS for a point at (x, y) % of the picture, shifted by dx, dy px. `shift` is a CSS
+ * transform that moves the whole outline (the horizontal and vertical offsets); it is kept while rotating.
  */
-export function boxMotionCss(name, seed, pts, { rotate = false, wiggle = false, maxMove = 4, pointCss }) {
+export function boxMotionCss(name, seed, pts, { rotate = false, wiggle = false, maxMove = 4, pointCss, shift = "" }) {
   const r = rng(seed ^ 0x9e3779b9);
   const period = Math.round(PERIOD_MS[0] + r() * (PERIOD_MS[1] - PERIOD_MS[0]));
   const m = Math.max(0, Number(maxMove) || 0);
@@ -117,7 +118,7 @@ export function boxMotionCss(name, seed, pts, { rotate = false, wiggle = false, 
     const at = ((f / frames) * 100).toFixed(1);
     if (rotate) {
       const a = (r() * 2 - 1) * m;
-      moves.push(`${at}% { transform: rotate(${a.toFixed(2)}deg); }`);
+      moves.push(`${at}% { transform: ${shift} rotate(${a.toFixed(2)}deg); }`);
     }
     if (wiggle) {
       const frame = pts.map(([x, y]) => pointCss(x, y, (r() * 2 - 1) * m, (r() * 2 - 1) * m));

@@ -340,13 +340,14 @@ function RoughBox({ item, children }) {
   const hull = useAlphaOutline(fromAlpha ? mediaUrl(item) : "", detail);
   let pts = fromAlpha && hull ? hull : squarePoints(detail, seed, !!item.boxNoise);
   if (fromAlpha && hull && item.boxNoise) pts = jitterPoints(pts, seed);
-  // Outline offset pushes every point out from the picture (px); the horizontal and vertical
-  // offsets add to it per axis. Negative values pull the outline in.
-  const grow = Number(item.boxGrow) || 0;
-  const ox = grow + (Number(item.boxOffsetX ?? item.boxPadding ?? 0) || 0);
-  const oy = grow + (Number(item.boxOffsetY ?? item.boxPadding ?? 0) || 0);
-  const PX = `calc(${ox} * var(--u, 1px))`;
-  const PY = `calc(${oy} * var(--u, 1px))`;
+  // Outline offset pushes every point out from the picture (px; negative pulls in). Old boxes
+  // stored it as boxPadding. The horizontal and vertical offsets move the whole outline.
+  const grow = Number(item.boxGrow ?? item.boxPadding ?? 0) || 0;
+  const sx = Number(item.boxOffsetX) || 0;
+  const sy = Number(item.boxOffsetY) || 0;
+  const PX = `calc(${grow} * var(--u, 1px))`;
+  const PY = `calc(${grow} * var(--u, 1px))`;
+  const shift = `translate(calc(${sx} * var(--u, 1px)), calc(${sy} * var(--u, 1px)))`;
   // The outline div already extends out by the offset (its inset is -P), so a point at (x, y)
   // % of the picture is simply x % of that div. (dx, dy) shift it by px for the wiggle.
   const toCss = (x, y, dx = 0, dy = 0) => {
@@ -362,7 +363,7 @@ function RoughBox({ item, children }) {
   const clip = `polygon(${pts.map(([x, y]) => toCss(x, y)).join(", ")})`;
   return (
     <>
-      {moving && <style>{boxMotionCss(name, seed, pts, { rotate, wiggle, maxMove, pointCss: toCss })}</style>}
+      {moving && <style>{boxMotionCss(name, seed, pts, { rotate, wiggle, maxMove, pointCss: toCss, shift })}</style>}
       <div
         className={moving ? name : undefined}
         style={{
@@ -374,6 +375,7 @@ function RoughBox({ item, children }) {
           zIndex: -1,
           background: `var(--color-${Number(item.boxColour)})`,
           clipPath: clip,
+          transform: moving ? undefined : shift,
           pointerEvents: "none",
         }}
       />
@@ -631,6 +633,10 @@ export function Canvas({ page, editing, selectedId, onSelect, selectedSectionId,
             selected={editing && selectedSectionId === s.id}
           />
         ))}
+        {/* Page items set to render behind: above the section backgrounds, below the section content. */}
+        <div className="frame page-behind" style={{ height: R(P) }}>
+          {itemsIn("").filter((i) => i.background).map(renderItem)}
+        </div>
         {bands.map((s) => (
           <div
             key={`${s.id}-frame`}
@@ -641,7 +647,7 @@ export function Canvas({ page, editing, selectedId, onSelect, selectedSectionId,
           </div>
         ))}
         <div className="frame page-frame" style={{ height: R(P) }}>
-          {itemsIn("").map(renderItem)}
+          {itemsIn("").filter((i) => !i.background).map(renderItem)}
         </div>
       </main>
       {overlaysReady && fixed.map((s) => (
