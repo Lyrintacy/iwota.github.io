@@ -2790,9 +2790,9 @@ export function Editor({
               : "These are the main tab's settings. Tabs that use the defaults follow them."}{" "}
             Change a tab's settings on the Tabs tab.
           </p>
-          <Group title="Loading screen (site-wide, shown whenever a file of the main page is not loaded yet)">
+          <Group title="Loading screen (shown at every start and whenever a project is opened, in that tab's palette)">
           <Check
-            label="Show a loading screen on the first visit"
+            label="Show a loading screen"
             checked={!!ui.loading.on}
             onChange={(on) => setUi("loading", { on })}
           />

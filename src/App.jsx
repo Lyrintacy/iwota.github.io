@@ -24,7 +24,7 @@ import { ErrorBoundary } from "./components/ErrorBoundary.jsx";
 import { Editor } from "./components/Editor.jsx";
 import { setPanSmoothing, startScrollEffects } from "./lib/scroll.js";
 import { preloadShared } from "./lib/assets.js";
-import { loadFile, needsLoad, pageAssetUrls } from "./lib/pageAssets.js";
+import { loadFile, pageAssetUrls } from "./lib/pageAssets.js";
 import { LoadingScreen } from "./components/Loading.jsx";
 
 // Every tab is a JSON file in src/config/pages (named after its id). The main
@@ -524,17 +524,18 @@ export default function App() {
   // fonts of the open tab (its own settings, or the site's).
   const rootHex = (n) => (n ? general.palette[n - 1] : undefined);
 
-  // Loading screen: shown whenever a file the main page needs is not in the browser's
-  // cache yet (checked on each visit), while the files load. The page's fixed overlays
-  // are not rendered until everything has loaded.
+  // Loading screen: shown at every start, and again whenever a project tab is opened. It
+  // loads the files of the page on screen (the main page at start, a project when it is
+  // entered), in that tab's palette. It always hides: when everything has loaded, or after
+  // a time limit, so a stuck file cannot keep it up.
   const LOADING = ui.loading;
-  const [needLoad, setNeedLoad] = useState(null); // null: checking; true/false
+  const [loadPhase, setLoadPhase] = useState(true); // true while the screen is up
   const [loadDone, setLoadDone] = useState(false);
   const [loadPct, setLoadPct] = useState(0);
-  const [loadRun, setLoadRun] = useState(0); // counts each test run, so the pictures are checked again
+  const [loadRun, setLoadRun] = useState(0); // counts each run, so the files are loaded again
   const [preview, setPreview] = useState(false); // shown by the test button: not marked as seen
   const previewRef = useRef(false);
-  const showLoad = (!!LOADING.on && needLoad === true && !editing) || preview;
+  const showLoad = (!!LOADING.on && loadPhase && !editing) || preview;
   const overlaysReady = !LOADING.on || loadDone;
   const previewLoading = () => {
     previewRef.current = true;
@@ -543,15 +544,25 @@ export default function App() {
     setLoadPct(0);
     setLoadRun((n) => n + 1);
   };
+  // A new page (start, or entering a project) starts the screen again.
+  useEffect(() => {
+    if (!LOADING.on) return;
+    setLoadPhase(true);
+    setLoadDone(false);
+    setLoadPct(0);
+    setLoadRun((n) => n + 1);
+  }, [activeTab, LOADING.on]);
   useEffect(() => {
     if (!LOADING.on && loadRun === 0) return;
     let cancelled = false;
-    (async () => {
-      const page = pages.main || Object.values(pages)[0];
-      const list = page ? await pageAssetUrls(page, site, LOADING.gif) : [];
-      const pending = await Promise.all(list.map(needsLoad));
+    const timer = setTimeout(() => {
       if (cancelled) return;
-      setNeedLoad(pending.some(Boolean));
+      setLoadPct(100);
+      setLoadDone(true);
+    }, 20000);
+    (async () => {
+      const list = page ? await pageAssetUrls(page, site, LOADING.gif).catch(() => []) : [];
+      if (cancelled) return;
       if (list.length === 0) {
         setLoadPct(100);
         setLoadDone(true);
@@ -569,6 +580,7 @@ export default function App() {
     })();
     return () => {
       cancelled = true;
+      clearTimeout(timer);
     };
   }, [LOADING.on, loadRun]);
   const dismissLoad = () => {
@@ -577,7 +589,7 @@ export default function App() {
       previewRef.current = false;
       return;
     }
-    setNeedLoad(false);
+    setLoadPhase(false);
   };
   // Loaded: the screen hides itself at once (a short moment at 100%).
   useEffect(() => {

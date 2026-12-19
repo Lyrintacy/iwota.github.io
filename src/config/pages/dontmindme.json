@@ -2372,7 +2372,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 610.7,
+        "offset": 412.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2409,7 +2409,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 723.5,
+        "offset": 612.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2446,7 +2446,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 525,
+        "offset": 512.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2483,7 +2483,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 857,
+        "offset": 712.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2515,12 +2515,49 @@
         "offset": 500,
         "offsetEnd": 0,
         "unit": "px",
+        "size": 325,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 612.5,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": -1,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "font": "font-5",
+      "level": "h3",
+      "align": "left",
+      "color": "5",
+      "id": "text-dontmindme-9-7",
+      "size": 25,
+      "text": "Coordination and Collaboration"
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-9",
+      "h": {
+        "anchor": "center",
+        "offset": 500,
+        "offsetEnd": 0,
+        "unit": "px",
         "size": 355,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 857,
+        "offset": 812.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2541,7 +2578,7 @@
       "color": "5",
       "id": "text-dontmindme-9-8",
       "size": 25,
-      "text": "**Coordination and Collaboration** - Followed up on team progress and helped maintain consistency between features.\n- Gathered updates and raised missing elements, scope concerns and potential blockers with the producer.\n- Worked with the lead programmer and level designer on procedural generation requirements."
+      "text": "Followed up on team progress and helped maintain consistency between features.\n- Gathered updates and raised missing elements, scope concerns and potential blockers with the producer.\n- Worked with the lead programmer and level designer on procedural generation requirements."
     },
     {
       "id": "image-dontmindme-9-9",
@@ -3108,8 +3145,8 @@
         "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 300,
-        "sizeUnit": "px"
+        "size": 15,
+        "sizeUnit": "%"
       },
       "v": {
         "anchor": "stretch",
@@ -3175,8 +3212,8 @@
         "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 300,
-        "sizeUnit": "px"
+        "size": 15,
+        "sizeUnit": "%"
       },
       "v": {
         "anchor": "stretch",

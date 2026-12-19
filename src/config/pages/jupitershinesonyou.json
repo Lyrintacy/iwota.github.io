@@ -3015,7 +3015,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 498.2,
+        "offset": 412.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3052,7 +3052,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 611,
+        "offset": 612.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3089,7 +3089,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 412.5,
+        "offset": 512.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3126,7 +3126,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 707,
+        "offset": 712.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3158,12 +3158,49 @@
         "offset": 500,
         "offsetEnd": 0,
         "unit": "px",
+        "size": 325,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 612.5,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": -1,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "font": "font-5",
+      "level": "h3",
+      "align": "left",
+      "color": "1",
+      "id": "text-jupitershinesonyou-10-7",
+      "size": 25,
+      "text": "Narrative and Creative Direction"
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-jupitershinesonyou-10",
+      "h": {
+        "anchor": "center",
+        "offset": 500,
+        "offsetEnd": 0,
+        "unit": "px",
         "size": 355,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 707,
+        "offset": 812.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3184,7 +3221,7 @@
       "color": "1",
       "id": "text-jupitershinesonyou-10-8",
       "size": 25,
-      "text": "**Narrative and Creative Direction** - Wrote the narrative and developed the wider tournament premise.\n- Worked with the team on the boss's identity and visual direction, including Juno's summoner role."
+      "text": "Wrote the narrative and developed the wider tournament premise.\n- Worked with the team on the boss's identity and visual direction, including Juno's summoner role."
     },
     {
       "id": "image-jupitershinesonyou-10-9",
@@ -3610,8 +3647,8 @@
         "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 300,
-        "sizeUnit": "px"
+        "size": 15,
+        "sizeUnit": "%"
       },
       "v": {
         "anchor": "stretch",
@@ -3677,8 +3714,8 @@
         "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 300,
-        "sizeUnit": "px"
+        "size": 15,
+        "sizeUnit": "%"
       },
       "v": {
         "anchor": "stretch",
