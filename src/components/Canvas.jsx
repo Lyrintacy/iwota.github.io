@@ -517,6 +517,38 @@ function VideoLink({ link }) {
 
 // A video. Muted when it autoplays or when "always muted" is set: the element itself is
 // muted before it can play, and it is put back to muted if anything unmutes it.
+// An autoplaying video plays only while it is on screen and the tab is visible. Many
+// autoplaying videos at once keep several decoders busy, which heats up phones.
+function useViewportPlayback(ref, enabled, src) {
+  useEffect(() => {
+    const v = ref.current;
+    if (!enabled || !v) return undefined;
+    if (typeof IntersectionObserver === "undefined") {
+      v.play?.().catch(() => {});
+      return undefined;
+    }
+    let visible = false;
+    const sync = () => {
+      if (visible && !document.hidden) v.play().catch(() => {});
+      else v.pause();
+    };
+    const io = new IntersectionObserver(
+      ([entry]) => {
+        visible = !!entry?.isIntersecting;
+        sync();
+      },
+      { rootMargin: "100px 0px", threshold: 0 },
+    );
+    io.observe(v);
+    document.addEventListener("visibilitychange", sync);
+    return () => {
+      io.disconnect();
+      document.removeEventListener("visibilitychange", sync);
+      v.pause();
+    };
+  }, [enabled, src]);
+}
+
 function Video({ item, src, poster }) {
   const ref = useRef(null);
   const forced = !!item.autoplay || !!item.mute;
@@ -528,15 +560,17 @@ function Video({ item, src, poster }) {
     }
   };
   useLayoutEffect(() => force(ref.current), [forced, src]);
+  useViewportPlayback(ref, !!item.autoplay, src);
   return (
     <video
       ref={ref}
       className="media"
       src={src}
       poster={poster}
+      preload={item.autoplay ? "metadata" : undefined}
       controls={!linked && item.controls !== false}
       loop={!!item.loop}
-      autoPlay={!!item.autoplay}
+      autoPlay={false}
       muted={forced}
       playsInline
       onPlay={(e) => force(e.currentTarget)}
