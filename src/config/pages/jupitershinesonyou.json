@@ -742,11 +742,7 @@
         "on": false,
         "axis": "x"
       },
-<<<<<<< Updated upstream
-      "file": "JupiterShinesOnYo/image-jupitershinesonyou-2-3.mp4",
-=======
       "file": "JupiterShinesOnYo/MainMmenu.mp4",
->>>>>>> Stashed changes
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -4329,8 +4325,6 @@
       "emptyColour": 5,
       "fullscreen": false,
       "background": true
-<<<<<<< Updated upstream
-=======
     },
     {
       "id": "image-x548p",
@@ -4401,7 +4395,6 @@
       "boxRotate": true,
       "boxWiggle": false,
       "fullscreen": true
->>>>>>> Stashed changes
     }
   ],
   "sections": [
