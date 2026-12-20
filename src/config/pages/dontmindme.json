@@ -40,7 +40,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "DontMindMe/Trailer.mp4",
+      "file": "DontMindMe/Traileer",
       "poster": "",
       "controls": false,
       "loop": true,
@@ -737,7 +737,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "DontMindMe/image-dontmindme-2-3.mp4",
+      "file": "DontMindMe/FullCombo",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -775,7 +775,10 @@
       "boxRotate": true,
       "boxWiggle": true,
       "boxGrow": 10,
-      "boxNoise": false
+      "boxNoise": false,
+      "loop": true,
+      "autoplay": true,
+      "mute": true
     },
     {
       "type": "text",
@@ -881,7 +884,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "DontMindMe/image-dontmindme-3-4.mp4",
+      "file": "DontMindMe/FullCombo",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -919,7 +922,10 @@
       "boxWiggle": true,
       "boxGrow": 10,
       "boxNoise": false,
-      "captionPosition": "over"
+      "captionPosition": "over",
+      "loop": true,
+      "autoplay": true,
+      "mute": true
     },
     {
       "id": "image-dontmindme-3-5",
@@ -1129,7 +1135,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "DontMindMe/image-dontmindme-4-4.mp4",
+      "file": "DontMindMe/TongueDashing",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -1167,7 +1173,159 @@
       "boxWiggle": true,
       "boxGrow": 10,
       "boxNoise": false,
-      "captionPosition": "over"
+      "captionPosition": "over",
+      "loop": true,
+      "autoplay": true,
+      "mute": true,
+      "poster": ""
+    },
+    {
+      "id": "video-5341r",
+      "type": "video",
+      "name": "Video placeholder",
+      "parent": "section-dontmindme-4",
+      "h": {
+        "anchor": "center",
+        "offset": -485,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 600,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 1035.8,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 600,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": -1,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "DontMindMe/Bone",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 2,
+      "caption": "Connecting traversal, interaction and combat",
+      "captionColour": 1,
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false,
+      "captionPosition": "over",
+      "loop": true,
+      "autoplay": true,
+      "mute": true,
+      "poster": ""
+    },
+    {
+      "id": "video-01z7b",
+      "type": "video",
+      "name": "Video placeholder",
+      "parent": "section-dontmindme-4",
+      "h": {
+        "anchor": "center",
+        "offset": 485,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 600,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 1735.8,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 600,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": -1,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "DontMindMe/TongueCollecting",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 2,
+      "caption": "Connecting traversal, interaction and combat",
+      "captionColour": 1,
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false,
+      "captionPosition": "over",
+      "loop": true,
+      "autoplay": true,
+      "mute": true,
+      "poster": ""
     },
     {
       "id": "image-dontmindme-4-5",
@@ -3384,7 +3542,7 @@
       "name": "02. The Tongue as a Multi-Tool",
       "anchor": "top",
       "start": 0,
-      "height": 1490,
+      "height": 2890,
       "background": 3,
       "texture": {
         "file": "",
