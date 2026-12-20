@@ -2,7 +2,7 @@
   "id": "main",
   "title": "Main",
   "canvas": {
-    "height": 8000,
+    "height": 6000,
     "designWidth": 1200,
     "designHeight": 800
   },
@@ -1145,7 +1145,7 @@
       "parent": "section-ogrcp",
       "h": {
         "anchor": "end",
-        "offset": 50,
+        "offset": 30,
         "offsetEnd": 0,
         "unit": "px",
         "size": 400,
@@ -1764,7 +1764,7 @@
       "parent": "section-n169d",
       "h": {
         "anchor": "center",
-        "offset": -22,
+        "offset": 22,
         "offsetEnd": 0,
         "unit": "%",
         "size": 390,
@@ -1830,7 +1830,7 @@
       "parent": "section-n169d",
       "h": {
         "anchor": "center",
-        "offset": -22,
+        "offset": 22,
         "offsetEnd": 0,
         "unit": "%",
         "size": 370,
@@ -2092,7 +2092,7 @@
       "name": "ProtocolCharacterCard",
       "parent": "section-n169d",
       "h": {
-        "anchor": "end",
+        "anchor": "start",
         "offset": 30,
         "offsetEnd": 0,
         "unit": "px",
@@ -2157,7 +2157,7 @@
       "parent": "section-n169d",
       "h": {
         "anchor": "center",
-        "offset": 180,
+        "offset": -160,
         "offsetEnd": 0,
         "unit": "px",
         "size": 500,
@@ -2193,7 +2193,7 @@
       "name": "Polar Protocol Text",
       "parent": "section-n169d",
       "h": {
-        "anchor": "start",
+        "anchor": "end",
         "offset": 10,
         "offsetEnd": 0,
         "unit": "px",
@@ -2233,7 +2233,7 @@
       "name": "PolarProtocol Skip phone button",
       "parent": "section-n169d",
       "h": {
-        "anchor": "start",
+        "anchor": "end",
         "offset": 60,
         "offsetEnd": 0,
         "unit": "px",
@@ -2321,7 +2321,7 @@
       "name": "PolarProtocol Proceed phone button",
       "parent": "section-n169d",
       "h": {
-        "anchor": "end",
+        "anchor": "start",
         "offset": 60,
         "offsetEnd": 0,
         "unit": "px",
@@ -2919,7 +2919,7 @@
       "parent": "section-6clw8",
       "h": {
         "anchor": "end",
-        "offset": 80,
+        "offset": 30,
         "offsetEnd": 0,
         "unit": "px",
         "size": 400,
@@ -3416,7 +3416,7 @@
       "parent": "section-04r2f",
       "h": {
         "anchor": "center",
-        "offset": -22,
+        "offset": 22,
         "offsetEnd": 0,
         "unit": "%",
         "size": 390,
@@ -3482,7 +3482,7 @@
       "parent": "section-04r2f",
       "h": {
         "anchor": "center",
-        "offset": -22,
+        "offset": 22,
         "offsetEnd": 0,
         "unit": "%",
         "size": 370,
@@ -3618,7 +3618,7 @@
           {
             "clickable": true,
             "waitFlash": false,
-            "file": "PolarProtocol/TrailerThe Polar Protocol.mp4",
+            "file": "JupiterShinesOnYo/trialerr.mp4",
             "scale": 2,
             "fit": "x",
             "unlimited": false,
@@ -3744,8 +3744,8 @@
       "name": "JupiterShinesOnYouCard",
       "parent": "section-04r2f",
       "h": {
-        "anchor": "end",
-        "offset": 150,
+        "anchor": "start",
+        "offset": 30,
         "offsetEnd": 0,
         "unit": "px",
         "size": 500,
@@ -3763,7 +3763,7 @@
         50,
         50
       ],
-      "rotate": 10,
+      "rotate": 0,
       "shrink": {
         "on": false,
         "axis": "x"
@@ -3809,7 +3809,7 @@
       "parent": "section-04r2f",
       "h": {
         "anchor": "center",
-        "offset": 180,
+        "offset": -160,
         "offsetEnd": 0,
         "unit": "px",
         "size": 500,
@@ -3845,7 +3845,7 @@
       "name": "Polar Protocol Text",
       "parent": "section-04r2f",
       "h": {
-        "anchor": "start",
+        "anchor": "end",
         "offset": 10,
         "offsetEnd": 0,
         "unit": "px",
@@ -3885,7 +3885,7 @@
       "name": "PolarProtocol Skip phone button",
       "parent": "section-04r2f",
       "h": {
-        "anchor": "start",
+        "anchor": "end",
         "offset": 60,
         "offsetEnd": 0,
         "unit": "px",
@@ -3973,7 +3973,7 @@
       "name": "PolarProtocol Proceed phone button",
       "parent": "section-04r2f",
       "h": {
-        "anchor": "end",
+        "anchor": "start",
         "offset": 60,
         "offsetEnd": 0,
         "unit": "px",
@@ -4290,33 +4290,9 @@
       "name": ""
     },
     {
-      "id": "section-ogrcp",
+      "id": "section-04r2f",
       "kind": "content",
-      "name": "PollarProtocolMain",
-      "anchor": "top",
-      "start": 0,
-      "height": 850,
-      "background": 4,
-      "texture": {
-        "file": "Backgrounds/Stars.PNG",
-        "size": 1000,
-        "offsetX": 0,
-        "offsetY": 0,
-        "scrollX": true,
-        "speedX": 0.1,
-        "scrollY": true,
-        "speedY": 0.1,
-        "rotate": 0
-      },
-      "overlay": {
-        "colour": 4,
-        "opacity": 10
-      }
-    },
-    {
-      "id": "section-n169d",
-      "kind": "content",
-      "name": "NanaIntoTheBanana",
+      "name": "JupiterShinesOnYou",
       "anchor": "top",
       "start": 0,
       "height": 850,
@@ -4362,9 +4338,33 @@
       }
     },
     {
-      "id": "section-04r2f",
+      "id": "section-n169d",
       "kind": "content",
-      "name": "JupiterShinesOnYou",
+      "name": "NanaIntoTheBanana",
+      "anchor": "top",
+      "start": 0,
+      "height": 850,
+      "background": 4,
+      "texture": {
+        "file": "Backgrounds/Stars.PNG",
+        "size": 1000,
+        "offsetX": 0,
+        "offsetY": 0,
+        "scrollX": true,
+        "speedX": 0.1,
+        "scrollY": true,
+        "speedY": 0.1,
+        "rotate": 0
+      },
+      "overlay": {
+        "colour": 4,
+        "opacity": 10
+      }
+    },
+    {
+      "id": "section-ogrcp",
+      "kind": "content",
+      "name": "PollarProtocolMain",
       "anchor": "top",
       "start": 0,
       "height": 850,

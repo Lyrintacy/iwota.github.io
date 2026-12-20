@@ -40,7 +40,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "JupiterShinesOnYo/Trailer.mp4",
+      "file": "JupiterShinesOnYo/trialerr",
       "poster": "",
       "controls": false,
       "loop": true,
@@ -742,7 +742,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "JupiterShinesOnYo/MainMmenu",
+      "file": "JupiterShinesOnYo/MainMmenu.mp4",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -4311,6 +4311,7 @@
       "emptyColour": 5,
       "fullscreen": false,
       "background": true
+
     },
     {
       "id": "image-x548p",
@@ -4342,7 +4343,8 @@
         "on": false,
         "axis": "x"
       },
-      "file": "JupiterShinesOnYo/VisualShowcase",
+
+      "file": "JupiterShinesOnYo/VisualShowcase.png",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -4379,7 +4381,10 @@
       "boxGrow": 10,
       "boxFromAlpha": true,
       "boxRotate": true,
-      "boxWiggle": false
+
+      "boxWiggle": false,
+      "fullscreen": true
+
     }
   ],
   "sections": [

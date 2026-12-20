@@ -316,7 +316,7 @@
           "size": 0,
           "sizeUnit": "auto"
         },
-        "text": "{box1-3:Team of 12} {box2-4:Unity} {box4-1: 3 weeks}\n\n\n\n\n\n\n\n\n\nTop-down Arcade Dungeon shooter, Inspired by Snow Bros 1990, recontextualising its mechanics. {box5-2:3rd place } in Future Games Group Project 2025.\n",
+        "text": "{box1-3:Team of 12} {box2-4:Unity} {box4-1: 3 weeks}\n\n\n\n\n\n\n\n\n\nTop-down arcade shooter inspired by Snow Bros. (1990), exploring mechanic {box5-2:Recontextualisation }and encounter design.",
         "size": 21,
         "align": "left"
       },
@@ -905,7 +905,7 @@
           "size": 0,
           "sizeUnit": "auto"
         },
-        "text": "{box1-3:Team of 12} {box2-4:Unity} {box4-1: 3 weeks}\n\n\n\n\n\n\n\n\n\nTop-down Arcade Dungeon shooter, Inspired by Snow Bros 1990, recontextualising its mechanics. {box5-2:3rd place } in Future Games Group Project 2025.\n",
+        "text": "{box1-3:Team of 10} {box2-4:Unity }{box4-1:4 weeks}\n\n\n\n\n\n\n\n\n\nFast-paced survivors-like game built around an absurd interpretation of evolution, exploring {box5-2:Progression} design and character development.",
         "size": 21,
         "align": "left"
       },
@@ -1166,7 +1166,7 @@
           "offset": -200,
           "offsetEnd": 0,
           "unit": "px",
-          "size": 400,
+          "size": 360,
           "sizeUnit": "px"
         },
         "v": {
@@ -1196,7 +1196,7 @@
           "size": 0,
           "sizeUnit": "auto"
         },
-        "text": "{box1-3:Team of 12} {box2-4:Unity} {box4-1: 3 weeks}\n\n\n\n\n\n\n\n\n\nTop-down Arcade Dungeon shooter, Inspired by Snow Bros 1990, recontextualising its mechanics. {box5-2:3rd place } in Future Games Group Project 2025.\n",
+        "text": "{box1-3:Team of 8}{box2-4:UEngine}{box4-1: 3 weeks}\n\n\n\n\n\n\n\n\n\nStealth-action game where Player controls a dungeon mimic defending its treasure from a D&D adventuring party, exploring {box5-2:Character fantasy} design and systemic AI.",
         "size": 21,
         "align": "left"
       },
@@ -1487,7 +1487,7 @@
           "size": 0,
           "sizeUnit": "auto"
         },
-        "text": "{box1-3:Team of 12} {box2-4:Unity} {box4-1: 3 weeks}\n\n\n\n\n\n\n\n\n\nTop-down Arcade Dungeon shooter, Inspired by Snow Bros 1990, recontextualising its mechanics. {box5-2:3rd place } in Future Games Group Project 2025.\n",
+        "text": "{box1-3:Team of 3}{box2-4:UEngine}{box4-1: 2 weeks}\n\n\n\n\n\n\n\n\n\nAnime-inspired on-rails shooter combining traditional rail shooter gameplay with Touhou - inspired danmaku combat, exploring {box5-2:Genre modernisation} and projectile readability.",
         "size": 21,
         "align": "left"
       }
