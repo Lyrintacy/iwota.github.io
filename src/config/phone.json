@@ -6335,7 +6335,7 @@
       },
       "image-jupitershinesonyou-0-4": {
         "h": {
-          "anchor": "center",
+          "anchor": "end",
           "offset": 0,
           "offsetEnd": 0,
           "unit": "px",
@@ -6370,7 +6370,7 @@
       },
       "text-jupitershinesonyou-0-1": {
         "h": {
-          "anchor": "center",
+          "anchor": "start",
           "offset": 0,
           "offsetEnd": 0,
           "unit": "px",
@@ -6390,7 +6390,7 @@
       },
       "text-jupitershinesonyou-0-2": {
         "h": {
-          "anchor": "center",
+          "anchor": "start",
           "offset": 0,
           "offsetEnd": 0,
           "unit": "px",
@@ -6410,7 +6410,7 @@
       },
       "text-jupitershinesonyou-0-3": {
         "h": {
-          "anchor": "center",
+          "anchor": "end",
           "offset": 0,
           "offsetEnd": 0,
           "unit": "px",
@@ -6426,7 +6426,7 @@
           "sizeUnit": "auto"
         },
         "size": 15,
-        "align": "left"
+        "align": "right"
       },
       "image-jupitershinesonyou-1-1": {
         "h": {
@@ -6839,7 +6839,7 @@
           "sizeUnit": "auto"
         },
         "size": 38,
-        "align": "left"
+        "align": "right"
       },
       "image-jupitershinesonyou-4-4": {
         "h": {
@@ -7722,7 +7722,7 @@
           "offset": 0,
           "offsetEnd": 0,
           "unit": "px",
-          "size": 300,
+          "size": 200,
           "sizeUnit": "px"
         },
         "v": {
@@ -7730,7 +7730,7 @@
           "offset": 1084,
           "offsetEnd": 0,
           "unit": "px",
-          "size": 24,
+          "size": 5,
           "sizeUnit": "px"
         }
       },
@@ -8046,6 +8046,12 @@
           "size": 350,
           "sizeUnit": "px"
         }
+      },
+      "image-rio6k": {
+        "hidden": true
+      },
+      "image-icf1u": {
+        "hidden": true
       }
     },
     "sections": {
