@@ -2300,7 +2300,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 4650,
+        "offset": 4950,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2337,7 +2337,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 4730,
+        "offset": 5030,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2375,7 +2375,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 4880,
+        "offset": 5280,
         "offsetEnd": 0,
         "unit": "px",
         "size": 400,
@@ -2445,7 +2445,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 4880,
+        "offset": 5280,
         "offsetEnd": 0,
         "unit": "px",
         "size": 400,
@@ -2515,7 +2515,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 4880,
+        "offset": 5280,
         "offsetEnd": 0,
         "unit": "px",
         "size": 400,
@@ -4454,7 +4454,7 @@
       "name": "03. Designing the Boss Encounters",
       "anchor": "top",
       "start": 0,
-      "height": 5480,
+      "height": 5880,
       "background": 3,
       "texture": {
         "file": "",
