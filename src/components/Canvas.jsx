@@ -23,7 +23,7 @@ function useImageAspect(url) {
   }, [url]);
   return aspect;
 }
-import { ButtonItem, HoverGif, HoverVideo } from "./Interactive.jsx";
+import { ButtonItem, HoverGif, HoverVideo, PhoneContext } from "./Interactive.jsx";
 
 // A colour: a palette number, or (older items) a colour role.
 const colourOf = (v) => (typeof v === "number" || /^\d+$/.test(String(v)) ? `var(--color-${v})` : `var(--c-${v})`);
@@ -386,6 +386,7 @@ function RoughBox({ item, children }) {
 
 // The picture, video or GIF of an item (hover-only and button GIFs are handled apart).
 function MediaBody({ item, editing }) {
+  const phone = useContext(PhoneContext);
   const body = (
     <>
       {item.type === "gif" && item.hoverOnly && !item.button && <HoverGif item={item} />}
@@ -396,8 +397,10 @@ function MediaBody({ item, editing }) {
     </>
   );
   // Full screen: a click on the picture opens it large (not while editing, and not for links).
+  // On phones there is no full screen: no zoom-in overlay here, and no native full-screen button (see Video).
   const zoomable =
     !editing &&
+    !phone &&
     opensFullScreen(item) &&
     !item.button &&
     !hasVideoLink(item) &&
@@ -549,8 +552,30 @@ function useViewportPlayback(ref, enabled, src) {
   }, [enabled, src]);
 }
 
+// On phones a video cannot go full screen: no controls (so no full-screen button), no
+// picture-in-picture, and any attempt to enter full screen (iOS video or the browser) is undone.
+function useNoFullScreen(ref, enabled) {
+  useEffect(() => {
+    const v = ref.current;
+    if (!enabled || !v) return undefined;
+    const stop = () => {
+      if (document.fullscreenElement) document.exitFullscreen?.().catch(() => {});
+      if (v.webkitDisplayingFullscreen) v.webkitExitFullscreen?.();
+    };
+    v.addEventListener("webkitbeginfullscreen", stop);
+    v.addEventListener("webkitpresentationmodechanged", stop);
+    document.addEventListener("fullscreenchange", stop);
+    return () => {
+      v.removeEventListener("webkitbeginfullscreen", stop);
+      v.removeEventListener("webkitpresentationmodechanged", stop);
+      document.removeEventListener("fullscreenchange", stop);
+    };
+  }, [enabled, ref]);
+}
+
 function Video({ item, src, poster }) {
   const ref = useRef(null);
+  const phone = useContext(PhoneContext);
   const forced = !!item.autoplay || !!item.mute;
   const linked = hasVideoLink(item);
   const force = (v) => {
@@ -561,6 +586,7 @@ function Video({ item, src, poster }) {
   };
   useLayoutEffect(() => force(ref.current), [forced, src]);
   useViewportPlayback(ref, !!item.autoplay, src);
+  useNoFullScreen(ref, phone);
   return (
     <video
       ref={ref}
@@ -568,7 +594,9 @@ function Video({ item, src, poster }) {
       src={src}
       poster={poster}
       preload={item.autoplay ? "metadata" : undefined}
-      controls={!linked && item.controls !== false}
+      controls={!phone && !linked && item.controls !== false}
+      controlsList={phone ? "nofullscreen noremoteplayback nodownload" : undefined}
+      disablePictureInPicture={phone || undefined}
       loop={!!item.loop}
       autoPlay={false}
       muted={forced}
