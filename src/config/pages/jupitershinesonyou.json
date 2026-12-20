@@ -742,7 +742,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "JupiterShinesOnYo/image-jupitershinesonyou-2-3.mp4",
+      "file": "JupiterShinesOnYo/MainMmenu",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -780,7 +780,10 @@
       "boxRotate": true,
       "boxWiggle": true,
       "boxGrow": 10,
-      "boxNoise": false
+      "boxNoise": false,
+      "loop": true,
+      "autoplay": true,
+      "mute": true
     },
     {
       "type": "text",
@@ -923,7 +926,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "JupiterShinesOnYo/image-jupitershinesonyou-3-4.mp4",
+      "file": "JupiterShinesOnYo/bossAppear",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -953,7 +956,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Combining traditional rail shooters with bullet hell",
+      "caption": "Level to Boss transition",
       "captionColour": 1,
       "fullscreen": true,
       "boxColour": 4,
@@ -961,7 +964,10 @@
       "boxWiggle": true,
       "boxGrow": 10,
       "boxNoise": false,
-      "captionPosition": "over"
+      "captionPosition": "over",
+      "loop": true,
+      "autoplay": true,
+      "mute": true
     },
     {
       "type": "text",
@@ -977,7 +983,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1651.4,
+        "offset": 1051.4,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1030,7 +1036,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "JupiterShinesOnYo/image-jupitershinesonyou-3-7.mp4",
+      "file": "JupiterShinesOnYo/SecondphaseAndPlayerLaser",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -1060,7 +1066,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Modernising the gameplay through danmaku",
+      "caption": "Boss phase transition + Player's fully charged graze attack",
       "fullscreen": true,
       "boxColour": 4,
       "boxRotate": true,
@@ -1068,7 +1074,10 @@
       "boxGrow": 10,
       "boxNoise": false,
       "captionPosition": "over",
-      "captionColour": 1
+      "captionColour": 1,
+      "loop": true,
+      "autoplay": true,
+      "mute": true
     },
     {
       "id": "image-jupitershinesonyou-3-8",
@@ -1188,7 +1197,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 589,
+        "offset": 389,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1226,7 +1235,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 335.8,
+        "offset": 389,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -1241,7 +1250,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "JupiterShinesOnYo/image-jupitershinesonyou-4-4.mp4",
+      "file": "JupiterShinesOnYo/CoolStuff",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -1279,7 +1288,10 @@
       "boxGrow": 10,
       "boxNoise": false,
       "captionPosition": "over",
-      "captionColour": 1
+      "captionColour": 1,
+      "loop": true,
+      "autoplay": true,
+      "mute": true
     },
     {
       "type": "text",
@@ -1295,7 +1307,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1651.4,
+        "offset": 589,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1317,76 +1329,6 @@
       "id": "text-jupitershinesonyou-4-6",
       "size": 25,
       "text": "**Shadows** showed the projectile's relative position on the floor, giving the player another reference for its depth.\n\n**Scaling** changed the projectile's apparent size as it approached, helping communicate distance.\n\n**Colour gradation** added a subtle depth cue.\n\n**Projectile shapes and camera angles** helped communicate orientation and direction, as well as giving players a better sense of where a shot was travelling.\n\nThese cues worked together rather than relying on one effect to communicate everything. The goal was to make incoming threats easier to understand so players could focus on dodging and parrying."
-    },
-    {
-      "id": "image-jupitershinesonyou-4-7",
-      "type": "video",
-      "name": "Video placeholder",
-      "parent": "section-jupitershinesonyou-4",
-      "h": {
-        "anchor": "center",
-        "offset": -485,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 600,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 996.2,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 600,
-        "sizeUnit": "px"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 1,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "file": "JupiterShinesOnYo/image-jupitershinesonyou-4-7.mp4",
-      "alt": "",
-      "fit": "contain",
-      "hoverOnly": false,
-      "thumbnail": "",
-      "button": false,
-      "link": {
-        "kind": "none",
-        "url": "",
-        "section": "",
-        "page": "",
-        "newTab": false
-      },
-      "fx": {
-        "shake": false,
-        "shakeMs": 600,
-        "shakeAmount": 100,
-        "flash": false,
-        "flashMs": 300,
-        "flashColour": 0,
-        "flashStrength": 95,
-        "shine": false,
-        "shineDelayMs": 0,
-        "shineMs": 700,
-        "shineWidth": 70,
-        "shineColour": 4,
-        "shineSlant": 18,
-        "clickFlash": false
-      },
-      "emptyColour": 2,
-      "caption": "Visual feedback as part of the gameplay",
-      "fullscreen": true,
-      "boxColour": 4,
-      "boxRotate": true,
-      "boxWiggle": true,
-      "boxGrow": 10,
-      "boxNoise": false,
-      "captionPosition": "over",
-      "captionColour": 1
     },
     {
       "id": "image-jupitershinesonyou-4-8",
@@ -1559,7 +1501,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "JupiterShinesOnYo/image-jupitershinesonyou-5-3.mp4",
+      "file": "JupiterShinesOnYo/Fast Shots",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -1597,7 +1539,10 @@
       "boxWiggle": true,
       "boxGrow": 10,
       "boxNoise": false,
-      "captionPosition": "over"
+      "captionPosition": "over",
+      "loop": true,
+      "autoplay": true,
+      "mute": true
     },
     {
       "type": "text",
@@ -1703,7 +1648,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "JupiterShinesOnYo/image-jupitershinesonyou-5-6.mp4",
+      "file": "JupiterShinesOnYo/ShootingSpreeAttack",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -1741,7 +1686,10 @@
       "boxWiggle": true,
       "boxGrow": 10,
       "boxNoise": false,
-      "captionPosition": "over"
+      "captionPosition": "over",
+      "loop": true,
+      "autoplay": true,
+      "mute": true
     },
     {
       "type": "text",
@@ -1847,7 +1795,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "JupiterShinesOnYo/image-jupitershinesonyou-5-18.mp4",
+      "file": "JupiterShinesOnYo/Laser Attack",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -1885,7 +1833,11 @@
       "boxWiggle": true,
       "boxGrow": 10,
       "boxNoise": false,
-      "captionPosition": "over"
+      "captionPosition": "over",
+      "loop": true,
+      "controls": false,
+      "autoplay": true,
+      "mute": true
     },
     {
       "type": "text",
@@ -1991,7 +1943,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "JupiterShinesOnYo/image-jupitershinesonyou-5-9.mp4",
+      "file": "JupiterShinesOnYo/plusnadxattack",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -2029,7 +1981,11 @@
       "boxWiggle": true,
       "boxGrow": 10,
       "boxNoise": false,
-      "captionPosition": "over"
+      "captionPosition": "over",
+      "controls": false,
+      "loop": true,
+      "autoplay": true,
+      "mute": true
     },
     {
       "type": "text",
@@ -2172,7 +2128,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "JupiterShinesOnYo/image-jupitershinesonyou-5-12.mp4",
+      "file": "JupiterShinesOnYo/CircleOfDeath",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -2210,7 +2166,10 @@
       "boxWiggle": true,
       "boxGrow": 10,
       "boxNoise": false,
-      "captionPosition": "over"
+      "captionPosition": "over",
+      "loop": true,
+      "autoplay": true,
+      "mute": true
     },
     {
       "type": "text",
@@ -2390,7 +2349,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "JupiterShinesOnYo/BarrierStateThree.mp4",
+      "file": "JupiterShinesOnYo/Barrier3",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -2420,7 +2379,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Barrier state three (placeholder)",
+      "caption": "Barrier state three",
       "captionColour": 1,
       "fullscreen": true,
       "boxColour": 4,
@@ -2428,7 +2387,11 @@
       "boxWiggle": true,
       "boxGrow": 10,
       "boxNoise": false,
-      "captionPosition": "over"
+      "captionPosition": "over",
+      "controls": false,
+      "loop": true,
+      "mute": true,
+      "autoplay": true
     },
     {
       "id": "video-jupitershinesonyou-5-b2",
@@ -2460,7 +2423,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "JupiterShinesOnYo/BarrierStateTwo.mp4",
+      "file": "JupiterShinesOnYo/Barrier2",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -2490,7 +2453,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Barrier state two (placeholder)",
+      "caption": "Barrier state two",
       "captionColour": 1,
       "fullscreen": true,
       "boxColour": 4,
@@ -2498,7 +2461,11 @@
       "boxWiggle": true,
       "boxGrow": 10,
       "boxNoise": false,
-      "captionPosition": "over"
+      "captionPosition": "over",
+      "controls": false,
+      "loop": true,
+      "autoplay": true,
+      "mute": true
     },
     {
       "id": "video-jupitershinesonyou-5-b1",
@@ -2530,7 +2497,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "JupiterShinesOnYo/BarrierStateOne.mp4",
+      "file": "JupiterShinesOnYo/Barrier1",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -2560,7 +2527,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Barrier state one (placeholder)",
+      "caption": "Barrier state one",
       "captionColour": 1,
       "fullscreen": true,
       "boxColour": 4,
@@ -2568,7 +2535,11 @@
       "boxWiggle": true,
       "boxGrow": 10,
       "boxNoise": false,
-      "captionPosition": "over"
+      "captionPosition": "over",
+      "controls": false,
+      "loop": true,
+      "autoplay": true,
+      "mute": true
     },
     {
       "id": "image-jupitershinesonyou-5-17",
@@ -2829,7 +2800,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 551.5,
+        "offset": 326.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2867,7 +2838,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 262.2,
+        "offset": 1000,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -2882,7 +2853,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "JupiterShinesOnYo/image-jupitershinesonyou-7-4.mp4",
+      "file": "JupiterShinesOnYo/ChargedShots",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -2912,7 +2883,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Supporting the anime-inspired identity",
+      "caption": "The visual feedback on character and reticle when having charged shot",
       "fullscreen": true,
       "boxColour": 4,
       "boxRotate": true,
@@ -2920,7 +2891,10 @@
       "boxGrow": 10,
       "boxNoise": false,
       "captionPosition": "over",
-      "captionColour": 1
+      "captionColour": 1,
+      "loop": true,
+      "autoplay": true,
+      "mute": true
     },
     {
       "id": "video-jupitershinesonyou-7-6",
@@ -2937,7 +2911,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1200,
+        "offset": 1000,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -2952,7 +2926,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "JupiterShinesOnYo/video-jupitershinesonyou-7-6.mp4",
+      "file": "JupiterShinesOnYo/Twirling",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -2982,7 +2956,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Projectile VFX (placeholder)",
+      "caption": "The visual feedback on character for twirl cooldown",
       "fullscreen": true,
       "boxColour": 4,
       "boxRotate": true,
@@ -2990,7 +2964,11 @@
       "boxGrow": 10,
       "boxNoise": false,
       "captionPosition": "over",
-      "captionColour": 1
+      "captionColour": 1,
+      "controls": false,
+      "loop": true,
+      "autoplay": true,
+      "mute": true
     },
     {
       "id": "image-jupitershinesonyou-7-5",
@@ -3110,7 +3088,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 493,
+        "offset": 393,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3148,7 +3126,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 335.8,
+        "offset": 135.8,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -3163,7 +3141,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "JupiterShinesOnYo/image-jupitershinesonyou-8-4.mp4",
+      "file": "JupiterShinesOnYo/DroneAttack",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -3193,7 +3171,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Building a mythology around the encounters",
+      "caption": "A drone spawning attack reinforces the theme of maternity",
       "fullscreen": true,
       "boxColour": 4,
       "boxRotate": true,
@@ -3201,7 +3179,85 @@
       "boxGrow": 10,
       "boxNoise": false,
       "captionPosition": "over",
-      "captionColour": 1
+      "captionColour": 1,
+      "controls": false,
+      "loop": true,
+      "autoplay": true,
+      "mute": true
+    },
+    {
+      "id": "video-8wsqs",
+      "type": "video",
+      "name": "Video placeholder",
+      "parent": "section-jupitershinesonyou-8",
+      "h": {
+        "anchor": "center",
+        "offset": 485,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 600,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 835.8,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 600,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 1,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "JupiterShinesOnYo/Thefinisher",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 2,
+      "caption": "Ending builds the mythology and grants player new power",
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false,
+      "captionPosition": "over",
+      "captionColour": 1,
+      "controls": false,
+      "loop": true,
+      "autoplay": true,
+      "mute": true
     },
     {
       "id": "image-jupitershinesonyou-8-5",
@@ -3276,7 +3332,7 @@
       "parent": "section-jupitershinesonyou-9",
       "h": {
         "anchor": "center",
-        "offset": 430,
+        "offset": 250,
         "offsetEnd": 0,
         "unit": "px",
         "size": 560,
@@ -3284,7 +3340,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 54.9,
+        "offset": 90,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3294,14 +3350,14 @@
         50,
         50
       ],
-      "rotate": -1,
+      "rotate": 5,
       "shrink": {
         "on": false,
         "axis": "x"
       },
       "font": "font-5",
       "level": "h2",
-      "align": "left",
+      "align": "right",
       "color": 1,
       "id": "text-jupitershinesonyou-9-1",
       "size": 64,
@@ -3313,15 +3369,15 @@
       "parent": "section-jupitershinesonyou-9",
       "h": {
         "anchor": "center",
-        "offset": 440,
+        "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 560,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 493,
+        "offset": 393,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3343,76 +3399,6 @@
       "id": "text-jupitershinesonyou-9-3",
       "size": 25,
       "text": "Playtesting other students' projects helped me notice how unrestricted movement can make boss encounters harder to design. When players can move anywhere in an arena, attacks need to cover a much larger space to remain threatening. This can make patterns feel random or chaotic. It reinforced the value of constraints: a controlled movement space can give attacks clearer purpose and make positioning matter.\n\nFor our own boss fight, we ran blind playtests with people who had not played the game before. We watched what information they noticed, what they overlooked and what actions they thought were possible. This helped us spot misleading cues and places where the game was not communicating the intended interaction clearly.\n\nIt also reinforced that **VFX** and visual indicators are part of gameplay communication, not just a final layer of polish."
-    },
-    {
-      "id": "image-jupitershinesonyou-9-4",
-      "type": "image",
-      "name": "Media placeholder",
-      "parent": "section-jupitershinesonyou-9",
-      "h": {
-        "anchor": "center",
-        "offset": -485,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 600,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 335.8,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 600,
-        "sizeUnit": "px"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": -1,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "alt": "",
-      "fit": "contain",
-      "hoverOnly": false,
-      "thumbnail": "",
-      "button": false,
-      "link": {
-        "kind": "none",
-        "url": "",
-        "section": "",
-        "page": "",
-        "newTab": false
-      },
-      "fx": {
-        "shake": false,
-        "shakeMs": 600,
-        "shakeAmount": 100,
-        "flash": false,
-        "flashMs": 300,
-        "flashColour": 0,
-        "flashStrength": 95,
-        "shine": false,
-        "shineDelayMs": 0,
-        "shineMs": 700,
-        "shineWidth": 70,
-        "shineColour": 4,
-        "shineSlant": 18,
-        "clickFlash": false
-      },
-      "emptyColour": 2,
-      "caption": "Learning how players interpret the experience",
-      "fullscreen": true,
-      "boxColour": 4,
-      "boxRotate": true,
-      "boxWiggle": true,
-      "boxGrow": 10,
-      "boxNoise": false,
-      "captionPosition": "over",
-      "captionColour": 1,
-      "file": ""
     },
     {
       "id": "image-jupitershinesonyou-9-5",
@@ -3569,7 +3555,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 412.5,
+        "offset": 462.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3606,7 +3592,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 612.5,
+        "offset": 662.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3643,7 +3629,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 512.5,
+        "offset": 562.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3680,7 +3666,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 712.5,
+        "offset": 762.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3717,7 +3703,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 612.5,
+        "offset": 662.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -3754,7 +3740,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 812.5,
+        "offset": 862.5,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -4325,6 +4311,75 @@
       "emptyColour": 5,
       "fullscreen": false,
       "background": true
+    },
+    {
+      "id": "image-x548p",
+      "type": "image",
+      "name": "",
+      "parent": "section-jupitershinesonyou-7",
+      "h": {
+        "anchor": "center",
+        "offset": -485,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 600,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 206.5,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 600,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": -1,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "JupiterShinesOnYo/VisualShowcase",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": true,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": true,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": true,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": true
+      },
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "boxColour": 4,
+      "boxGrow": 10,
+      "boxFromAlpha": true,
+      "boxRotate": true,
+      "boxWiggle": false
     }
   ],
   "sections": [
@@ -4406,7 +4461,7 @@
       "name": "01. Reinterpreting the On-Rails Shooter",
       "anchor": "top",
       "start": 0,
-      "height": 2424,
+      "height": 2024,
       "background": 3,
       "texture": {
         "file": "",
@@ -4430,7 +4485,7 @@
       "name": "02. Designing Projectile Readability",
       "anchor": "top",
       "start": 0,
-      "height": 2425,
+      "height": 1525,
       "background": 3,
       "texture": {
         "file": "",
@@ -4550,7 +4605,7 @@
       "name": "07. Playtesting and Iteration",
       "anchor": "top",
       "start": 0,
-      "height": 1415,
+      "height": 1215,
       "background": 3,
       "texture": {
         "file": "",
@@ -4574,7 +4629,7 @@
       "name": "08. My Contribution",
       "anchor": "top",
       "start": 0,
-      "height": 1262,
+      "height": 1462,
       "background": 3,
       "texture": {
         "file": "",
