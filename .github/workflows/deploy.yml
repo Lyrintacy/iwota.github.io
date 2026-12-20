@@ -27,6 +27,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Install ffmpeg (strips audio from the videos at build time)
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
       - run: npm run build
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
