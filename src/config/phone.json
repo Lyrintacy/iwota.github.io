@@ -1586,7 +1586,7 @@
     "canvas": {
       "designWidth": 390,
       "designHeight": 844,
-      "height": 11758
+      "height": 11489
     },
     "items": {
       "button-i3dfp": {
@@ -1881,7 +1881,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 10,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -1899,7 +1899,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 350,
+          "offset": 50,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -1919,7 +1919,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 394,
+          "offset": 100,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -1939,7 +1939,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 438,
+          "offset": 150,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -1959,7 +1959,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 482,
+          "offset": 200,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -1979,14 +1979,14 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 350,
+          "offset": 50,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
           "sizeUnit": "auto"
         },
         "size": 24,
-        "align": "right"
+        "align": "center"
       },
       "text-polar-protocol-1-4": {
         "h": {
@@ -1999,14 +1999,14 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 394,
+          "offset": 100,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
           "sizeUnit": "auto"
         },
         "size": 24,
-        "align": "right"
+        "align": "center"
       },
       "text-polar-protocol-1-6": {
         "h": {
@@ -2019,14 +2019,14 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 438,
+          "offset": 150,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
           "sizeUnit": "auto"
         },
         "size": 24,
-        "align": "right"
+        "align": "center"
       },
       "text-polar-protocol-1-8": {
         "h": {
@@ -2039,18 +2039,18 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 482,
+          "offset": 200,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
           "sizeUnit": "auto"
         },
         "size": 24,
-        "align": "right"
+        "align": "center"
       },
       "text-polar-protocol-1-9": {
         "h": {
-          "anchor": "start",
+          "anchor": "end",
           "offset": 0,
           "offsetEnd": 0,
           "unit": "px",
@@ -2059,7 +2059,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 534,
+          "offset": 275,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -3114,7 +3114,7 @@
         "height": 937
       },
       "section-polar-protocol-1": {
-        "height": 624
+        "height": 355
       },
       "section-polar-protocol-2": {
         "height": 813
@@ -3421,7 +3421,7 @@
     "canvas": {
       "designWidth": 390,
       "designHeight": 844,
-      "height": 10590
+      "height": 10321
     },
     "items": {
       "video-nana-into-the-banana-0-5": {
@@ -3550,7 +3550,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 10,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -3568,7 +3568,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 350,
+          "offset": 50,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -3588,7 +3588,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 394,
+          "offset": 100,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -3608,7 +3608,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 438,
+          "offset": 150,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -3628,7 +3628,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 482,
+          "offset": 200,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -3648,14 +3648,14 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 350,
+          "offset": 50,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
           "sizeUnit": "auto"
         },
         "size": 24,
-        "align": "right"
+        "align": "center"
       },
       "text-nana-into-the-banana-1-5": {
         "h": {
@@ -3668,14 +3668,14 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 394,
+          "offset": 100,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
           "sizeUnit": "auto"
         },
         "size": 24,
-        "align": "right"
+        "align": "center"
       },
       "text-nana-into-the-banana-1-7": {
         "h": {
@@ -3688,14 +3688,14 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 438,
+          "offset": 150,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
           "sizeUnit": "auto"
         },
         "size": 24,
-        "align": "right"
+        "align": "center"
       },
       "text-nana-into-the-banana-1-9": {
         "h": {
@@ -3708,18 +3708,18 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 482,
+          "offset": 200,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
           "sizeUnit": "auto"
         },
         "size": 24,
-        "align": "right"
+        "align": "center"
       },
       "text-nana-into-the-banana-1-10": {
         "h": {
-          "anchor": "start",
+          "anchor": "end",
           "offset": 0,
           "offsetEnd": 0,
           "unit": "px",
@@ -3728,7 +3728,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 534,
+          "offset": 275,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -4623,7 +4623,7 @@
         "height": 1035
       },
       "section-nana-into-the-banana-1": {
-        "height": 624
+        "height": 355
       },
       "section-nana-into-the-banana-2": {
         "height": 809
@@ -4659,7 +4659,7 @@
     "canvas": {
       "designWidth": 390,
       "designHeight": 844,
-      "height": 14919
+      "height": 14650
     },
     "items": {
       "video-dontmindme-0-5": {
@@ -6353,7 +6353,7 @@
     "canvas": {
       "designWidth": 390,
       "designHeight": 844,
-      "height": 16692
+      "height": 16423
     },
     "items": {
       "video-jupitershinesonyou-0-5": {
@@ -6482,7 +6482,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 10,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -6500,7 +6500,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 350,
+          "offset": 50,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -6520,7 +6520,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 394,
+          "offset": 100,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -6540,7 +6540,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 438,
+          "offset": 150,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -6560,7 +6560,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 482,
+          "offset": 200,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -6580,14 +6580,14 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 350,
+          "offset": 50,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
           "sizeUnit": "auto"
         },
         "size": 24,
-        "align": "right"
+        "align": "center"
       },
       "text-jupitershinesonyou-1-5": {
         "h": {
@@ -6600,14 +6600,14 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 394,
+          "offset": 100,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
           "sizeUnit": "auto"
         },
         "size": 24,
-        "align": "right"
+        "align": "center"
       },
       "text-jupitershinesonyou-1-7": {
         "h": {
@@ -6620,14 +6620,14 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 438,
+          "offset": 150,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
           "sizeUnit": "auto"
         },
         "size": 24,
-        "align": "right"
+        "align": "center"
       },
       "text-jupitershinesonyou-1-9": {
         "h": {
@@ -6640,18 +6640,18 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 482,
+          "offset": 200,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
           "sizeUnit": "auto"
         },
         "size": 24,
-        "align": "right"
+        "align": "center"
       },
       "text-jupitershinesonyou-1-10": {
         "h": {
-          "anchor": "start",
+          "anchor": "end",
           "offset": 0,
           "offsetEnd": 0,
           "unit": "px",
@@ -6660,7 +6660,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 534,
+          "offset": 275,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -8121,7 +8121,7 @@
         "height": 1085
       },
       "section-jupitershinesonyou-1": {
-        "height": 624
+        "height": 355
       },
       "section-jupitershinesonyou-2": {
         "height": 809
