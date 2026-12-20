@@ -1946,7 +1946,8 @@
       "boxNoise": false,
       "captionPosition": "over",
       "loop": true,
-      "autoplay": true
+      "autoplay": true,
+      "mute": true
     },
     {
       "id": "image-dontmindme-5-8",
@@ -3271,7 +3272,7 @@
       "boxDetail": 10,
       "boxPadding": 10,
       "boxOffsetX": 0,
-      "boxOffsetY": 5,
+      "boxOffsetY": 0,
       "boxFromAlpha": false,
       "fullscreen": true,
       "boxGrow": 20
@@ -3985,7 +3986,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "DontMindMe/PCG",
+      "file": "DontMindMe/PCG.png",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -4022,7 +4023,8 @@
       "boxGrow": 10,
       "boxFromAlpha": true,
       "boxRotate": true,
-      "boxWiggle": true
+      "boxWiggle": true,
+      "fullscreen": true
     },
     {
       "id": "image-fwh7u",
@@ -4089,9 +4091,10 @@
       "captionSize": 14,
       "boxColour": 4,
       "boxGrow": 10,
-      "boxFromAlpha": true,
+      "boxFromAlpha": false,
       "boxRotate": true,
-      "boxWiggle": true
+      "boxWiggle": true,
+      "fullscreen": true
     },
     {
       "id": "image-qcm2t",
@@ -4123,7 +4126,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "DontMindMe/sdsdsdsdddssdd",
+      "file": "DontMindMe/sdsdsdsdddssdd.jpg",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,

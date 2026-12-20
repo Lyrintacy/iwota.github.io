@@ -52,6 +52,75 @@
       "mute": true
     },
     {
+      "id": "panel-polar-protocol-0-4",
+      "type": "image",
+      "name": "Media placeholder",
+      "parent": "section-polar-protocol-0",
+      "h": {
+        "anchor": "end",
+        "offset": -100,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 652,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 104,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 652,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 10,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "PolarProtocol/PPAvatar.PNG",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 2,
+      "boxColour": 0,
+      "boxNoise": false,
+      "boxRotate": true,
+      "boxDetail": 6,
+      "boxPadding": 0,
+      "boxFromAlpha": true,
+      "boxOffsetX": 40,
+      "boxOffsetY": 40
+    },
+    {
       "type": "text",
       "name": "",
       "parent": "section-polar-protocol-0",
@@ -161,75 +230,6 @@
       "color": 1,
       "id": "text-polar-protocol-0-3",
       "size": 25
-    },
-    {
-      "id": "panel-polar-protocol-0-4",
-      "type": "image",
-      "name": "Media placeholder",
-      "parent": "section-polar-protocol-0",
-      "h": {
-        "anchor": "end",
-        "offset": -100,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 652,
-        "sizeUnit": "px"
-      },
-      "v": {
-        "anchor": "start",
-        "offset": 104,
-        "offsetEnd": 0,
-        "unit": "px",
-        "size": 652,
-        "sizeUnit": "px"
-      },
-      "pivot": [
-        50,
-        50
-      ],
-      "rotate": 10,
-      "shrink": {
-        "on": false,
-        "axis": "x"
-      },
-      "file": "PolarProtocol/PPAvatar.PNG",
-      "alt": "",
-      "fit": "contain",
-      "hoverOnly": false,
-      "thumbnail": "",
-      "button": false,
-      "link": {
-        "kind": "none",
-        "url": "",
-        "section": "",
-        "page": "",
-        "newTab": false
-      },
-      "fx": {
-        "shake": false,
-        "shakeMs": 600,
-        "shakeAmount": 100,
-        "flash": false,
-        "flashMs": 300,
-        "flashColour": 0,
-        "flashStrength": 95,
-        "shine": false,
-        "shineDelayMs": 0,
-        "shineMs": 700,
-        "shineWidth": 70,
-        "shineColour": 4,
-        "shineSlant": 18,
-        "clickFlash": false
-      },
-      "emptyColour": 2,
-      "boxColour": 0,
-      "boxNoise": false,
-      "boxRotate": true,
-      "boxDetail": 6,
-      "boxPadding": 0,
-      "boxFromAlpha": true,
-      "boxOffsetX": 40,
-      "boxOffsetY": 40
     },
     {
       "id": "image-e9bu9",
@@ -2031,8 +2031,8 @@
       "boxFromAlpha": true,
       "boxNoise": false,
       "boxOffsetX": 0,
-      "boxOffsetY": -50,
-      "boxGrow": 5,
+      "boxOffsetY": 0,
+      "boxGrow": 0,
       "fullscreen": true,
       "captionPosition": "over"
     },
