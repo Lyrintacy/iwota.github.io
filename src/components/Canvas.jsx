@@ -565,12 +565,15 @@ function Captioned({ item, children }) {
       {text}
     </div>
   );
+  // Over the bottom: the caption sits inside the picture's own box, at its bottom edge.
   if (pos === "over")
     return (
-      <>
-        {children}
-        {caption}
-      </>
+      <div className="captioned">
+        <div className="captioned-media">
+          {children}
+          {caption}
+        </div>
+      </div>
     );
   return (
     <div className="captioned">

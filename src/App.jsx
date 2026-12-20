@@ -24,8 +24,18 @@ import { ErrorBoundary } from "./components/ErrorBoundary.jsx";
 import { Editor } from "./components/Editor.jsx";
 import { setPanSmoothing, startScrollEffects } from "./lib/scroll.js";
 import { preloadShared } from "./lib/assets.js";
-import { loadFile, pageAssetUrls } from "./lib/pageAssets.js";
+import { loadAll, pageAssetPlan } from "./lib/pageAssets.js";
 import { LoadingScreen } from "./components/Loading.jsx";
+
+// Key under which a project's loaded state is remembered. It changes when the project's
+// items change, so an edited project loads again.
+function loadKey(id, page) {
+  const s = JSON.stringify((page.items || []).map((i) => [i.id, i.file, i.thumbnail, i.poster, i.caption]));
+  let h = 0;
+  for (let k = 0; k < s.length; k++) h = (h * 31 + s.charCodeAt(k)) | 0;
+  return `iwota-loaded:${id}:${h}`;
+}
+
 
 // Every tab is a JSON file in src/config/pages (named after its id). The main
 // tab is main.json. site.json holds the defaults, the tab order and the fonts.
@@ -544,13 +554,35 @@ export default function App() {
     setLoadPct(0);
     setLoadRun((n) => n + 1);
   };
-  // Pages whose files have loaded in this visit: going back to them shows no screen.
+  // Pages whose files are loaded: in this visit, or (projects) in an earlier visit, which
+  // is remembered in the browser. Going to a loaded page shows no screen.
   const loadedPages = useRef(new Set());
-  // A page that has not loaded yet (the start, or a project entered for the first time)
-  // starts the screen. A page already loaded does not.
+  const preloading = useRef(false);
+  const remembered = (id) => {
+    const p = pages[id];
+    if (!p || id === "main") return false;
+    try {
+      return localStorage.getItem(loadKey(id, p)) === "1";
+    } catch {
+      return false;
+    }
+  };
+  const remember = (id) => {
+    loadedPages.current.add(id);
+    const p = pages[id];
+    if (!p || id === "main") return;
+    try {
+      localStorage.setItem(loadKey(id, p), "1");
+    } catch {
+      /* storage is off: nothing is remembered */
+    }
+  };
+  // A page that is not loaded yet (the start, or a project entered for the first time)
+  // starts the screen.
   useEffect(() => {
     if (!LOADING.on) return;
-    if (loadedPages.current.has(activeTab)) {
+    if (loadedPages.current.has(activeTab) || remembered(activeTab)) {
+      loadedPages.current.add(activeTab);
       setLoadPhase(false);
       setLoadDone(true);
       return;
@@ -560,37 +592,45 @@ export default function App() {
     setLoadPct(0);
     setLoadRun((n) => n + 1);
   }, [activeTab, LOADING.on]);
+  // The first screen's files load with the screen. The rest loads after it, in the
+  // background. Once the main page is loaded, the other projects preload in the background.
   useEffect(() => {
     if (!LOADING.on && loadRun === 0) return;
     let cancelled = false;
+    const id = activeTab;
     const timer = setTimeout(() => {
       if (cancelled) return;
-      loadedPages.current.add(activeTab);
-      setLoadPct(100);
-      setLoadDone(true);
-    }, 20000);
-    const id = activeTab;
-    const finish = () => {
       loadedPages.current.add(id);
       setLoadPct(100);
       setLoadDone(true);
+    }, 20000);
+    const preloadOthers = async () => {
+      if (preloading.current) return;
+      preloading.current = true;
+      for (const other of Object.keys(pages)) {
+        if (other === "main" || loadedPages.current.has(other) || remembered(other)) continue;
+        const plan = await pageAssetPlan(pages[other], site, LOADING.gif).catch(() => null);
+        if (!plan) continue;
+        await loadAll([...plan.first, ...plan.rest], 3);
+        remember(other);
+      }
     };
     (async () => {
-      const list = page ? await pageAssetUrls(page, site, LOADING.gif).catch(() => []) : [];
+      const plan = page
+        ? await pageAssetPlan(page, site, LOADING.gif).catch(() => ({ first: [], rest: [] }))
+        : { first: [], rest: [] };
       if (cancelled) return;
-      if (list.length === 0) {
-        finish();
-        return;
-      }
-      let done = 0;
-      list.forEach((u) =>
-        loadFile(u).then(() => {
-          if (cancelled) return;
-          done++;
-          setLoadPct((done / list.length) * 100);
-          if (done === list.length) finish();
-        }),
-      );
+      await loadAll(plan.first, 6, (done, total) => {
+        if (!cancelled) setLoadPct((done / total) * 100);
+      });
+      if (cancelled) return;
+      clearTimeout(timer);
+      loadedPages.current.add(id);
+      setLoadPct(100);
+      setLoadDone(true);
+      await loadAll(plan.rest, 3);
+      if (id !== "main") remember(id);
+      else preloadOthers();
     })();
     return () => {
       cancelled = true;
