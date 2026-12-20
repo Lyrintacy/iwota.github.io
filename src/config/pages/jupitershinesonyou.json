@@ -89,7 +89,7 @@
       "font": "font-5",
       "level": "h1",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-jupitershinesonyou-0-1",
       "size": 130,
       "text": "{box2-4:JUPITER SHINES ON YOU}"
@@ -234,7 +234,9 @@
       "boxFromAlpha": true,
       "boxOffsetX": 40,
       "boxOffsetY": 40,
-      "fullscreen": true
+      "fullscreen": true,
+      "captionPosition": "over",
+      "captionColour": 1
     },
     {
       "id": "image-jupitershinesonyou-1-1",
@@ -631,7 +633,7 @@
       "font": "font",
       "level": "p",
       "align": "right",
-      "color": 2,
+      "color": 1,
       "id": "text-jupitershinesonyou-1-10",
       "size": 20,
       "text": "{box4-1:Contribution areas: Core Gameplay / Visual Development}"
@@ -668,7 +670,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-2-1",
       "size": 64,
       "text": "Project Overview"
@@ -705,7 +707,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-2-2",
       "size": 23,
       "text": "*Jupiter Shines On You* began as an assignment to create a boss fight. We first considered a puzzle-based boss inspired by GLaDOS from *Portal*, but decided it was not the best fit for our team's strengths or the time available. Instead, we explored how to modernise the on-rails shooter while keeping the controlled presentation that makes the genre distinctive.\n\nThe project combines traditional rail-shooter design with danmaku-inspired projectile patterns, taking inspiration from *Sin & Punishment* and *Touhou Project*. Its visual direction is also a homage to anime games from the late 1990s and early 2000s."
@@ -812,7 +814,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-3-1",
       "size": 64,
       "text": "01.  \nReinterpreting the On-Rails Shooter"
@@ -849,7 +851,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-3-2",
       "size": 25,
       "text": "Keeping control while increasing intensity"
@@ -886,7 +888,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-3-3",
       "size": 25,
       "text": "One of the problems we identified in traditional rail shooters was projectile depth perception. When shots travel towards the player from the depth of the screen, it can be difficult to judge their distance and trajectory. A player character positioned in the centre of the screen can also obscure incoming threats."
@@ -958,7 +960,8 @@
       "boxRotate": true,
       "boxWiggle": true,
       "boxGrow": 10,
-      "boxNoise": false
+      "boxNoise": false,
+      "captionPosition": "over"
     },
     {
       "type": "text",
@@ -992,7 +995,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-3-6",
       "size": 25,
       "text": "We addressed this by removing free flying and positioning the player towards the bottom of the screen, with projectiles approaching from the depth. This gave the encounter a more consistent perspective and made the incoming attacks easier to read.\n\nWe then brought in elements from *Touhou Project*, combining the controlled movement of an on-rails shooter with denser **bullet-hell** patterns. The challenge shifted towards timing, positioning and decision-making, rather than unrestricted movement.\n\nWe also kept the camera controlled. A fully dynamic camera would add another layer of movement and occlusion to an already busy screen, making projectile patterns harder to follow."
@@ -1063,7 +1066,9 @@
       "boxRotate": true,
       "boxWiggle": true,
       "boxGrow": 10,
-      "boxNoise": false
+      "boxNoise": false,
+      "captionPosition": "over",
+      "captionColour": 1
     },
     {
       "id": "image-jupitershinesonyou-3-8",
@@ -1164,7 +1169,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-4-1",
       "size": 64,
       "text": "02.  \nProjectile Readability"
@@ -1201,7 +1206,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-4-3",
       "size": 25,
       "text": "We used several visual cues together to help players judge a projectile's distance, position and direction."
@@ -1272,7 +1277,9 @@
       "boxRotate": true,
       "boxWiggle": true,
       "boxGrow": 10,
-      "boxNoise": false
+      "boxNoise": false,
+      "captionPosition": "over",
+      "captionColour": 1
     },
     {
       "type": "text",
@@ -1306,7 +1313,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-4-6",
       "size": 25,
       "text": "**Shadows** showed the projectile's relative position on the floor, giving the player another reference for its depth.\n\n**Scaling** changed the projectile's apparent size as it approached, helping communicate distance.\n\n**Colour gradation** added a subtle depth cue.\n\n**Projectile shapes and camera angles** helped communicate orientation and direction, as well as giving players a better sense of where a shot was travelling.\n\nThese cues worked together rather than relying on one effect to communicate everything. The goal was to make incoming threats easier to understand so players could focus on dodging and parrying."
@@ -1377,7 +1384,9 @@
       "boxRotate": true,
       "boxWiggle": true,
       "boxGrow": 10,
-      "boxNoise": false
+      "boxNoise": false,
+      "captionPosition": "over",
+      "captionColour": 1
     },
     {
       "id": "image-jupitershinesonyou-4-8",
@@ -1478,7 +1487,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "center",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-5-1",
       "size": 64,
       "text": "03.  \nDesigning the Boss Attacks"
@@ -1515,7 +1524,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-5-2",
       "size": 25,
       "text": "I designed and implemented four **boss attacks**. Each one places a different demand on the player, from precise timing to spatial awareness and planned movement."
@@ -1581,13 +1590,14 @@
       },
       "emptyColour": 2,
       "caption": "Sequential Shooter",
-      "captionColour": 2,
+      "captionColour": 1,
       "fullscreen": true,
       "boxColour": 4,
       "boxRotate": true,
       "boxWiggle": true,
       "boxGrow": 10,
-      "boxNoise": false
+      "boxNoise": false,
+      "captionPosition": "over"
     },
     {
       "type": "text",
@@ -1621,7 +1631,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-5-4",
       "size": 25,
       "text": "Sequential Shooter - Timing and parrying"
@@ -1658,7 +1668,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-5-5",
       "size": 25,
       "text": "A basic attack that fires high-speed bullets at the player. It tests whether the player can read an incoming shot and parry at the right moment."
@@ -1724,13 +1734,14 @@
       },
       "emptyColour": 2,
       "caption": "Bullet Storm",
-      "captionColour": 2,
+      "captionColour": 1,
       "fullscreen": true,
       "boxColour": 4,
       "boxRotate": true,
       "boxWiggle": true,
       "boxGrow": 10,
-      "boxNoise": false
+      "boxNoise": false,
+      "captionPosition": "over"
     },
     {
       "type": "text",
@@ -1764,7 +1775,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-5-7",
       "size": 25,
       "text": "Bullet Storm - Movement and multi-parrying"
@@ -1801,7 +1812,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-5-8",
       "size": 25,
       "text": "This attack combines two patterns: a straight line of fast, accurately aimed projectiles and a wider spread of slower shots. Both contain parryable bullets."
@@ -1867,13 +1878,14 @@
       },
       "emptyColour": 2,
       "caption": "Plus & X",
-      "captionColour": 2,
+      "captionColour": 1,
       "fullscreen": true,
       "boxColour": 4,
       "boxRotate": true,
       "boxWiggle": true,
       "boxGrow": 10,
-      "boxNoise": false
+      "boxNoise": false,
+      "captionPosition": "over"
     },
     {
       "type": "text",
@@ -1907,7 +1919,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-5-10",
       "size": 25,
       "text": "Plus & X - Spatial awareness and verticality"
@@ -1944,7 +1956,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-5-11",
       "size": 25,
       "text": "Players can focus on moving through the patterns, or take a risk and enter a line to parry several projectiles in sequence. With correct timing, the straight line offers an opportunity to parry up to four shots, while the spread can offer up to three adjacent parries."
@@ -2010,13 +2022,14 @@
       },
       "emptyColour": 2,
       "caption": "Circle of Death",
-      "captionColour": 2,
+      "captionColour": 1,
       "fullscreen": true,
       "boxColour": 4,
       "boxRotate": true,
       "boxWiggle": true,
       "boxGrow": 10,
-      "boxNoise": false
+      "boxNoise": false,
+      "captionPosition": "over"
     },
     {
       "type": "text",
@@ -2050,7 +2063,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-5-14",
       "size": 25,
       "text": "The attack uses two formations around the player: a cross and a diagonal X. Both mix parryable projectiles with regular shots. A parry restores 1 HP, while a regular projectile deals 1 HP damage, so overlapping shots can still punish the player even when a parry succeeds."
@@ -2087,7 +2100,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-5-16",
       "size": 25,
       "text": "The cross formation travels along the ground and encourages the player to gain height. The X formation changes the direction of the threat and asks for more horizontal movement. Projectile speed increases towards the end of the attack, making the pattern harder to navigate.\n\n**Circle of Death - Planned movement** This attack spawns a circle of projectiles around the player with a randomised rotation. The projectiles move more slowly than those in Plus & X, allowing several circles to overlap on screen.\n\nInstead of reacting to one fast shot at a time, players need to read the gaps between formations and plan how to move through them, including while airborne.\n\n**Different patterns, different decisions** The four attacks test different skills: timing, movement and multi-parrying, spatial awareness, and anticipation. Together, they keep the encounter from relying on a single repeated pattern."
@@ -2191,7 +2204,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-6-1",
       "size": 64,
       "text": "04.  \nProjectile Framework and Implementation"
@@ -2228,7 +2241,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-6-2",
       "size": 25,
       "text": "I created the **projectile-pooling** framework so projectile objects could be reused and deployed in batches instead of repeatedly spawning and destroying actors during runtime. This supported the projectile-heavy direction of the boss fight.\n\nI also created the shooter objects, laser objects for the player and boss, and implemented player parrying. My other gameplay work included the boss's invulnerability state and weak points, projectile reflection, shooting and impact effects, and the curved feather projectiles."
@@ -2332,7 +2345,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-7-1",
       "size": 64,
       "text": "05.  \nVisual Development"
@@ -2369,7 +2382,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-7-3",
       "size": 25,
       "text": "I created most of the game's combat **VFX**, focusing on projectile presentation, parrying, shooting and impacts. I also worked on the protagonist's visual identity through character-related assets and dynamic materials for the wings and hair.\n\nMy other visual contributions included most of the UI elements, the reticle, laser and feather projectile visuals, and the main and end menus. These elements supported both the anime-inspired aesthetic and the readability of the combat."
@@ -2440,7 +2453,9 @@
       "boxRotate": true,
       "boxWiggle": true,
       "boxGrow": 10,
-      "boxNoise": false
+      "boxNoise": false,
+      "captionPosition": "over",
+      "captionColour": 1
     },
     {
       "id": "image-jupitershinesonyou-7-5",
@@ -2541,7 +2556,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-8-1",
       "size": 64,
       "text": "06.  \nNarrative and Boss Identity"
@@ -2578,7 +2593,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-8-3",
       "size": 25,
       "text": "I wrote the narrative and helped establish the wider tournament premise. Every seven years, twelve divine avatars compete. The gods use transformed cybernetic humans as their representatives rather than risking themselves directly. The protagonist is the Avatar of Jupiter, while the assignment's boss is Juno, the Colossal Mechanical Mother.\n\nJuno's identity influenced the boss concept. We wanted her to feel like a mechanical mother and summoner, including attacks that could release minions. The wider concept imagined twelve distinct boss encounters, each with its own visual identity and combat style. Defeating an avatar would let the protagonist absorb its soul and gain a related ability, drawing on the progression structure of *Mega Man*. We also considered linear stages, different environments and a shop for alternative abilities.\n\nThese were ideas for further development, not features delivered in the assignment. The prototype focused on the first level and the Juno encounter."
@@ -2649,7 +2664,9 @@
       "boxRotate": true,
       "boxWiggle": true,
       "boxGrow": 10,
-      "boxNoise": false
+      "boxNoise": false,
+      "captionPosition": "over",
+      "captionColour": 1
     },
     {
       "id": "image-jupitershinesonyou-8-5",
@@ -2750,7 +2767,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-9-1",
       "size": 64,
       "text": "07.  \nPlaytesting and Iteration"
@@ -2787,7 +2804,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-9-3",
       "size": 25,
       "text": "Playtesting other students' projects helped me notice how unrestricted movement can make boss encounters harder to design. When players can move anywhere in an arena, attacks need to cover a much larger space to remain threatening. This can make patterns feel random or chaotic. It reinforced the value of constraints: a controlled movement space can give attacks clearer purpose and make positioning matter.\n\nFor our own boss fight, we ran blind playtests with people who had not played the game before. We watched what information they noticed, what they overlooked and what actions they thought were possible. This helped us spot misleading cues and places where the game was not communicating the intended interaction clearly.\n\nIt also reinforced that **VFX** and visual indicators are part of gameplay communication, not just a final layer of polish."
@@ -2858,7 +2875,9 @@
       "boxRotate": true,
       "boxWiggle": true,
       "boxGrow": 10,
-      "boxNoise": false
+      "boxNoise": false,
+      "captionPosition": "over",
+      "captionColour": 1
     },
     {
       "id": "image-jupitershinesonyou-9-5",
@@ -2959,7 +2978,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "center",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-10-1",
       "size": 64,
       "text": "08.  \nMy Contribution"
@@ -2996,7 +3015,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-10-2",
       "size": 25,
       "text": "The overall boss direction was collaborative. My individual work focused on the projectile systems, attack content, visual effects and much of the game's presentation."
@@ -3033,7 +3052,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-10-3",
       "size": 25,
       "text": "Gameplay and Implementation"
@@ -3070,7 +3089,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-10-4",
       "size": 25,
       "text": "- Designed and implemented the four **boss attacks**.\n- Created the projectile-pooling framework and shooter objects.\n- Implemented player parrying.\n- Created laser objects for the player and boss.\n- Worked on the boss's invulnerability state and weak points."
@@ -3107,7 +3126,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-10-5",
       "size": 25,
       "text": "Visual Development"
@@ -3144,7 +3163,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-10-6",
       "size": 25,
       "text": "- Created most gameplay **VFX**, including shooting, reflection and impact effects.\n- Created curved feather projectiles and their visuals.\n- Developed dynamic materials for the protagonist's wings and hair.\n- Created character-related visual assets, most UI elements and the reticle.\n- Created the main and end menus and a simple music manager."
@@ -3181,7 +3200,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-10-7",
       "size": 25,
       "text": "Narrative and Creative Direction"
@@ -3218,7 +3237,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-10-8",
       "size": 25,
       "text": "Wrote the narrative and developed the wider tournament premise.\n- Worked with the team on the boss's identity and visual direction, including Juno's summoner role."
@@ -3322,7 +3341,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-11-1",
       "size": 64,
       "text": "09.  \nReflection"
@@ -3359,7 +3378,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-11-2",
       "size": 25,
       "text": "While playtesting other student projects, I noticed that unrestricted movement can make boss attacks difficult to tune. If players can stand anywhere, attacks either need to cover the whole arena or risk being easy to avoid. The first approach can make patterns feel chaotic, while a more controlled space gives attacks clearer purpose and makes positioning part of the challenge.\n\nThe blind playtests also showed how much the experience depends on visual communication. Watching people unfamiliar with the game revealed what they could read, what they missed and which actions they assumed were possible. It reinforced that VFX and visual cues should be considered alongside the mechanics, not added only for presentation.\n\nFinally, the assignment showed me the value of vertical slicing. Working towards one clear goal, a complete boss encounter, gave the team a manageable scope. On a future project, I would establish that playable slice early and use it to validate the full experience before expanding it.\n"
@@ -3396,7 +3415,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-12-1",
       "size": 65,
       "text": "{box4-1:PLAY JUPITER SHINES ON YOU}"
@@ -3433,7 +3452,7 @@
       "font": "font",
       "level": "p",
       "align": "center",
-      "color": "1",
+      "color": 1,
       "id": "text-jupitershinesonyou-12-2",
       "size": 30,
       "text": "[Play Jupiter Shines On You on itch.io](https://fikou.itch.io/jupiter-shines-on-you)"

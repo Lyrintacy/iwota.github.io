@@ -544,9 +544,17 @@ export default function App() {
     setLoadPct(0);
     setLoadRun((n) => n + 1);
   };
-  // A new page (start, or entering a project) starts the screen again.
+  // Pages whose files have loaded in this visit: going back to them shows no screen.
+  const loadedPages = useRef(new Set());
+  // A page that has not loaded yet (the start, or a project entered for the first time)
+  // starts the screen. A page already loaded does not.
   useEffect(() => {
     if (!LOADING.on) return;
+    if (loadedPages.current.has(activeTab)) {
+      setLoadPhase(false);
+      setLoadDone(true);
+      return;
+    }
     setLoadPhase(true);
     setLoadDone(false);
     setLoadPct(0);
@@ -557,15 +565,21 @@ export default function App() {
     let cancelled = false;
     const timer = setTimeout(() => {
       if (cancelled) return;
+      loadedPages.current.add(activeTab);
       setLoadPct(100);
       setLoadDone(true);
     }, 20000);
+    const id = activeTab;
+    const finish = () => {
+      loadedPages.current.add(id);
+      setLoadPct(100);
+      setLoadDone(true);
+    };
     (async () => {
       const list = page ? await pageAssetUrls(page, site, LOADING.gif).catch(() => []) : [];
       if (cancelled) return;
       if (list.length === 0) {
-        setLoadPct(100);
-        setLoadDone(true);
+        finish();
         return;
       }
       let done = 0;
@@ -574,7 +588,7 @@ export default function App() {
           if (cancelled) return;
           done++;
           setLoadPct((done / list.length) * 100);
-          if (done === list.length) setLoadDone(true);
+          if (done === list.length) finish();
         }),
       );
     })();

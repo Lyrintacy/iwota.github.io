@@ -84,7 +84,7 @@
       "font": "font-5",
       "level": "h1",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-0-1",
       "size": 130
     },
@@ -627,7 +627,7 @@
       "font": "font",
       "level": "p",
       "align": "right",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-1-9",
       "size": 20
     },
@@ -664,7 +664,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-2-1",
       "size": 64
     },
@@ -701,7 +701,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-2-2",
       "size": 23
     },
@@ -788,7 +788,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-3-1",
       "size": 64
     },
@@ -825,7 +825,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-3-2",
       "size": 25
     },
@@ -862,7 +862,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-3-3",
       "size": 25
     },
@@ -907,7 +907,7 @@
         "newTab": false
       },
       "caption": "Four-step sequence: freeze, reposition, aim, chain reaction",
-      "captionColour": 2,
+      "captionColour": 1,
       "poster": "",
       "controls": false,
       "loop": true,
@@ -917,7 +917,8 @@
       "boxColour": 4,
       "boxGrow": 10,
       "boxRotate": true,
-      "fullscreen": true
+      "fullscreen": true,
+      "captionPosition": "over"
     },
     {
       "type": "text",
@@ -952,7 +953,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-3-6",
       "size": 25
     },
@@ -989,7 +990,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-3-7",
       "size": 25
     },
@@ -1034,7 +1035,7 @@
         "newTab": false
       },
       "caption": "Repositioning comparison: an unfavourable start next to the improved launch direction",
-      "captionColour": 2,
+      "captionColour": 1,
       "poster": "",
       "controls": false,
       "loop": true,
@@ -1045,7 +1046,8 @@
       "boxGrow": 10,
       "boxRotate": true,
       "boxNoise": false,
-      "fullscreen": true
+      "fullscreen": true,
+      "captionPosition": "over"
     },
     {
       "type": "text",
@@ -1080,7 +1082,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-3-11",
       "size": 25
     },
@@ -1117,7 +1119,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-4-1",
       "size": 64
     },
@@ -1154,7 +1156,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-4-2",
       "size": 25
     },
@@ -1199,7 +1201,7 @@
         "newTab": false
       },
       "caption": "Shooter",
-      "captionColour": 2,
+      "captionColour": 1,
       "poster": "",
       "controls": false,
       "loop": true,
@@ -1209,7 +1211,8 @@
       "boxColour": 4,
       "boxRotate": true,
       "boxGrow": 10,
-      "fullscreen": true
+      "fullscreen": true,
+      "captionPosition": "over"
     },
     {
       "type": "text",
@@ -1244,7 +1247,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-4-5",
       "size": 25
     },
@@ -1281,7 +1284,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-4-6",
       "size": 25
     },
@@ -1326,7 +1329,7 @@
         "newTab": false
       },
       "caption": "Bouncer",
-      "captionColour": 2,
+      "captionColour": 1,
       "poster": "",
       "controls": false,
       "loop": true,
@@ -1336,7 +1339,8 @@
       "boxColour": 4,
       "boxRotate": true,
       "boxGrow": 10,
-      "fullscreen": true
+      "fullscreen": true,
+      "captionPosition": "over"
     },
     {
       "type": "text",
@@ -1371,7 +1375,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-4-9",
       "size": 25
     },
@@ -1408,7 +1412,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-4-10",
       "size": 25
     },
@@ -1453,7 +1457,7 @@
         "newTab": false
       },
       "caption": "King",
-      "captionColour": 2,
+      "captionColour": 1,
       "poster": "",
       "controls": false,
       "loop": true,
@@ -1463,7 +1467,8 @@
       "boxColour": 4,
       "boxRotate": true,
       "boxGrow": 10,
-      "fullscreen": true
+      "fullscreen": true,
+      "captionPosition": "over"
     },
     {
       "type": "text",
@@ -1498,7 +1503,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-4-13",
       "size": 25
     },
@@ -1535,7 +1540,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-4-14",
       "size": 25
     },
@@ -1580,7 +1585,7 @@
         "newTab": false
       },
       "caption": "Queen",
-      "captionColour": 2,
+      "captionColour": 1,
       "poster": "",
       "controls": false,
       "loop": true,
@@ -1590,7 +1595,8 @@
       "boxColour": 4,
       "boxRotate": true,
       "boxGrow": 10,
-      "fullscreen": true
+      "fullscreen": true,
+      "captionPosition": "over"
     },
     {
       "type": "text",
@@ -1625,7 +1631,7 @@
       "font": "font-5",
       "level": "p",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-4-18",
       "size": 25
     },
@@ -1662,7 +1668,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-4-20",
       "size": 25
     },
@@ -1699,7 +1705,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-5-1",
       "size": 64
     },
@@ -1736,7 +1742,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-5-2",
       "size": 25
     },
@@ -1801,14 +1807,15 @@
       },
       "emptyColour": 2,
       "caption": "Early Concept Arts of Protagonist - Before",
-      "captionColour": 2,
+      "captionColour": 1,
       "boxColour": 4,
       "boxDetail": 4,
       "boxFromAlpha": true,
       "boxRotate": true,
       "boxNoise": false,
       "boxGrow": 5,
-      "fullscreen": true
+      "fullscreen": true,
+      "captionPosition": "over"
     },
     {
       "id": "image-lci0n",
@@ -1871,7 +1878,7 @@
       },
       "emptyColour": 2,
       "caption": "Early model of Protagonist",
-      "captionColour": 2,
+      "captionColour": 1,
       "boxColour": 4,
       "boxRotate": true,
       "boxNoise": false,
@@ -1879,7 +1886,8 @@
       "boxDetail": 4,
       "boxGrow": 5,
       "boxWiggle": true,
-      "fullscreen": true
+      "fullscreen": true,
+      "captionPosition": "over"
     },
     {
       "id": "image-2y8dr",
@@ -1942,7 +1950,7 @@
       },
       "emptyColour": 2,
       "caption": "Final model",
-      "captionColour": 2,
+      "captionColour": 1,
       "boxColour": 4,
       "boxFromAlpha": true,
       "boxRotate": true,
@@ -1952,7 +1960,8 @@
       "boxOffsetY": 0,
       "boxGrow": 10,
       "boxWiggle": true,
-      "fullscreen": true
+      "fullscreen": true,
+      "captionPosition": "over"
     },
     {
       "id": "image-nprl0",
@@ -2015,7 +2024,7 @@
       },
       "emptyColour": 2,
       "caption": "Early Concept Arts of Protagonist - After",
-      "captionColour": 2,
+      "captionColour": 1,
       "boxColour": 4,
       "boxDetail": 8,
       "boxRotate": true,
@@ -2024,7 +2033,8 @@
       "boxOffsetX": 0,
       "boxOffsetY": -50,
       "boxGrow": 5,
-      "fullscreen": true
+      "fullscreen": true,
+      "captionPosition": "over"
     },
     {
       "type": "text",
@@ -2059,7 +2069,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-6-1",
       "size": 64
     },
@@ -2096,7 +2106,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-6-2",
       "size": 25
     },
@@ -2133,7 +2143,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-6-3",
       "size": 25
     },
@@ -2170,7 +2180,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-6-4",
       "size": 25
     },
@@ -2207,7 +2217,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-6-5",
       "size": 25
     },
@@ -2244,7 +2254,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-juh2d",
       "size": 25
     },
@@ -2281,7 +2291,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-6-6",
       "size": 25
     },
@@ -2318,7 +2328,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-6-8",
       "size": 25
     },
@@ -2355,7 +2365,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-7-1",
       "size": 64
     },
@@ -2392,7 +2402,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-7-2",
       "size": 25
     },
@@ -2429,7 +2439,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "right",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-8-1",
       "size": 64
     },
@@ -2466,7 +2476,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-polar-protocol-8-2",
       "size": 25
     },
@@ -2503,7 +2513,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-polar-protocol-9-1",
       "size": 65
     },
@@ -2540,7 +2550,7 @@
       "font": "font",
       "level": "p",
       "align": "center",
-      "color": "1",
+      "color": 1,
       "id": "text-polar-protocol-9-2",
       "size": 30
     },

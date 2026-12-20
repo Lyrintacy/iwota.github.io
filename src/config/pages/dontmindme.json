@@ -89,7 +89,7 @@
       "font": "font-5",
       "level": "h1",
       "align": "left",
-      "color": 2,
+      "color": 1,
       "id": "text-dontmindme-0-1",
       "size": 130,
       "text": "{box2-4:DON'T MIND ME}"
@@ -229,7 +229,9 @@
       },
       "emptyColour": 3,
       "caption": "DON'T MIND ME",
-      "fullscreen": true
+      "fullscreen": true,
+      "captionPosition": "over",
+      "captionColour": 1
     },
     {
       "id": "image-dontmindme-1-1",
@@ -626,7 +628,7 @@
       "font": "font",
       "level": "p",
       "align": "right",
-      "color": 2,
+      "color": 1,
       "id": "text-dontmindme-1-10",
       "size": 20,
       "text": "{box4-1:My role: Gameplay Design / **Systems Design** / UI/UX}"
@@ -663,7 +665,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "5",
+      "color": 1,
       "id": "text-dontmindme-2-1",
       "size": 64,
       "text": "Project Overview"
@@ -700,7 +702,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "5",
+      "color": 1,
       "id": "text-dontmindme-2-2",
       "size": 23,
       "text": "*Don't Mind Me* is a stealth-action game where the player controls a dungeon mimic defending its treasure from an invading D&D party. The player uses its tongue to traverse the dungeon, manipulate objects, activate traps and ambush adventurers.\n\nI joined after the theme and genre had already been established. The main challenge was making a traditionally stationary creature engaging to control in a stealth-action game, while keeping the experience recognisably about playing as a mimic."
@@ -766,8 +768,8 @@
       },
       "emptyColour": 2,
       "caption": "DON'T MIND ME",
-      "captionColour": 2,
-      "captionPosition": "below",
+      "captionColour": 1,
+      "captionPosition": "over",
       "fullscreen": true,
       "boxColour": 4,
       "boxRotate": true,
@@ -807,7 +809,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "5",
+      "color": 1,
       "id": "text-dontmindme-3-1",
       "size": 64,
       "text": "01.  \nReimagining the Mimic"
@@ -844,7 +846,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "5",
+      "color": 1,
       "id": "text-dontmindme-3-3",
       "size": 25,
       "text": "A mimic is usually a trap that waits for someone to approach. That identity seems at odds with the mobility and agency often expected from a stealth game. Instead of turning it into a conventional character, we looked for ways to make its existing traits support more active gameplay.\n\nWe built the experience around its long tongue, using it as a tool for movement, interaction and combat. This kept the mimic's identity at the centre of the design while giving players more ways to engage with the dungeon."
@@ -910,13 +912,14 @@
       },
       "emptyColour": 2,
       "caption": "Turning a stationary trap into a playable character",
-      "captionColour": 5,
+      "captionColour": 1,
       "fullscreen": true,
       "boxColour": 4,
       "boxRotate": true,
       "boxWiggle": true,
       "boxGrow": 10,
-      "boxNoise": false
+      "boxNoise": false,
+      "captionPosition": "over"
     },
     {
       "id": "image-dontmindme-3-5",
@@ -1017,7 +1020,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "5",
+      "color": 1,
       "id": "text-dontmindme-4-1",
       "size": 64,
       "text": "02.  \nThe Tongue as a Multi-Tool"
@@ -1054,7 +1057,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "5",
+      "color": 1,
       "id": "text-dontmindme-4-2",
       "size": 25,
       "text": "Traversal"
@@ -1091,7 +1094,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "5",
+      "color": 1,
       "id": "text-dontmindme-4-3",
       "size": 25,
       "text": "The tongue attaches to walls and pulls the mimic towards them, working like a grappling hook. This lets the player move quickly through the dungeon, cut corners and take advantage of the level's edges and contorted layout. The mimic may be a stationary creature by nature, but the player can use the tongue to move faster through the environment than the adventurers.\n\n**Environmental interaction** Players can grab and manipulate objects, activate traps and use the dungeon's mechanisms. Objects such as bones can be swung into enemies or launched at them using the tongue. These interactions make the environment part of the mimic's toolkit rather than just a space to navigate.\n\n**Combat** The same tool used for traversal and interaction also supports combat. Players can use manipulated objects, traps and physical interactions to deal with enemies. This encourages them to look at the surroundings and combine available opportunities instead of relying on direct attacks alone."
@@ -1157,13 +1160,14 @@
       },
       "emptyColour": 2,
       "caption": "Connecting traversal, interaction and combat",
-      "captionColour": 5,
+      "captionColour": 1,
       "fullscreen": true,
       "boxColour": 4,
       "boxRotate": true,
       "boxWiggle": true,
       "boxGrow": 10,
-      "boxNoise": false
+      "boxNoise": false,
+      "captionPosition": "over"
     },
     {
       "id": "image-dontmindme-4-5",
@@ -1264,7 +1268,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "5",
+      "color": 1,
       "id": "text-dontmindme-5-1",
       "size": 64,
       "text": "03.  \nStealth Through Deception"
@@ -1301,7 +1305,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "5",
+      "color": 1,
       "id": "text-dontmindme-5-3",
       "size": 25,
       "text": "The mimic's stationary nature also needed to remain part of the gameplay. When the player stays in one place for a while, the mimic disguises itself as an ordinary chest and charges a powerful tongue slash. Releasing the attack can kill an unsuspecting adventurer."
@@ -1367,13 +1371,14 @@
       },
       "emptyColour": 2,
       "caption": "Turning the mimic's stationary nature into an advantage",
-      "captionColour": 5,
+      "captionColour": 1,
       "fullscreen": true,
       "boxColour": 4,
       "boxRotate": true,
       "boxWiggle": true,
       "boxGrow": 10,
-      "boxNoise": false
+      "boxNoise": false,
+      "captionPosition": "over"
     },
     {
       "type": "text",
@@ -1407,7 +1412,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "5",
+      "color": 1,
       "id": "text-dontmindme-5-6",
       "size": 25,
       "text": "This creates a different rhythm from the fast traversal. Players can move through the dungeon to find opportunities, or stop and prepare an ambush. An adventurer approaching what looks like an ordinary chest can become the target instead.\n\nThe adventurers are much stronger than the mimic, with some able to kill it in only a few hits. Direct confrontation is therefore risky. Players need to combine disguise, environmental traps, manipulated objects and tongue attacks to create an advantage."
@@ -1473,13 +1478,14 @@
       },
       "emptyColour": 2,
       "caption": "Designing encounters around preparation",
-      "captionColour": 5,
+      "captionColour": 1,
       "fullscreen": true,
       "boxColour": 4,
       "boxRotate": true,
       "boxWiggle": true,
       "boxGrow": 10,
-      "boxNoise": false
+      "boxNoise": false,
+      "captionPosition": "over"
     },
     {
       "id": "image-dontmindme-5-8",
@@ -1580,7 +1586,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "5",
+      "color": 1,
       "id": "text-dontmindme-6-1",
       "size": 64,
       "text": "04.  \nDesigning a Reactive D&D Party"
@@ -1617,7 +1623,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "5",
+      "color": 1,
       "id": "text-dontmindme-6-3",
       "size": 25,
       "text": "I worked with another designer on the logic for the invading party. We wanted classes and races to have recognisable preferences so players could anticipate where adventurers might go and what they would focus on."
@@ -1683,13 +1689,14 @@
       },
       "emptyColour": 2,
       "caption": "Making enemies predictable through their archetypes",
-      "captionColour": 5,
+      "captionColour": 1,
       "fullscreen": true,
       "boxColour": 4,
       "boxRotate": true,
       "boxWiggle": true,
       "boxGrow": 10,
-      "boxNoise": false
+      "boxNoise": false,
+      "captionPosition": "over"
     },
     {
       "type": "text",
@@ -1723,7 +1730,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "5",
+      "color": 1,
       "id": "text-dontmindme-6-6",
       "size": 25,
       "text": "**Class behaviour and treasure preferences**\n\nPaladins and clerics are more likely to stay with the group and support other party members. Barbarians and fighters are more inclined to scout the dungeon and search for the mimic. Rogues and wizards focus more on exploration and valuable finds such as gold and scrolls.\n\nThese tendencies make the party easier to read without making every encounter identical. Players can learn what different adventurers are likely to do and use that knowledge when preparing an ambush.\n\n**Reactions to deaths**\n\nWhen a party member is killed, their Charisma statistic determines whether they scream and alert nearby adventurers. This can draw other members to investigate the location, creating another situation the player can use or prepare for.\n\n**Escalating aggression**\n\nAs more party members die, the survivors become increasingly aggressive. Their priorities gradually shift from looting the dungeon to finding and killing the mimic. The player starts by dealing with adventurers focused on treasure, but can end up hunted by a smaller and more hostile party."
@@ -1789,13 +1796,14 @@
       },
       "emptyColour": 2,
       "caption": "Escalating tension through enemy reactions",
-      "captionColour": 5,
+      "captionColour": 1,
       "fullscreen": true,
       "boxColour": 4,
       "boxRotate": true,
       "boxWiggle": true,
       "boxGrow": 10,
-      "boxNoise": false
+      "boxNoise": false,
+      "captionPosition": "over"
     },
     {
       "id": "image-dontmindme-6-8",
@@ -1896,7 +1904,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "5",
+      "color": 1,
       "id": "text-dontmindme-7-1",
       "size": 64,
       "text": "05.  \nProcedural Dungeon Generation"
@@ -1933,7 +1941,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "5",
+      "color": 1,
       "id": "text-dontmindme-7-3",
       "size": 25,
       "text": "I worked closely with the lead programmer on the design of the **procedural dungeon generation** system. I developed its design framework and requirements, then handed them over for implementation.\n\nThe system needed to support the intended gameplay: a dungeon the mimic could traverse and exploit, with enough variation to create different runs alongside the randomly assembled adventuring party. I also worked with the level designer to make sure level-design requirements were compatible with procedural generation."
@@ -1999,13 +2007,14 @@
       },
       "emptyColour": 2,
       "caption": "Supporting replayability through procedural systems",
-      "captionColour": 5,
+      "captionColour": 1,
       "fullscreen": true,
       "boxColour": 4,
       "boxRotate": true,
       "boxWiggle": true,
       "boxGrow": 10,
-      "boxNoise": false
+      "boxNoise": false,
+      "captionPosition": "over"
     },
     {
       "id": "image-dontmindme-7-5",
@@ -2106,7 +2115,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "5",
+      "color": 1,
       "id": "text-dontmindme-8-1",
       "size": 64,
       "text": "06.  \nUI, Tutorialisation and Visual Feedback"
@@ -2143,7 +2152,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "5",
+      "color": 1,
       "id": "text-dontmindme-8-3",
       "size": 25,
       "text": "I designed the UI and UX, created all UI assets and contributed to **tutorialisation**. With several interacting abilities and environmental actions, the player needed clear information about how to use the mimic's tools.\n\nI also created the gameplay indicators and tongue slash VFX, helping communicate the mimic's actions and their impact. In addition, I scouted suitable assets for the adventurers, music and sound effects."
@@ -2209,13 +2218,14 @@
       },
       "emptyColour": 2,
       "caption": "Making gameplay understandable and readable",
-      "captionColour": 5,
+      "captionColour": 1,
       "fullscreen": true,
       "boxColour": 4,
       "boxRotate": true,
       "boxWiggle": true,
       "boxGrow": 10,
-      "boxNoise": false
+      "boxNoise": false,
+      "captionPosition": "over"
     },
     {
       "id": "image-dontmindme-8-5",
@@ -2316,7 +2326,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "center",
-      "color": "5",
+      "color": 1,
       "id": "text-dontmindme-9-1",
       "size": 64,
       "text": "07.  \nMy Contribution"
@@ -2353,7 +2363,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "5",
+      "color": 1,
       "id": "text-dontmindme-9-2",
       "size": 25,
       "text": "I drove the gameplay redesign after the prototype phase, developing the initial ideas into more complete mechanics and helping the team keep them consistent. This was not an officially assigned leadership role, but I naturally became a point of contact for questions about the design and the wider state of the project."
@@ -2390,7 +2400,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "5",
+      "color": 1,
       "id": "text-dontmindme-9-3",
       "size": 25,
       "text": "Gameplay and Systems Design"
@@ -2427,7 +2437,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "5",
+      "color": 1,
       "id": "text-dontmindme-9-4",
       "size": 25,
       "text": "- Developed the tongue's applications across traversal, interaction and combat.\n- Co-designed the D&D party behaviour and class archetypes.\n- Designed and balanced the data for all 12 D&D classes.\n- Designed the **procedural dungeon generation** framework with the lead programmer.\n- Contributed to tutorialisation."
@@ -2464,7 +2474,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "5",
+      "color": 1,
       "id": "text-dontmindme-9-5",
       "size": 25,
       "text": "UI/UX and Visual Work"
@@ -2501,7 +2511,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "5",
+      "color": 1,
       "id": "text-dontmindme-9-6",
       "size": 25,
       "text": "- Designed the UI and created all UI assets.\n- Created **gameplay indicators** and tongue slash VFX.\n- Scouted assets for enemies, music and sound effects."
@@ -2538,7 +2548,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "left",
-      "color": "5",
+      "color": 1,
       "id": "text-dontmindme-9-7",
       "size": 25,
       "text": "Coordination and Collaboration"
@@ -2575,7 +2585,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "5",
+      "color": 1,
       "id": "text-dontmindme-9-8",
       "size": 25,
       "text": "Followed up on team progress and helped maintain consistency between features.\n- Gathered updates and raised missing elements, scope concerns and potential blockers with the producer.\n- Worked with the lead programmer and level designer on procedural generation requirements."
@@ -2679,7 +2689,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "5",
+      "color": 1,
       "id": "text-dontmindme-10-1",
       "size": 64,
       "text": "08.  \nCollaboration and Production"
@@ -2716,7 +2726,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "5",
+      "color": 1,
       "id": "text-dontmindme-10-2",
       "size": 25,
       "text": "In the second week, we set up a Jira board and used MoSCoW prioritisation to separate essential tasks from lower-priority work. Discord was our main communication channel, while Miro held shared design notes and examples, including documentation for D&D party behaviour.\n\nI often acted as a link between the team and the producer. I gathered progress updates, raised risks and brought possible solutions where I could. I also worked with another designer on documentation and helped programmers and designers clarify requirements when a feature crossed between their areas."
@@ -2820,7 +2830,7 @@
       "font": "font-5",
       "level": "h3",
       "align": "right",
-      "color": "5",
+      "color": 1,
       "id": "text-dontmindme-11-1",
       "size": 64,
       "text": "09.  \nReflection"
@@ -2857,7 +2867,7 @@
       "font": "font",
       "level": "p",
       "align": "left",
-      "color": "5",
+      "color": 1,
       "id": "text-dontmindme-11-2",
       "size": 25,
       "text": "Joining after the prototype meant I had to understand what was already established, identify what could be expanded and keep the new ideas consistent with the original mimic fantasy. I found that developing an existing concept is a different challenge from starting with a blank page. The goal is not to replace the initial idea, but to recognise what makes it work and build on it.\n\nThe project also showed me the limits of relying on informal communication. Verbal discussions were often quick and effective, but decisions could be difficult for others to refer back to. On a longer project, I would document design decisions as they are made and support them with concrete examples, especially when they affect implementation across several disciplines.\n"
@@ -2894,7 +2904,7 @@
       "font": "font-5",
       "level": "h2",
       "align": "left",
-      "color": "1",
+      "color": 1,
       "id": "text-dontmindme-12-1",
       "size": 65,
       "text": "{box4-1:PLAY DON'T MIND ME}"
@@ -2931,7 +2941,7 @@
       "font": "font",
       "level": "p",
       "align": "center",
-      "color": "1",
+      "color": 1,
       "id": "text-dontmindme-12-2",
       "size": 30,
       "text": "[Play Don't Mind Me on itch.io](https://futuregames.itch.io/dontmindme)"
