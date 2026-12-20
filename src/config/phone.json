@@ -1586,7 +1586,7 @@
     "canvas": {
       "designWidth": 390,
       "designHeight": 844,
-      "height": 12293
+      "height": 11758
     },
     "items": {
       "button-i3dfp": {
@@ -1821,7 +1821,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 579,
+          "offset": 579.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -1841,7 +1841,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 775,
+          "offset": 747.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -1861,7 +1861,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 878,
+          "offset": 850.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -2079,7 +2079,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -2099,7 +2099,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 104,
+          "offset": 104.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -2119,7 +2119,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 428,
+          "offset": 428.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -2137,7 +2137,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -2157,7 +2157,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 266,
+          "offset": 183.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -2176,7 +2176,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 622,
+          "offset": 511.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -2196,7 +2196,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 691,
+          "offset": 557.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -2216,7 +2216,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 823,
+          "offset": 689.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -2235,7 +2235,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1179,
+          "offset": 1017.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -2255,7 +2255,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1226,
+          "offset": 1064.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -2275,7 +2275,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1444,
+          "offset": 1282.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -2295,7 +2295,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1917,
+          "offset": 1738.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 5,
@@ -2313,7 +2313,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -2333,7 +2333,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 266,
+          "offset": 227.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -2353,7 +2353,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 398,
+          "offset": 345.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -2372,7 +2372,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 754,
+          "offset": 673.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -2391,7 +2391,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1110,
+          "offset": 1001.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -2411,7 +2411,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1157,
+          "offset": 1048.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -2431,7 +2431,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1204,
+          "offset": 1095.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -2451,7 +2451,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1336,
+          "offset": 1213.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -2471,7 +2471,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1468,
+          "offset": 1345.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -2491,7 +2491,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1515,
+          "offset": 1392.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -2510,7 +2510,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1871,
+          "offset": 1720.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -2530,7 +2530,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 2174,
+          "offset": 2023.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 5,
@@ -2548,7 +2548,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 2224,
+          "offset": 2056.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -2568,7 +2568,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 2271,
+          "offset": 2103.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -2587,7 +2587,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 2627,
+          "offset": 2431.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -2607,7 +2607,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -2627,7 +2627,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 212,
+          "offset": 183.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -2646,7 +2646,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 568,
+          "offset": 511.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -2666,7 +2666,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1020,
+          "offset": 963.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -2685,7 +2685,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1376,
+          "offset": 1291.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -2704,7 +2704,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1732,
+          "offset": 1619.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -2723,7 +2723,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 2088,
+          "offset": 1947.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 5,
@@ -2741,7 +2741,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -2761,7 +2761,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 158,
+          "offset": 139.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -2781,7 +2781,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 290,
+          "offset": 271.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -2801,7 +2801,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 337,
+          "offset": 318.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -2821,7 +2821,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 384,
+          "offset": 365.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -2841,7 +2841,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 516,
+          "offset": 497.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -2861,7 +2861,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 563,
+          "offset": 544.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -2881,7 +2881,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 717,
+          "offset": 698.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -2901,7 +2901,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 871,
+          "offset": 852.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 5,
@@ -2919,7 +2919,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -2939,7 +2939,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 212,
+          "offset": 183.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -2959,7 +2959,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 557,
+          "offset": 528.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 5,
@@ -2977,7 +2977,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -2997,7 +2997,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 158,
+          "offset": 143.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -3111,31 +3111,31 @@
     },
     "sections": {
       "section-polar-protocol-0": {
-        "height": 965
+        "height": 937
       },
       "section-polar-protocol-1": {
         "height": 624
       },
       "section-polar-protocol-2": {
-        "height": 794
+        "height": 813
       },
       "section-polar-protocol-3": {
-        "height": 2007
+        "height": 1828
       },
       "section-polar-protocol-4": {
-        "height": 3076
+        "height": 2921
       },
       "section-polar-protocol-5": {
-        "height": 2178
+        "height": 2037
       },
       "section-polar-protocol-6": {
-        "height": 961
+        "height": 942
       },
       "section-polar-protocol-7": {
-        "height": 647
+        "height": 618
       },
       "section-polar-protocol-8": {
-        "height": 501
+        "height": 498
       },
       "section-polar-protocol-9": {
         "height": 540
@@ -3421,7 +3421,7 @@
     "canvas": {
       "designWidth": 390,
       "designHeight": 844,
-      "height": 11014
+      "height": 10590
     },
     "items": {
       "video-nana-into-the-banana-0-5": {
@@ -3490,7 +3490,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 640,
+          "offset": 640.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -3510,7 +3510,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 922,
+          "offset": 871.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -3530,7 +3530,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 999,
+          "offset": 948.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -3748,7 +3748,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -3768,7 +3768,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 104,
+          "offset": 104.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -3787,7 +3787,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 430,
+          "offset": 430.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -3807,7 +3807,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -3827,7 +3827,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 266,
+          "offset": 183.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -3846,7 +3846,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 622,
+          "offset": 511.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -3866,7 +3866,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 691,
+          "offset": 580.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -3886,7 +3886,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 866,
+          "offset": 755.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -3906,7 +3906,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1148,
+          "offset": 1037.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -3925,7 +3925,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1504,
+          "offset": 1365.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -3944,7 +3944,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1830,
+          "offset": 1691.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 5,
@@ -3962,7 +3962,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -3982,7 +3982,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 266,
+          "offset": 227.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -4002,7 +4002,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 313,
+          "offset": 274.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -4021,7 +4021,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 669,
+          "offset": 602.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -4041,7 +4041,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1440,
+          "offset": 1373.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -4060,7 +4060,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1796,
+          "offset": 1701.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 5,
@@ -4078,7 +4078,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -4098,7 +4098,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 212,
+          "offset": 183.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -4118,7 +4118,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 472,
+          "offset": 443.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 5,
@@ -4136,7 +4136,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -4156,7 +4156,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 212,
+          "offset": 183.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -4176,7 +4176,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 536,
+          "offset": 507.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 5,
@@ -4194,7 +4194,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -4214,7 +4214,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 158,
+          "offset": 139.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -4234,7 +4234,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 269,
+          "offset": 250.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -4254,7 +4254,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 316,
+          "offset": 297.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -4274,7 +4274,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 363,
+          "offset": 344.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -4294,7 +4294,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 517,
+          "offset": 498.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -4314,7 +4314,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 564,
+          "offset": 545.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -4334,7 +4334,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 675,
+          "offset": 656.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -4354,7 +4354,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 914,
+          "offset": 864.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 5,
@@ -4372,7 +4372,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -4392,7 +4392,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 212,
+          "offset": 183.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -4412,7 +4412,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 557,
+          "offset": 528.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -4431,7 +4431,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 883,
+          "offset": 854.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -4450,7 +4450,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1209,
+          "offset": 1180.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 5,
@@ -4468,7 +4468,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -4488,7 +4488,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 158,
+          "offset": 143.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -4620,34 +4620,34 @@
     },
     "sections": {
       "section-nana-into-the-banana-0": {
-        "height": 1086
+        "height": 1035
       },
       "section-nana-into-the-banana-1": {
         "height": 624
       },
       "section-nana-into-the-banana-2": {
-        "height": 774
+        "height": 809
       },
       "section-nana-into-the-banana-3": {
-        "height": 1920
+        "height": 1781
       },
       "section-nana-into-the-banana-4": {
-        "height": 1886
+        "height": 1791
       },
       "section-nana-into-the-banana-5": {
-        "height": 562
+        "height": 533
       },
       "section-nana-into-the-banana-6": {
-        "height": 626
+        "height": 597
       },
       "section-nana-into-the-banana-7": {
-        "height": 1004
+        "height": 954
       },
       "section-nana-into-the-banana-8": {
-        "height": 1299
+        "height": 1270
       },
       "section-nana-into-the-banana-9": {
-        "height": 693
+        "height": 656
       },
       "section-nana-into-the-banana-10": {
         "height": 540
@@ -4659,7 +4659,7 @@
     "canvas": {
       "designWidth": 390,
       "designHeight": 844,
-      "height": 15632
+      "height": 14919
     },
     "items": {
       "video-dontmindme-0-5": {
@@ -4728,7 +4728,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 647,
+          "offset": 647.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -4748,7 +4748,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 843,
+          "offset": 815.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -4768,7 +4768,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 920,
+          "offset": 892.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -4986,7 +4986,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -5006,7 +5006,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 104,
+          "offset": 104.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -5025,7 +5025,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 460,
+          "offset": 432.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -5045,7 +5045,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -5065,7 +5065,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 212,
+          "offset": 183.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -5084,7 +5084,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 538,
+          "offset": 509.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -5104,7 +5104,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 607,
+          "offset": 560.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -5124,7 +5124,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 782,
+          "offset": 735.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 5,
@@ -5142,7 +5142,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -5162,7 +5162,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 212,
+          "offset": 183.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -5182,7 +5182,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 344,
+          "offset": 315.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -5201,7 +5201,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 700,
+          "offset": 643.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -5220,7 +5220,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1056,
+          "offset": 971.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -5240,7 +5240,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1103,
+          "offset": 1018.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -5260,7 +5260,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1150,
+          "offset": 1065.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -5280,7 +5280,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1282,
+          "offset": 1197.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -5300,7 +5300,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1414,
+          "offset": 1329.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -5319,7 +5319,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1770,
+          "offset": 1657.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -5338,7 +5338,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 2126,
+          "offset": 1985.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 5,
@@ -5356,7 +5356,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 2176,
+          "offset": 2018.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -5376,7 +5376,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 2223,
+          "offset": 2065.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -5396,7 +5396,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 2270,
+          "offset": 2112.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -5416,7 +5416,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 2381,
+          "offset": 2208.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -5436,7 +5436,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -5456,7 +5456,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 212,
+          "offset": 183.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -5475,7 +5475,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 568,
+          "offset": 511.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -5495,7 +5495,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 743,
+          "offset": 686.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -5515,7 +5515,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1067,
+          "offset": 1010.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -5534,7 +5534,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1423,
+          "offset": 1338.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 5,
@@ -5552,7 +5552,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -5572,7 +5572,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 212,
+          "offset": 183.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -5591,7 +5591,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 568,
+          "offset": 511.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -5610,7 +5610,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 924,
+          "offset": 839.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -5630,7 +5630,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1078,
+          "offset": 980.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -5649,7 +5649,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1434,
+          "offset": 1308.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -5669,7 +5669,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1779,
+          "offset": 1653.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -5688,7 +5688,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 2135,
+          "offset": 1981.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -5708,7 +5708,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 2331,
+          "offset": 2177.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -5727,7 +5727,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 2687,
+          "offset": 2505.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 5,
@@ -5745,7 +5745,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 2737,
+          "offset": 2538.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -5765,7 +5765,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 2955,
+          "offset": 2756.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -5784,7 +5784,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -5804,7 +5804,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 212,
+          "offset": 183.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -5824,7 +5824,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 536,
+          "offset": 507.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -5843,7 +5843,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 862,
+          "offset": 833.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 5,
@@ -5861,7 +5861,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -5881,7 +5881,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 266,
+          "offset": 183.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -5900,7 +5900,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 592,
+          "offset": 509.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -5920,7 +5920,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 874,
+          "offset": 791.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 5,
@@ -5938,7 +5938,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -5958,7 +5958,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 158,
+          "offset": 139.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -5978,7 +5978,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 354,
+          "offset": 335.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -5998,7 +5998,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 401,
+          "offset": 382.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -6018,7 +6018,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 448,
+          "offset": 429.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -6038,7 +6038,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 666,
+          "offset": 647.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -6058,7 +6058,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 713,
+          "offset": 694.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -6078,7 +6078,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 867,
+          "offset": 835.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -6098,7 +6098,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1063,
+          "offset": 1031.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 5,
@@ -6116,7 +6116,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -6136,7 +6136,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 212,
+          "offset": 183.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -6156,7 +6156,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 579,
+          "offset": 526.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 5,
@@ -6174,7 +6174,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -6194,7 +6194,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 158,
+          "offset": 143.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -6308,40 +6308,40 @@
     },
     "sections": {
       "section-dontmindme-0": {
-        "height": 1007
+        "height": 979
       },
       "section-dontmindme-1": {
         "height": 624
       },
       "section-dontmindme-2": {
-        "height": 784
+        "height": 790
       },
       "section-dontmindme-3": {
-        "height": 872
+        "height": 825
       },
       "section-dontmindme-4": {
-        "height": 2532
+        "height": 2383
       },
       "section-dontmindme-5": {
-        "height": 1513
+        "height": 1428
       },
       "section-dontmindme-6": {
-        "height": 3351
+        "height": 3141
       },
       "section-dontmindme-7": {
-        "height": 952
+        "height": 923
       },
       "section-dontmindme-8": {
-        "height": 964
+        "height": 881
       },
       "section-dontmindme-9": {
-        "height": 1153
+        "height": 1121
       },
       "section-dontmindme-10": {
-        "height": 669
+        "height": 628
       },
       "section-dontmindme-11": {
-        "height": 671
+        "height": 656
       },
       "section-dontmindme-12": {
         "height": 540
@@ -6353,7 +6353,7 @@
     "canvas": {
       "designWidth": 390,
       "designHeight": 844,
-      "height": 18082
+      "height": 16692
     },
     "items": {
       "video-jupitershinesonyou-0-5": {
@@ -6422,7 +6422,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 664,
+          "offset": 664.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -6442,7 +6442,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 946,
+          "offset": 895.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -6462,7 +6462,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1049,
+          "offset": 998.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -6680,7 +6680,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -6700,7 +6700,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 104,
+          "offset": 104.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -6719,7 +6719,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 430,
+          "offset": 430.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -6739,7 +6739,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -6759,7 +6759,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 266,
+          "offset": 183.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -6778,7 +6778,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 622,
+          "offset": 511.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -6798,7 +6798,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 669,
+          "offset": 558.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -6818,7 +6818,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 865,
+          "offset": 754.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -6837,7 +6837,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1221,
+          "offset": 1082.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -6857,7 +6857,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1652,
+          "offset": 1513.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 5,
@@ -6875,7 +6875,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -6895,7 +6895,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 212,
+          "offset": 139.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -6914,7 +6914,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 568,
+          "offset": 467.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -6953,7 +6953,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1014,
+          "offset": 563.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -6973,7 +6973,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1466,
+          "offset": 1015.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 5,
@@ -6991,7 +6991,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -7011,7 +7011,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 212,
+          "offset": 183.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -7031,7 +7031,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 323,
+          "offset": 294.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -7050,7 +7050,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 679,
+          "offset": 622.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -7069,7 +7069,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1035,
+          "offset": 950.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -7089,7 +7089,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1082,
+          "offset": 997.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -7109,7 +7109,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1129,
+          "offset": 1044.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -7129,7 +7129,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1240,
+          "offset": 1140.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -7149,7 +7149,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1351,
+          "offset": 1251.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -7168,7 +7168,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1707,
+          "offset": 1579.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -7188,7 +7188,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1754,
+          "offset": 1626.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -7208,7 +7208,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1908,
+          "offset": 1780.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 5,
@@ -7226,7 +7226,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1958,
+          "offset": 1813.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -7245,7 +7245,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 2314,
+          "offset": 2141.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -7265,7 +7265,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 2383,
+          "offset": 2187.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -7285,7 +7285,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 2558,
+          "offset": 2362.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -7304,7 +7304,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 2914,
+          "offset": 2690.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -7324,7 +7324,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 2961,
+          "offset": 2737.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -7344,7 +7344,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 3136,
+          "offset": 2912.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -7364,7 +7364,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 3716,
+          "offset": 3492.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -7384,7 +7384,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 3763,
+          "offset": 3539.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -7404,7 +7404,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 3895,
+          "offset": 3657.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -7423,7 +7423,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 4251,
+          "offset": 3985.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -7442,7 +7442,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 4607,
+          "offset": 4313.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -7461,7 +7461,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -7481,7 +7481,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 266,
+          "offset": 227.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -7501,7 +7501,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 590,
+          "offset": 525.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 5,
@@ -7519,7 +7519,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -7539,7 +7539,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 212,
+          "offset": 139.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -7558,7 +7558,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 538,
+          "offset": 465.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -7577,7 +7577,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 894,
+          "offset": 793.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -7597,7 +7597,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1197,
+          "offset": 1096.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -7616,7 +7616,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1553,
+          "offset": 1424.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 5,
@@ -7634,7 +7634,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -7654,7 +7654,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 212,
+          "offset": 183.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 300,
@@ -7673,7 +7673,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 568,
+          "offset": 511.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -7693,7 +7693,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1169,
+          "offset": 1112.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 5,
@@ -7711,7 +7711,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -7750,7 +7750,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 568,
+          "offset": 183.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -7770,7 +7770,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 1084,
+          "offset": 684.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 5,
@@ -7788,7 +7788,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -7808,7 +7808,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 158,
+          "offset": 139.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -7828,7 +7828,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 269,
+          "offset": 250.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -7848,7 +7848,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 316,
+          "offset": 297.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -7868,7 +7868,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 363,
+          "offset": 344.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -7888,7 +7888,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 581,
+          "offset": 562.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -7908,7 +7908,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 628,
+          "offset": 609.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -7928,7 +7928,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 867,
+          "offset": 848.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -7948,7 +7948,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 999,
+          "offset": 980.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 5,
@@ -7966,7 +7966,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 24,
+          "offset": 24.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -7986,7 +7986,7 @@
         },
         "v": {
           "anchor": "start",
-          "offset": 158,
+          "offset": 143.0,
           "offsetEnd": 0,
           "unit": "px",
           "size": 0,
@@ -8096,44 +8096,62 @@
       },
       "image-icf1u": {
         "hidden": true
+      },
+      "video-8wsqs": {
+        "h": {
+          "anchor": "center",
+          "offset": 0,
+          "offsetEnd": 0,
+          "unit": "px",
+          "size": 350,
+          "sizeUnit": "px"
+        },
+        "v": {
+          "anchor": "start",
+          "offset": 779.0,
+          "offsetEnd": 0,
+          "unit": "px",
+          "size": 600,
+          "sizeUnit": "px"
+        }
       }
     },
     "sections": {
       "section-jupitershinesonyou-0": {
-        "height": 1136
+        "height": 1085
       },
       "section-jupitershinesonyou-1": {
         "height": 624
       },
       "section-jupitershinesonyou-2": {
-        "height": 794
+        "height": 809
       },
       "section-jupitershinesonyou-3": {
-        "height": 1742
+        "height": 1603
       },
       "section-jupitershinesonyou-4": {
-        "height": 1556
+        "height": 1105
       },
       "section-jupitershinesonyou-5": {
-        "height": 5003
+        "height": 4698
       },
       "section-jupitershinesonyou-6": {
-        "height": 680
+        "height": 615
       },
       "section-jupitershinesonyou-7": {
-        "height": 1643
+        "height": 1514
       },
       "section-jupitershinesonyou-8": {
-        "height": 1259
+        "height": 1464
       },
       "section-jupitershinesonyou-9": {
-        "height": 1174
+        "height": 774
       },
       "section-jupitershinesonyou-10": {
-        "height": 1089
+        "height": 1070
       },
       "section-jupitershinesonyou-11": {
-        "height": 842
+        "height": 791
       },
       "section-jupitershinesonyou-12": {
         "height": 540
