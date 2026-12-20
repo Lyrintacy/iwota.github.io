@@ -11,6 +11,74 @@
   },
   "items": [
     {
+      "id": "image-polar-protocol-phone-banner",
+      "type": "image",
+      "name": "Phone banner: button overlay",
+      "parent": "section-polar-protocol-0",
+      "h": {
+        "anchor": "center",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 350,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 139,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "PolarProtocol/TPPPhoneBanner.png",
+      "alt": "Project title banner",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "caption": "",
+      "captionPosition": "below",
+      "captionColour": "",
+      "captionSize": 14,
+      "emptyColour": 4,
+      "radius": 0,
+      "fullscreen": false,
+      "phoneOnly": true
+    },
+    {
       "id": "video-fuyh0",
       "type": "video",
       "name": "HeroGameplayClip",
