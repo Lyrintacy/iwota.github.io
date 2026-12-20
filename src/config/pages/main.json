@@ -2193,7 +2193,7 @@
       "name": "Polar Protocol Text",
       "parent": "section-n169d",
       "h": {
-        "anchor": "end",
+        "anchor": "start",
         "offset": 10,
         "offsetEnd": 0,
         "unit": "px",
@@ -2233,7 +2233,7 @@
       "name": "PolarProtocol Skip phone button",
       "parent": "section-n169d",
       "h": {
-        "anchor": "end",
+        "anchor": "start",
         "offset": 60,
         "offsetEnd": 0,
         "unit": "px",
@@ -2263,7 +2263,7 @@
       "link": {
         "kind": "section",
         "url": "",
-        "section": "section-tfih3",
+        "section": "section-ogrcp",
         "page": "",
         "newTab": false
       },
@@ -2321,7 +2321,7 @@
       "name": "PolarProtocol Proceed phone button",
       "parent": "section-n169d",
       "h": {
-        "anchor": "start",
+        "anchor": "end",
         "offset": 60,
         "offsetEnd": 0,
         "unit": "px",
@@ -2352,7 +2352,7 @@
         "kind": "page",
         "url": "",
         "section": "section-tfih3",
-        "page": "polar-protocol",
+        "page": "nana-into-the-banana",
         "newTab": false
       },
       "fx": {
@@ -2498,7 +2498,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "PolarProtocol/TrailerThePolarProtocolPhone.mp4",
+      "file": "NanaIntoBanana/Trailer",
       "poster": "",
       "controls": false,
       "loop": true,
@@ -2514,7 +2514,7 @@
         "kind": "page",
         "url": "",
         "section": "",
-        "page": "polar-protocol",
+        "page": "nana-into-the-banana",
         "newTab": false
       }
     },
@@ -3089,7 +3089,7 @@
       "link": {
         "kind": "section",
         "url": "",
-        "section": "section-tfih3",
+        "section": "section-n169d",
         "page": "",
         "newTab": false
       },
@@ -3178,7 +3178,7 @@
         "kind": "page",
         "url": "",
         "section": "section-tfih3",
-        "page": "polar-protocol",
+        "page": "dontmindme",
         "newTab": false
       },
       "fx": {
@@ -3324,7 +3324,7 @@
         "on": false,
         "axis": "x"
       },
-      "file": "PolarProtocol/TrailerThePolarProtocolPhone.mp4",
+      "file": "DontMindMe/mimictrailerPhone",
       "poster": "",
       "controls": false,
       "loop": true,
@@ -3340,7 +3340,7 @@
         "kind": "page",
         "url": "",
         "section": "",
-        "page": "polar-protocol",
+        "page": "dontmindme",
         "newTab": false
       }
     },
@@ -3845,7 +3845,7 @@
       "name": "Polar Protocol Text",
       "parent": "section-04r2f",
       "h": {
-        "anchor": "end",
+        "anchor": "start",
         "offset": 10,
         "offsetEnd": 0,
         "unit": "px",
@@ -3885,7 +3885,7 @@
       "name": "PolarProtocol Skip phone button",
       "parent": "section-04r2f",
       "h": {
-        "anchor": "end",
+        "anchor": "start",
         "offset": 60,
         "offsetEnd": 0,
         "unit": "px",
@@ -3973,7 +3973,7 @@
       "name": "PolarProtocol Proceed phone button",
       "parent": "section-04r2f",
       "h": {
-        "anchor": "start",
+        "anchor": "end",
         "offset": 60,
         "offsetEnd": 0,
         "unit": "px",
