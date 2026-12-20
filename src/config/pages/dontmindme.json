@@ -794,7 +794,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 54.9,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -826,12 +826,86 @@
         "offset": -440,
         "offsetEnd": 0,
         "unit": "px",
+        "size": 580,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 404,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 1,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "font": "font-5",
+      "level": "h2",
+      "align": "left",
+      "color": 1,
+      "id": "text-dontmindme-3-2",
+      "size": 64,
+      "text": "From a stationary trap to a playable character"
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-3",
+      "h": {
+        "anchor": "center",
+        "offset": 440,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 580,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 1050,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 1,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "font": "font-5",
+      "level": "h2",
+      "align": "left",
+      "color": 1,
+      "id": "text-dontmindme-3-6",
+      "size": 64,
+      "text": "Built around the tongue"
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-3",
+      "h": {
+        "anchor": "center",
+        "offset": -440,
+        "offsetEnd": 0,
+        "unit": "px",
         "size": 560,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 493,
+        "offset": 504,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -852,7 +926,44 @@
       "color": 1,
       "id": "text-dontmindme-3-3",
       "size": 25,
-      "text": "A mimic is usually a trap that waits for someone to approach. That identity seems at odds with the mobility and agency often expected from a stealth game. Instead of turning it into a conventional character, we looked for ways to make its existing traits support more active gameplay.\n\nWe built the experience around its long tongue, using it as a tool for movement, interaction and combat. This kept the mimic's identity at the centre of the design while giving players more ways to engage with the dungeon."
+      "text": "A mimic is usually a trap that waits for someone to approach. That identity seems at odds with the mobility and agency often expected from a stealth game. Instead of turning it into a conventional character, we looked for ways to make its existing traits support more active gameplay."
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-3",
+      "h": {
+        "anchor": "center",
+        "offset": 440,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 560,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 1150,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": 1,
+      "id": "text-dontmindme-3-7",
+      "size": 25,
+      "text": "We built the experience around its long tongue, using it as a tool for movement, interaction and combat. This kept the mimic's identity at the centre of the design while giving players more ways to engage with the dungeon."
     },
     {
       "id": "image-dontmindme-3-4",
@@ -869,7 +980,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 335.8,
+        "offset": 104,
         "offsetEnd": 0,
         "unit": "px",
         "size": 600,
@@ -915,6 +1026,79 @@
       },
       "emptyColour": 2,
       "caption": "Turning a stationary trap into a playable character",
+      "captionColour": 1,
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false,
+      "captionPosition": "over",
+      "loop": true,
+      "autoplay": true,
+      "mute": true
+    },
+    {
+      "id": "video-dontmindme-3-8",
+      "type": "video",
+      "name": "Video placeholder",
+      "parent": "section-dontmindme-3",
+      "h": {
+        "anchor": "center",
+        "offset": -485,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 600,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 1000,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 600,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 1,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "DontMindMe/MimicTongue.mp4",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 2,
+      "caption": "Built around the tongue (placeholder)",
       "captionColour": 1,
       "fullscreen": true,
       "boxColour": 4,
@@ -1000,15 +1184,15 @@
       "parent": "section-dontmindme-4",
       "h": {
         "anchor": "center",
-        "offset": 430,
+        "offset": 0,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 560,
+        "size": 760,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 54.9,
+        "offset": 50,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1037,15 +1221,15 @@
       "parent": "section-dontmindme-4",
       "h": {
         "anchor": "center",
-        "offset": 440,
+        "offset": -368,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 580,
+        "size": 504,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 408,
+        "offset": 1076,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1074,15 +1258,126 @@
       "parent": "section-dontmindme-4",
       "h": {
         "anchor": "center",
-        "offset": 440,
+        "offset": 368,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 560,
+        "size": 504,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 493,
+        "offset": 2145,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "font": "font-5",
+      "level": "h3",
+      "align": "left",
+      "color": 1,
+      "id": "text-dontmindme-4-10",
+      "size": 25,
+      "text": "Environmental hazards"
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-4",
+      "h": {
+        "anchor": "center",
+        "offset": -368,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 504,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 2145,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "font": "font-5",
+      "level": "h3",
+      "align": "left",
+      "color": 1,
+      "id": "text-dontmindme-4-8",
+      "size": 25,
+      "text": "Gathering treasure"
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-4",
+      "h": {
+        "anchor": "center",
+        "offset": 368,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 504,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 1076,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "font": "font-5",
+      "level": "h3",
+      "align": "left",
+      "color": 1,
+      "id": "text-dontmindme-4-6",
+      "size": 25,
+      "text": "Combat"
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-4",
+      "h": {
+        "anchor": "center",
+        "offset": -398,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 504,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 1154,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1103,7 +1398,155 @@
       "color": 1,
       "id": "text-dontmindme-4-3",
       "size": 25,
-      "text": "The tongue attaches to walls and pulls the mimic towards them, working like a grappling hook. This lets the player move quickly through the dungeon, cut corners and take advantage of the level's edges and contorted layout. The mimic may be a stationary creature by nature, but the player can use the tongue to move faster through the environment than the adventurers.\n\n**Environmental interaction** Players can grab and manipulate objects, activate traps and use the dungeon's mechanisms. Objects such as bones can be swung into enemies or launched at them using the tongue. These interactions make the environment part of the mimic's toolkit rather than just a space to navigate.\n\n**Combat** The same tool used for traversal and interaction also supports combat. Players can use manipulated objects, traps and physical interactions to deal with enemies. This encourages them to look at the surroundings and combine available opportunities instead of relying on direct attacks alone."
+      "text": "The tongue attaches to walls and pulls the mimic towards them, working like a grappling hook. This lets the player move quickly through the dungeon, cut corners and use the level's edges and contorted layout."
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-4",
+      "h": {
+        "anchor": "center",
+        "offset": 368,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 504,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 2223,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": 1,
+      "id": "text-dontmindme-4-11",
+      "size": 25,
+      "text": "Players grab and manipulate objects, activate traps and use the dungeon's mechanisms to turn the environment against the adventurers, opening up ambushes."
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-4",
+      "h": {
+        "anchor": "center",
+        "offset": -398,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 504,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 2223,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": 1,
+      "id": "text-dontmindme-4-9",
+      "size": 25,
+      "text": "The tongue also collects treasure. Players pull loot back towards the mimic, so gathering uses the same tool as movement and combat."
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-4",
+      "h": {
+        "anchor": "center",
+        "offset": 368,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 504,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 1154,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": 1,
+      "id": "text-dontmindme-4-7",
+      "size": 25,
+      "text": "Objects the tongue grabs can be swung into enemies with force or launched at them as projectiles. Players combine the tongue with the environment to attack, rather than relying on direct attacks alone."
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-dontmindme-4",
+      "h": {
+        "anchor": "center",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 760,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 320.8,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": 1,
+      "id": "text-dontmindme-4-14",
+      "size": 25,
+      "text": "The tongue is the mimic's main tool. Rather than adding separate abilities, we used it for movement, combat, collecting treasure and working with the dungeon, so each use builds on the same action."
     },
     {
       "id": "image-dontmindme-4-4",
@@ -1112,18 +1555,18 @@
       "parent": "section-dontmindme-4",
       "h": {
         "anchor": "center",
-        "offset": -485,
+        "offset": -400,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 600,
+        "size": 475,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 335.8,
+        "offset": 491.4,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 600,
+        "size": 475,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -1165,7 +1608,7 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Connecting traversal, interaction and combat",
+      "caption": "Traversal",
       "captionColour": 1,
       "fullscreen": true,
       "boxColour": 4,
@@ -1186,18 +1629,18 @@
       "parent": "section-dontmindme-4",
       "h": {
         "anchor": "center",
-        "offset": -485,
+        "offset": 400,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 600,
+        "size": 475,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1035.8,
+        "offset": 491.4,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 600,
+        "size": 475,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -1239,7 +1682,81 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Connecting traversal, interaction and combat",
+      "caption": "Combat",
+      "captionColour": 1,
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false,
+      "captionPosition": "over",
+      "loop": true,
+      "autoplay": true,
+      "mute": true,
+      "poster": ""
+    },
+    {
+      "id": "video-dontmindme-4-13",
+      "type": "video",
+      "name": "Video placeholder",
+      "parent": "section-dontmindme-4",
+      "h": {
+        "anchor": "center",
+        "offset": 400,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 475,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 2600,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 475,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": -1,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "DontMindMe/EnvironmentalHazard2.mp4",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 2,
+      "caption": "Environmental hazard (placeholder 2)",
       "captionColour": 1,
       "fullscreen": true,
       "boxColour": 4,
@@ -1260,18 +1777,18 @@
       "parent": "section-dontmindme-4",
       "h": {
         "anchor": "center",
-        "offset": 485,
+        "offset": -400,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 600,
+        "size": 475,
         "sizeUnit": "px"
       },
       "v": {
         "anchor": "start",
-        "offset": 1735.8,
+        "offset": 1560,
         "offsetEnd": 0,
         "unit": "px",
-        "size": 600,
+        "size": 475,
         "sizeUnit": "px"
       },
       "pivot": [
@@ -1313,7 +1830,81 @@
         "clickFlash": false
       },
       "emptyColour": 2,
-      "caption": "Connecting traversal, interaction and combat",
+      "caption": "Gathering treasure",
+      "captionColour": 1,
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false,
+      "captionPosition": "over",
+      "loop": true,
+      "autoplay": true,
+      "mute": true,
+      "poster": ""
+    },
+    {
+      "id": "video-dontmindme-4-12",
+      "type": "video",
+      "name": "Video placeholder",
+      "parent": "section-dontmindme-4",
+      "h": {
+        "anchor": "center",
+        "offset": -400,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 475,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 2600,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 475,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": -1,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "DontMindMe/EnvironmentalHazard1.mp4",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 2,
+      "caption": "Environmental hazard (placeholder 1)",
       "captionColour": 1,
       "fullscreen": true,
       "boxColour": 4,
@@ -3518,7 +4109,7 @@
       "name": "01. Reimagining the Mimic",
       "anchor": "top",
       "start": 0,
-      "height": 1040,
+      "height": 1750,
       "background": 3,
       "texture": {
         "file": "",
@@ -3542,7 +4133,7 @@
       "name": "02. The Tongue as a Multi-Tool",
       "anchor": "top",
       "start": 0,
-      "height": 2890,
+      "height": 3200,
       "background": 3,
       "texture": {
         "file": "",
