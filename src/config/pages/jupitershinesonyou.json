@@ -1613,7 +1613,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1236,
+        "offset": 1002.8,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1650,7 +1650,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1321,
+        "offset": 1080.8,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1688,7 +1688,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 718,
+        "offset": 417.8,
         "offsetEnd": 0,
         "unit": "px",
         "size": 475,
@@ -1757,7 +1757,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1236,
+        "offset": 1002.8,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1794,7 +1794,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1321,
+        "offset": 1080.8,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1818,6 +1818,150 @@
       "text": "This attack combines two patterns: a straight line of fast, accurately aimed projectiles and a wider spread of slower shots. Both contain parryable bullets."
     },
     {
+      "id": "image-jupitershinesonyou-5-18",
+      "type": "video",
+      "name": "Video placeholder",
+      "parent": "section-jupitershinesonyou-5",
+      "h": {
+        "anchor": "center",
+        "offset": -400,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 475,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 1560,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 475,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": -2,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "JupiterShinesOnYo/image-jupitershinesonyou-5-18.mp4",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 2,
+      "caption": "Laser",
+      "captionColour": 1,
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false,
+      "captionPosition": "over"
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-jupitershinesonyou-5",
+      "h": {
+        "anchor": "center",
+        "offset": 400,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 504,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 1560,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 2,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "font": "font-5",
+      "level": "h3",
+      "align": "left",
+      "color": 1,
+      "id": "text-jupitershinesonyou-5-19",
+      "size": 25,
+      "text": "Laser - Constant danger"
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-jupitershinesonyou-5",
+      "h": {
+        "anchor": "center",
+        "offset": 400,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 504,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 1650,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": 1,
+      "id": "text-jupitershinesonyou-5-20",
+      "size": 25,
+      "text": "The laser fills part of the arena and leaves the player only a constrained space to move in. Because the danger is always there, the player has to stay flexible and keep moving through the safe area instead of waiting for one clear moment."
+    },
+    {
       "id": "image-jupitershinesonyou-5-9",
       "type": "video",
       "name": "Video placeholder",
@@ -1832,7 +1976,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 1529.1,
+        "offset": 2180,
         "offsetEnd": 0,
         "unit": "px",
         "size": 475,
@@ -1901,7 +2045,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 2612.3,
+        "offset": 2765,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1938,7 +2082,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 2701.1,
+        "offset": 2843,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -1962,6 +2106,43 @@
       "text": "Players can focus on moving through the patterns, or take a risk and enter a line to parry several projectiles in sequence. With correct timing, the straight line offers an opportunity to parry up to four shots, while the spread can offer up to three adjacent parries."
     },
     {
+      "type": "text",
+      "name": "",
+      "parent": "section-jupitershinesonyou-5",
+      "h": {
+        "anchor": "center",
+        "offset": 368,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 504,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 3735,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": -2,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "font": "font-5",
+      "level": "h3",
+      "align": "left",
+      "color": 1,
+      "id": "text-jupitershinesonyou-5-13",
+      "size": 25,
+      "text": "Circle of Death - Cross and X formations"
+    },
+    {
       "id": "image-jupitershinesonyou-5-12",
       "type": "video",
       "name": "Video placeholder",
@@ -1976,7 +2157,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 2070.4,
+        "offset": 3150,
         "offsetEnd": 0,
         "unit": "px",
         "size": 475,
@@ -2045,7 +2226,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 3013.6,
+        "offset": 3813,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2082,7 +2263,7 @@
       },
       "v": {
         "anchor": "start",
-        "offset": 3345,
+        "offset": 4230,
         "offsetEnd": 0,
         "unit": "px",
         "size": 0,
@@ -2104,6 +2285,290 @@
       "id": "text-jupitershinesonyou-5-16",
       "size": 25,
       "text": "The cross formation travels along the ground and encourages the player to gain height. The X formation changes the direction of the threat and asks for more horizontal movement. Projectile speed increases towards the end of the attack, making the pattern harder to navigate.\n\n**Circle of Death - Planned movement** This attack spawns a circle of projectiles around the player with a randomised rotation. The projectiles move more slowly than those in Plus & X, allowing several circles to overlap on screen.\n\nInstead of reacting to one fast shot at a time, players need to read the gaps between formations and plan how to move through them, including while airborne.\n\n**Different patterns, different decisions** The four attacks test different skills: timing, movement and multi-parrying, spatial awareness, and anticipation. Together, they keep the encounter from relying on a single repeated pattern."
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-jupitershinesonyou-5",
+      "h": {
+        "anchor": "center",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 760,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 4950,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": 1,
+      "id": "text-jupitershinesonyou-5-21",
+      "size": 25,
+      "text": "**Barrier states**"
+    },
+    {
+      "type": "text",
+      "name": "",
+      "parent": "section-jupitershinesonyou-5",
+      "h": {
+        "anchor": "center",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 760,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 5030,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 0,
+        "sizeUnit": "auto"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": 0,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "font": "font",
+      "level": "p",
+      "align": "left",
+      "color": 1,
+      "id": "text-jupitershinesonyou-5-22",
+      "size": 25,
+      "text": "The boss changes between barrier states. Each state changes how it can be damaged, including its invulnerability and weak points, so the player has to read the barrier before attacking."
+    },
+    {
+      "id": "video-jupitershinesonyou-5-b3",
+      "type": "video",
+      "name": "Video placeholder",
+      "parent": "section-jupitershinesonyou-5",
+      "h": {
+        "anchor": "center",
+        "offset": 500,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 400,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 5280,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 400,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": -2,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "JupiterShinesOnYo/BarrierStateThree.mp4",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 2,
+      "caption": "Barrier state three (placeholder)",
+      "captionColour": 1,
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false,
+      "captionPosition": "over"
+    },
+    {
+      "id": "video-jupitershinesonyou-5-b2",
+      "type": "video",
+      "name": "Video placeholder",
+      "parent": "section-jupitershinesonyou-5",
+      "h": {
+        "anchor": "center",
+        "offset": 0,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 400,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 5280,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 400,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": -2,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "JupiterShinesOnYo/BarrierStateTwo.mp4",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 2,
+      "caption": "Barrier state two (placeholder)",
+      "captionColour": 1,
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false,
+      "captionPosition": "over"
+    },
+    {
+      "id": "video-jupitershinesonyou-5-b1",
+      "type": "video",
+      "name": "Video placeholder",
+      "parent": "section-jupitershinesonyou-5",
+      "h": {
+        "anchor": "center",
+        "offset": -500,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 400,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 5280,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 400,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": -2,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "JupiterShinesOnYo/BarrierStateOne.mp4",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 2,
+      "caption": "Barrier state one (placeholder)",
+      "captionColour": 1,
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false,
+      "captionPosition": "over"
     },
     {
       "id": "image-jupitershinesonyou-5-17",
@@ -2448,6 +2913,76 @@
       },
       "emptyColour": 2,
       "caption": "Supporting the anime-inspired identity",
+      "fullscreen": true,
+      "boxColour": 4,
+      "boxRotate": true,
+      "boxWiggle": true,
+      "boxGrow": 10,
+      "boxNoise": false,
+      "captionPosition": "over",
+      "captionColour": 1
+    },
+    {
+      "id": "video-jupitershinesonyou-7-6",
+      "type": "video",
+      "name": "Video placeholder",
+      "parent": "section-jupitershinesonyou-7",
+      "h": {
+        "anchor": "center",
+        "offset": 485,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 600,
+        "sizeUnit": "px"
+      },
+      "v": {
+        "anchor": "start",
+        "offset": 1200,
+        "offsetEnd": 0,
+        "unit": "px",
+        "size": 600,
+        "sizeUnit": "px"
+      },
+      "pivot": [
+        50,
+        50
+      ],
+      "rotate": -1,
+      "shrink": {
+        "on": false,
+        "axis": "x"
+      },
+      "file": "JupiterShinesOnYo/video-jupitershinesonyou-7-6.mp4",
+      "alt": "",
+      "fit": "contain",
+      "hoverOnly": false,
+      "thumbnail": "",
+      "button": false,
+      "link": {
+        "kind": "none",
+        "url": "",
+        "section": "",
+        "page": "",
+        "newTab": false
+      },
+      "fx": {
+        "shake": false,
+        "shakeMs": 600,
+        "shakeAmount": 100,
+        "flash": false,
+        "flashMs": 300,
+        "flashColour": 0,
+        "flashStrength": 95,
+        "shine": false,
+        "shineDelayMs": 0,
+        "shineMs": 700,
+        "shineWidth": 70,
+        "shineColour": 4,
+        "shineSlant": 18,
+        "clickFlash": false
+      },
+      "emptyColour": 2,
+      "caption": "Projectile VFX (placeholder)",
       "fullscreen": true,
       "boxColour": 4,
       "boxRotate": true,
@@ -2811,8 +3346,8 @@
     },
     {
       "id": "image-jupitershinesonyou-9-4",
-      "type": "video",
-      "name": "Video placeholder",
+      "type": "image",
+      "name": "Media placeholder",
       "parent": "section-jupitershinesonyou-9",
       "h": {
         "anchor": "center",
@@ -2839,7 +3374,6 @@
         "on": false,
         "axis": "x"
       },
-      "file": "JupiterShinesOnYo/image-jupitershinesonyou-9-4.mp4",
       "alt": "",
       "fit": "contain",
       "hoverOnly": false,
@@ -2877,7 +3411,8 @@
       "boxGrow": 10,
       "boxNoise": false,
       "captionPosition": "over",
-      "captionColour": 1
+      "captionColour": 1,
+      "file": ""
     },
     {
       "id": "image-jupitershinesonyou-9-5",
@@ -3919,7 +4454,7 @@
       "name": "03. Designing the Boss Encounters",
       "anchor": "top",
       "start": 0,
-      "height": 4120,
+      "height": 5880,
       "background": 3,
       "texture": {
         "file": "",
@@ -3967,7 +4502,7 @@
       "name": "05. Visual Direction and Presentation",
       "anchor": "top",
       "start": 0,
-      "height": 1099,
+      "height": 1850,
       "background": 3,
       "texture": {
         "file": "",
